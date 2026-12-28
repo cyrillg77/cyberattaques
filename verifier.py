@@ -4,7 +4,11 @@ import json, re, sys, datetime as d
 from urllib.parse import urlparse
 T = {"Rançongiciel", "Vol de données", "Service coupé", "Intrusion", "Fraude"}
 S = {"Associations et partis", "Commerce", "Éducation", "Énergie et eau", "Finance", "Industrie", "Médias", "Numérique", "Santé", "Secteur public", "Services", "Tourisme", "Transport"}
-err = []
+LANGUES = set("fr en es pt de it nl el ja ko zh ar he hi bn id ms th vi tl tr pl cs sk sl hr sr bg ro hu uk sv no da fi is et lv lt ca sq fa ur sw ru".split())
+REFUSES = "ru su xn--p1ai by xn--90ais cn xn--fiqs8s ir kp er sa rt.com tass.com sputniknews.com sputnikglobe.com sputniknews.africa interfax.com news-pravda.com pravda-fr.com news-front.su southfront.press kaspersky.com kaspersky.fr securelist.com ptsecurity.com xinhuanet.com news.cn cgtn.com people.com.cn presstv.com tasnimnews.com farsnews.com mehrnews.com irna.ir kcna.kp alarabiya.net arabnews.com aawsat.com t.me telegram.org vk.com".split()  # médias russes et d'États en bas du classement RSF
+PAYS_REFUSES = set("RU BY CN IR KP ER SA".split())
+LIEN = r"https?://|www\.|\.onion"
+err, avis = [], []
 j = json.load(open("incidents.json", encoding="utf-8"))
 d.datetime.fromisoformat(j["genere"])
 auj = d.date.today()
@@ -16,11 +20,20 @@ for i in j["incidents"]:
     def e(m): err.append(f"{n} : {m}")
     if not n.strip() or len(n) > 120: e("nom")
     if not re.fullmatch("[A-Z]{2}", i.get("pays", "")): e("pays")
+    if i.get("pays") in PAYS_REFUSES: e("pays refusé")
     if i.get("type") not in T: e("type")
     if i.get("secteur") not in S: e("secteur")
     if not i.get("texte") or len(i["texte"]) > 450: e("texte")
     if re.search(r"https?://|www\.|\.onion", i.get("texte", "") + n, re.I): e("lien dans le texte")
     if len(i.get("chiffre", "")) > 80: e("chiffre")
+    det = i.get("detail", "")
+    if not isinstance(det, str) or len(det) > 2500 or re.search(LIEN, det, re.I): e("detail")
+    for c in i.get("chronologie", []):
+        try:
+            if d.date.fromisoformat(c["date"]) > auj or not 0 < len(c["fait"]) <= 240 or re.search(LIEN, c["fait"], re.I): e("chronologie")
+        except Exception: e("chronologie")
+    if len(i.get("chronologie", [])) > 10: e("plus de 10 dates")
+    if len(det) < 400: avis.append(n)
     if not isinstance(i.get("reconnu"), bool) or not isinstance(i.get("conteste"), bool): e("reconnu/conteste")
     try:
         if not (-90 <= float(i["lat"]) <= 90 and -180 <= float(i["lon"]) <= 180) or (i["lat"], i["lon"]) == (0, 0): e("coordonnées")
@@ -36,9 +49,12 @@ for i in j["incidents"]:
     for s in i.get("sources", []):
         u = urlparse(s.get("url", ""))
         if u.scheme != "https" and u.scheme != "http" or not u.hostname or u.hostname.endswith(".onion") or not s.get("nom"): e("source")
+        elif any(u.hostname == b or u.hostname.endswith("." + b) for b in REFUSES): e("source refusée : " + u.hostname)
+        if s.get("langue") not in LANGUES: e("langue de la source")
 noms = {i["victime"] for i in j["incidents"]}
 for s in j.get("semaines", []):
     if not re.fullmatch(r"\d{4}-\d{2}", s.get("cle", "")) or not s.get("titre") or len(s["titre"]) > 110 or len(s.get("texte", "")) > 600 or s.get("vedette") not in noms:
         err.append("semaine " + s.get("cle", "?"))
+if avis: print("Sans détail suffisant (avis, pas une erreur) : " + ", ".join(avis))
 print("\n".join(err) or f"OK : {len(j['incidents'])} incidents")
 sys.exit(bool(err))

@@ -17,11 +17,13 @@
             "sources": [
                 {
                     "nom": "DataBreaches.net",
-                    "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+                    "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+                    "langue": "en"
                 },
                 {
                     "nom": "BreachNews",
-                    "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/"
+                    "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/",
+                    "langue": "en"
                 }
             ]
         },
@@ -41,11 +43,13 @@
             "sources": [
                 {
                     "nom": "La Libre",
-                    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-EBTYA4QMTBC65PWBGJGGGO5B2M/"
+                    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-EBTYA4QMTBC65PWBGJGGGO5B2M/",
+                    "langue": "fr"
                 },
                 {
                     "nom": "Belinfos",
-                    "url": "https://belinfos.be/cyberattaque-mr-noel-2026-donnees-adherents-elus/"
+                    "url": "https://belinfos.be/cyberattaque-mr-noel-2026-donnees-adherents-elus/",
+                    "langue": "fr"
                 }
             ]
         },
@@ -65,11 +69,13 @@
             "sources": [
                 {
                     "nom": "The Next Web",
-                    "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+                    "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records",
+                    "langue": "en"
                 },
                 {
                     "nom": "Hacked.com",
-                    "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/"
+                    "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/",
+                    "langue": "en"
                 }
             ]
         },
@@ -89,11 +95,13 @@
             "sources": [
                 {
                     "nom": "Ta Nea",
-                    "url": "https://www.tanea.gr/2026/12/25/economy/kyvernoepithesi-sti-snappi-sto-mikroskopio-prosopika-dedomena-20-737-pelaton-ti-anaferei-i-psifiaki-trapeza/"
+                    "url": "https://www.tanea.gr/2026/12/25/economy/kyvernoepithesi-sti-snappi-sto-mikroskopio-prosopika-dedomena-20-737-pelaton-ti-anaferei-i-psifiaki-trapeza/",
+                    "langue": "el"
                 },
                 {
                     "nom": "Skai",
-                    "url": "https://www.skai.gr/news/business/kyvernoepithesi-dexthike-i-snappi-pithani-diarroi-prosopikon-dedomenon-20737-pelaton"
+                    "url": "https://www.skai.gr/news/business/kyvernoepithesi-dexthike-i-snappi-pithani-diarroi-prosopikon-dedomenon-20737-pelaton",
+                    "langue": "el"
                 }
             ]
         },
@@ -113,11 +121,13 @@
             "sources": [
                 {
                     "nom": "France 3 Occitanie",
-                    "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html"
+                    "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html",
+                    "langue": "fr"
                 },
                 {
                     "nom": "Putsch",
-                    "url": "https://putsch.media/20261226/actualites/cyberattaque-suez-factures-eau/"
+                    "url": "https://putsch.media/20261226/actualites/cyberattaque-suez-factures-eau/",
+                    "langue": "fr"
                 }
             ]
         },
@@ -137,11 +147,13 @@
             "sources": [
                 {
                     "nom": "La Télé",
-                    "url": "https://latele.ch/articles/mcdrogerie-et-benu-ch-victimes-d-une-fuite-de-donnees"
+                    "url": "https://latele.ch/articles/mcdrogerie-et-benu-ch-victimes-d-une-fuite-de-donnees",
+                    "langue": "fr"
                 },
                 {
                     "nom": "Nau",
-                    "url": "https://www.nau.ch/news/schweiz/datenabfluss-bei-online-shops-mcdrogerie-und-benuch-bestatigt-67219383"
+                    "url": "https://www.nau.ch/news/schweiz/datenabfluss-bei-online-shops-mcdrogerie-und-benuch-bestatigt-67219383",
+                    "langue": "de"
                 }
             ]
         },
@@ -161,11 +173,13 @@
             "sources": [
                 {
                     "nom": "Japan Cyberwatch",
-                    "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26"
+                    "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26",
+                    "langue": "en"
                 },
                 {
                     "nom": "TMCnet",
-                    "url": "https://insight.tmcnet.com/insight/zurich-life-japan-confirms-breach-exposing-15m-entries-55d5bb"
+                    "url": "https://insight.tmcnet.com/insight/zurich-life-japan-confirms-breach-exposing-15m-entries-55d5bb",
+                    "langue": "en"
                 }
             ]
         },
@@ -185,11 +199,13 @@
             "sources": [
                 {
                     "nom": "Quartz",
-                    "url": "https://qz.com/kansas-disaster-declaration-ai-cyberattack-unemployment-122326"
+                    "url": "https://qz.com/kansas-disaster-declaration-ai-cyberattack-unemployment-122326",
+                    "langue": "en"
                 },
                 {
                     "nom": "KSNT",
-                    "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/"
+                    "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/",
+                    "langue": "en"
                 }
             ]
         },
@@ -209,7 +225,8 @@
             "sources": [
                 {
                     "nom": "SEC, formulaire 6-K",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049306/ef20088407_6k.htm"
+                    "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049306/ef20088407_6k.htm",
+                    "langue": "en"
                 }
             ]
         },
@@ -229,11 +246,13 @@
             "sources": [
                 {
                     "nom": "Cyberattaque.org",
-                    "url": "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/"
+                    "url": "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/",
+                    "langue": "fr"
                 },
                 {
                     "nom": "CyberSIXT",
-                    "url": "https://cybersixt.com/originals/nexity-kaliti-data-breach"
+                    "url": "https://cybersixt.com/originals/nexity-kaliti-data-breach",
+                    "langue": "en"
                 }
             ]
         },
@@ -253,11 +272,13 @@
             "sources": [
                 {
                     "nom": "Canadian Blood Services",
-                    "url": "https://at.blood.ca/updates/"
+                    "url": "https://at.blood.ca/updates/",
+                    "langue": "en"
                 },
                 {
                     "nom": "CBC",
-                    "url": "https://www.cbc.ca/lite/story/9.7473953?feature=related-link"
+                    "url": "https://www.cbc.ca/lite/story/9.7473953?feature=related-link",
+                    "langue": "en"
                 }
             ]
         },
@@ -277,11 +298,13 @@
             "sources": [
                 {
                     "nom": "Orlando Health",
-                    "url": "https://www.orlandohealth.com/updates"
+                    "url": "https://www.orlandohealth.com/updates",
+                    "langue": "en"
                 },
                 {
                     "nom": "BleepingComputer",
-                    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+                    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+                    "langue": "en"
                 }
             ]
         },
@@ -301,11 +324,13 @@
             "sources": [
                 {
                     "nom": "CBN Campinas",
-                    "url": "https://cbncampinas.com.br/2026/12/ataque-cibernetico-suspende-temporariamente-radioterapia-no-caism-em-campinas/"
+                    "url": "https://cbncampinas.com.br/2026/12/ataque-cibernetico-suspende-temporariamente-radioterapia-no-caism-em-campinas/",
+                    "langue": "pt"
                 },
                 {
                     "nom": "Terra",
-                    "url": "https://www.terra.com.br/noticias/brasil/cidades/ataque-hacker-atinge-hospital-da-unicamp-que-atende-quase-5-milhoes-de-pessoas-no-interior-de-sp,cc41d8e50bab49c74cf0680c949c0cfb4ywdiwct.html"
+                    "url": "https://www.terra.com.br/noticias/brasil/cidades/ataque-hacker-atinge-hospital-da-unicamp-que-atende-quase-5-milhoes-de-pessoas-no-interior-de-sp,cc41d8e50bab49c74cf0680c949c0cfb4ywdiwct.html",
+                    "langue": "pt"
                 }
             ]
         },
@@ -325,11 +350,13 @@
             "sources": [
                 {
                     "nom": "El Comercio",
-                    "url": "https://elcomercio.pe/economia/interbank-reconoce-intento-de-ciberataque-banco-detecto-amenaza-digital-potenciada-por-inteligencia-artificial-ultimas-noticia/"
+                    "url": "https://elcomercio.pe/economia/interbank-reconoce-intento-de-ciberataque-banco-detecto-amenaza-digital-potenciada-por-inteligencia-artificial-ultimas-noticia/",
+                    "langue": "es"
                 },
                 {
                     "nom": "RPP",
-                    "url": "https://rpp.pe/economia/economia/sbs-sobre-ciberataque-a-interbank-querian-capturar-las-claves-de-manejo-del-banco-que-mueven-todas-las-transacciones-agregadas-noticia-1724168"
+                    "url": "https://rpp.pe/economia/economia/sbs-sobre-ciberataque-a-interbank-querian-capturar-las-claves-de-manejo-del-banco-que-mueven-todas-las-transacciones-agregadas-noticia-1724168",
+                    "langue": "es"
                 }
             ]
         },
@@ -349,11 +376,13 @@
             "sources": [
                 {
                     "nom": "Al Jazeera",
-                    "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
+                    "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+                    "langue": "en"
                 },
                 {
                     "nom": "allAfrica",
-                    "url": "https://fr.allafrica.com/stories/202612210270.html"
+                    "url": "https://fr.allafrica.com/stories/202612210270.html",
+                    "langue": "fr"
                 }
             ]
         },
@@ -373,11 +402,13 @@
             "sources": [
                 {
                     "nom": "Insurance Journal",
-                    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm"
+                    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm",
+                    "langue": "en"
                 },
                 {
                     "nom": "SecurityWeek",
-                    "url": "https://securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+                    "url": "https://securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
+                    "langue": "en"
                 }
             ]
         },
@@ -397,11 +428,13 @@
             "sources": [
                 {
                     "nom": "Journal du Geek",
-                    "url": "https://www.journaldugeek.com/2026/12/18/cette-appli-du-credit-agricole-vient-de-se-faire-pirater-les-iban-et-soldes-de-milliers-dutilisateurs-dans-la-nature/"
+                    "url": "https://www.journaldugeek.com/2026/12/18/cette-appli-du-credit-agricole-vient-de-se-faire-pirater-les-iban-et-soldes-de-milliers-dutilisateurs-dans-la-nature/",
+                    "langue": "fr"
                 },
                 {
                     "nom": "Actu.fr",
-                    "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html"
+                    "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html",
+                    "langue": "fr"
                 }
             ]
         },
@@ -421,11 +454,13 @@
             "sources": [
                 {
                     "nom": "Bloomberg",
-                    "url": "https://www.bloomberg.com/news/articles/2026-12-10/singapore-changi-airport-says-1-7-million-passengers-data-stolen"
+                    "url": "https://www.bloomberg.com/news/articles/2026-12-10/singapore-changi-airport-says-1-7-million-passengers-data-stolen",
+                    "langue": "en"
                 },
                 {
                     "nom": "Ticker News",
-                    "url": "https://tickernews.co/changi-airport-cyberattack-exposes-data-of-1-7-million-passengers/"
+                    "url": "https://tickernews.co/changi-airport-cyberattack-exposes-data-of-1-7-million-passengers/",
+                    "langue": "en"
                 }
             ]
         },
@@ -445,11 +480,13 @@
             "sources": [
                 {
                     "nom": "Ouest-France",
-                    "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-bercy-de-nouveau-victime-dun-piratage-la-direction-generale-du-tresor-visee-b9fde1ec-f649-11f1-a42a-9e0dd52ecb90"
+                    "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-bercy-de-nouveau-victime-dun-piratage-la-direction-generale-du-tresor-visee-b9fde1ec-f649-11f1-a42a-9e0dd52ecb90",
+                    "langue": "fr"
                 },
                 {
                     "nom": "BFM Tech",
-                    "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html"
+                    "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html",
+                    "langue": "fr"
                 }
             ]
         }
