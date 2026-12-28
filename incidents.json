@@ -1,5 +1,5 @@
 {
-    "genere": "2026-12-28T17:32:04+00:00",
+    "genere": "2026-12-28T18:11:56+00:00",
     "incidents": [
         {
             "victime": "Mistral AI",
@@ -144,6 +144,112 @@
             ]
         },
         {
+            "victime": "Sephora",
+            "ville": "Neuilly-sur-Seine",
+            "pays": "FR",
+            "lat": 48.89,
+            "lon": 2.26,
+            "date": "2026-12-27",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Des données de clients français de l'enseigne de beauté ont été exposées chez un prestataire technique. Sephora a prévenu les personnes concernées par e-mail le 27 décembre. Données bancaires et mots de passe ne sont pas touchés, selon l'enseigne.",
+            "detail": "Sephora a écrit le 27 décembre à une partie de ses clients français pour les informer d'un incident chez un prestataire technique externe, dont le nom n'est pas donné. L'enseigne s'appuie sur les recherches menées par ce prestataire.\n\nLes informations concernées sont le nom, le prénom, la date de naissance, le téléphone mobile, l'e-mail, l'adresse postale et le numéro de fidélité. Selon Sephora, les données bancaires, les mots de passe et les points de fidélité ne sont pas touchés. Son site, son application et ses propres systèmes ne le sont pas non plus.\n\nLes spécialistes conseillent de se méfier des e-mails, SMS et appels au nom de l'enseigne, et de passer par le site ou l'application officiels plutôt que par un lien reçu.\n\nLa date de l'incident, le nombre de clients et la copie effective des données ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "Sephora prévient par e-mail une partie de ses clients français."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-27-sephora",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/incident-sephora-prestataire-donnees-clients-compromises/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Fédération Wallonie-Bruxelles",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.85,
+            "lon": 4.35,
+            "date": "2026-12-27",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Un incident majeur de cybersécurité perturbe depuis le 27 décembre plusieurs services et sites de cette administration belge francophone. Le vol de données n'est ni confirmé ni écarté. Le paiement des enseignants n'est pas menacé, selon le cabinet.",
+            "detail": "L'incident a été détecté le dimanche 27 décembre et annoncé le soir même par le cabinet de la ministre-présidente. Plusieurs infrastructures informatiques sont perturbées, avec des services indisponibles ou difficiles d'accès.\n\nSelon le site spécialisé CyberSIXT, cité par Clubic, le site principal, le portail de l'enseignement et la page de l'Etnic, le partenaire informatique de la Fédération, étaient hors ligne dimanche soir. Lundi matin, le site du gouvernement était inaccessible.\n\nUne cellule de crise coordonne les recherches et les interventions avec l'Etnic. Le cabinet assure que le paiement des fonctionnaires et des enseignants n'est pas menacé.\n\nLe communiqué officiel parle d'un incident, sans employer le mot cyberattaque. La cause, la liste des services touchés, un éventuel vol de données et la date de retour à la normale ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "L'incident est détecté, puis annoncé le soir par le cabinet de la ministre-présidente."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le site du gouvernement est inaccessible le matin."
+                }
+            ],
+            "reconnu": false,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La DH (Belga)",
+                    "url": "https://www.dhnet.be/actu/belgique/2026/12/27/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-quelles-consequences-67U5CAJJDFDERM6P3HC62WQ32Q/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Clubic",
+                    "url": "https://www.clubic.com/actualite-645907-cyberattaque-en-belgique-ce-que-l-on-sait-de-la-gros-incident-qui-frappe-la-federation-francophone-wallonie-bruxelles.html",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Tribunaux du Rhode Island",
+            "ville": "Providence",
+            "pays": "US",
+            "lat": 41.82,
+            "lon": -71.41,
+            "date": "2026-12-27",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "La justice de cet État américain n'a plus ni messagerie ni dépôt de dossiers en ligne depuis un incident informatique repéré le 27 décembre. La police de l'État enquête.",
+            "detail": "Une porte-parole de la justice du Rhode Island a annoncé le 28 décembre un incident informatique repéré la veille. La messagerie et le dépôt électronique des dossiers sont touchés, comme les systèmes internes et externes. Selon elle, tout est hors service.\n\nLa police de l'État mène l'enquête. Le public est invité à téléphoner au greffe ou à se rendre sur place.\n\nLa messagerie des tribunaux avait déjà connu une panne le 20 novembre, réparée quatre jours plus tard, puis des difficultés répétées. Rien n'indique si ces épisodes sont liés.\n\nLa cause, un éventuel vol de données et la date de rétablissement ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-11-20",
+                    "fait": "Une première panne touche la réception des e-mails."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "Le nouvel incident est repéré."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "La justice de l'État l'annonce publiquement."
+                }
+            ],
+            "reconnu": false,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "The Providence Journal, via Yahoo",
+                    "url": "https://www.yahoo.com/news/us/articles/cyberattack-cripples-rhode-island-courts-170000375.html",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
             "victime": "Blackboard",
             "ville": "États-Unis",
             "pays": "US",
@@ -153,10 +259,15 @@
             "type": "Service coupé",
             "secteur": "Éducation",
             "chiffre": "",
-            "texte": "La plateforme de cours a été mise hors ligne dans le monde entier le 26 décembre après un accès non autorisé. Elle a été rétablie le lendemain.",
+            "texte": "La plateforme de cours a été mise hors ligne dans le monde entier le 26 décembre après un accès non autorisé. Elle est rétablie depuis le 28, sauf chez les établissements directement touchés, dont le nombre n'est pas précisé.",
             "reconnu": true,
             "conteste": false,
             "sources": [
+                {
+                    "nom": "CASRAI",
+                    "url": "https://casrai.org/news/blackboard-restored-except-breached-institutions-antwerp-tests-2026",
+                    "langue": "en"
+                },
                 {
                     "nom": "DataBreaches.net",
                     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
@@ -176,13 +287,18 @@
             "chronologie": [
                 {
                     "date": "2026-12-26",
-                    "fait": "La plateforme est mise hors ligne."
+                    "fait": "La plateforme est mise hors ligne dans le monde entier."
                 },
                 {
                     "date": "2026-12-27",
-                    "fait": "Le service est restauré."
+                    "fait": "L'entreprise prévoit 24 à 36 heures de travaux pour la remise en service."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le service est rétabli, sauf chez les clients directement touchés ; Anvers garde sa plateforme fermée."
                 }
-            ]
+            ],
+            "detail": "Blackboard sert aux cours en ligne de près de 1 000 établissements dans plus de 70 pays, selon l'entreprise. Elle a coupé sa plateforme dans le monde entier le 26 décembre, après un accès non autorisé.\n\nLe 28 décembre, elle a annoncé le retour de tous les espaces, sauf ceux des clients touchés, sans date pour ces derniers. Elle parle d'un petit nombre de clients, qu'elle dit avoir contactés, et assure qu'aucun accès aux données n'a eu lieu ailleurs. Des problèmes de connexion peuvent subsister.\n\nEn Belgique, la KU Leuven indique que ses données ne sont pas concernées. L'université d'Anvers a trouvé au moins dix fonctions défaillantes et n'a pas encore rouvert la plateforme, alors que ses examens commencent le 4 janvier.\n\nUne analyse indépendante est en cours. La nature des données touchées et le nom des établissements concernés ne sont pas connus. Il faut se méfier des messages qui demandent de changer un mot de passe par un lien : ni Blackboard ni les établissements n'en envoient."
         },
         {
             "victime": "La Poste Mobile",
@@ -362,6 +478,39 @@
                     "nom": "IT for Business",
                     "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
                     "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Coinbase",
+            "ville": "New York",
+            "pays": "US",
+            "lat": 40.74,
+            "lon": -73.99,
+            "date": "2026-12-25",
+            "type": "Fraude",
+            "secteur": "Finance",
+            "chiffre": "plus de 80 millions de dollars, estimation d'analystes",
+            "texte": "La plateforme de cryptomonnaies confirme que des fonds lui appartenant ont été volés le 25 décembre, à cause d'une faille dans le traitement des dépôts. Les avoirs des clients ne sont pas touchés, selon elle.",
+            "detail": "Le jour de Noël, des cryptomonnaies ont été retirées sans autorisation en profitant d'une faille du système qui traite les dépôts. Coinbase l'a confirmé le jour même, par la voix de son responsable de la sécurité et de son service client.\n\nL'entreprise parle d'un petit montant de fonds lui appartenant. Des analystes extérieurs cités par la presse avancent un chiffre bien plus élevé, entre 80 et 86 millions de dollars. Coinbase n'a pas confirmé cette estimation.\n\nLa faille est corrigée, selon la plateforme, qui assure que les avoirs des clients et son activité ne sont pas touchés. Elle dit chercher les responsables et tenter de récupérer les fonds.\n\nLe montant définitif et les auteurs du vol ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-25",
+                    "fait": "Des fonds de l'entreprise sont volés ; Coinbase confirme l'incident le jour même."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Investing.com",
+                    "url": "https://nl.investing.com/news/cryptocurrency-news/coinbase-getroffen-door-cyberaanval-op-eerste-kerstdag-1006810",
+                    "langue": "nl"
+                },
+                {
+                    "nom": "Computer Sweden",
+                    "url": "https://computersweden.se/article/4265383/coinbase-bekraftar-omfattande-cyberattack.html",
+                    "langue": "sv"
                 }
             ]
         },
@@ -752,6 +901,43 @@
             ]
         },
         {
+            "victime": "Vodafone (Royaume-Uni)",
+            "ville": "Newbury",
+            "pays": "GB",
+            "lat": 51.42,
+            "lon": -1.33,
+            "date": "2026-12-22",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "moins de 25 000 clients, selon Vodafone",
+            "texte": "L'opérateur britannique a prévenu moins de 25 000 clients qu'une intrusion détectée le 22 décembre a pu exposer leurs coordonnées et, pour certains, des données bancaires. Les clients allemands ne sont pas concernés.",
+            "detail": "Vodafone a repéré une intrusion le 22 décembre et coupé aussitôt les systèmes touchés. L'opérateur a confirmé l'incident le dimanche 27 et écrit le même jour aux clients concernés, moins de 25 000 au Royaume-Uni.\n\nD'après le message envoyé aux clients et rapporté par la presse, il s'agit d'adresses e-mail, de coordonnées et d'informations sur des achats récents. Pour certains s'y ajoutent un numéro de compte bancaire ou une partie d'un numéro de carte. Les mots de passe, les codes PIN et les identifiants de banque en ligne ne sont pas touchés.\n\nLe réseau et les services de téléphonie n'ont pas été perturbés. L'autorité britannique de protection des données a été prévenue. Vodafone renvoie ses clients vers ses conseils contre la fraude.\n\nL'entreprise n'a pas dit comment l'intrusion a eu lieu, ni si les données ont été copiées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "L'intrusion est détectée et les systèmes touchés sont coupés."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "Vodafone confirme l'incident et prévient les clients."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Teltarif",
+                    "url": "https://www.teltarif.de/vodafone-cyberangriff-kundendaten-datenleck-bankdaten/news/108926.html",
+                    "langue": "de"
+                },
+                {
+                    "nom": "T-Online",
+                    "url": "https://t-online.de/digital/aktuelles/id_101595084/cyberangriff-auf-vodafone-datenleck-betrifft-kunden-in-grossbritannien.html",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
             "victime": "Kansas Department of Labor",
             "ville": "Topeka",
             "pays": "US",
@@ -909,6 +1095,39 @@
                     "nom": "Mirage News",
                     "url": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/",
                     "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Fnac Darty",
+            "ville": "Ivry-sur-Seine",
+            "pays": "FR",
+            "lat": 48.81,
+            "lon": 2.38,
+            "date": "2026-12-21",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le groupe a prévenu des clients que leurs nom, e-mail et adresse postale ont été extraits d'une base de données. Aucune donnée bancaire ni aucun mot de passe n'est concerné, selon lui. La Cnil a été informée.",
+            "detail": "Fnac Darty a écrit le 21 décembre aux personnes concernées. Une faille dans une application, sur un serveur du groupe, a permis d'extraire des informations d'une base de données.\n\nIl s'agit des noms, prénoms, adresses e-mail et adresses postales. Le groupe exclut les données bancaires et les mots de passe.\n\nLes serveurs concernés ont été isolés et sécurisés, la surveillance a été renforcée et l'incident a été signalé à la Cnil. Le groupe le présente comme maîtrisé. Il invite à la prudence face aux e-mails, SMS, courriers ou appels au nom de Fnac, de Darty ou d'une autre enseigne, surtout s'ils parlent d'une livraison ou d'une commande.\n\nLa date de l'intrusion, le nombre de clients et la période couverte n'ont pas été communiqués.",
+            "chronologie": [
+                {
+                    "date": "2026-12-21",
+                    "fait": "Le groupe prévient par e-mail les personnes concernées."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "La Libre Belgique",
+                    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/cyberattaques-une-nouvelle-cyberattaque-cible-un-geant-francais-de-lelectromenager-4FQFYWGUCNH6JIUAN7CBH4KFMM/",
+                    "langue": "fr"
                 }
             ]
         },
@@ -1152,6 +1371,186 @@
             ]
         },
         {
+            "victime": "Mynaportal (Agence numérique du Japon)",
+            "ville": "Tokyo",
+            "pays": "JP",
+            "lat": 35.68,
+            "lon": 139.74,
+            "date": "2026-12-19",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "environ 300 000 personnes potentiellement touchées",
+            "texte": "Les données d'environ 300 000 personnes ont pu fuiter du système de démarches en ligne de l'État japonais. Pour environ 9 000 d'entre elles, le numéro d'identification national est concerné, et pour environ 11 000 le numéro de compte bancaire.",
+            "detail": "Mynaportal est le portail public qui permet aux Japonais de faire leurs démarches en ligne. Un accès non autorisé a été détecté le 19 décembre, puis annoncé le 22 par le ministre du Numérique.\n\nLe 25 décembre, l'Agence numérique a indiqué que les données d'environ 300 000 personnes ont pu fuiter, surtout des noms et des adresses. S'y ajoutent environ 9 000 numéros d'identification nationaux et 11 000 numéros de compte bancaire. Elles viennent de demandes envoyées aux communes et du guichet de création d'entreprise, y compris de demandes commencées puis abandonnées.\n\nPlusieurs services du portail ont été suspendus et les personnes concernées sont prévenues au fur et à mesure. Pour une démarche urgente, l'agence renvoie vers le guichet de la mairie ou le courrier.\n\nLe nombre d'e-mails et de téléphones touchés est encore en cours de calcul. L'auteur et la méthode ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-19",
+                    "fait": "L'accès non autorisé est détecté."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Le ministre du Numérique annonce l'incident."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "L'Agence numérique évoque environ 300 000 personnes potentiellement touchées."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "INTERNET Watch",
+                    "url": "https://internet.watch.impress.co.jp/docs/news/2168096.html",
+                    "langue": "ja"
+                },
+                {
+                    "nom": "ITmedia",
+                    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+                    "langue": "ja"
+                }
+            ]
+        },
+        {
+            "victime": "Mr.Bricolage",
+            "ville": "La Chapelle-Saint-Mesmin",
+            "pays": "FR",
+            "lat": 47.89,
+            "lon": 1.84,
+            "date": "2026-12-18",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Un accès non autorisé a eu lieu le 18 décembre chez un prestataire informatique de l'enseigne. Coordonnées, historique d'achat et numéro de carte de fidélité de clients sont concernés. Pas les données bancaires ni les mots de passe, selon Mr.Bricolage.",
+            "detail": "Mr.Bricolage a informé ses clients par e-mail d'un accès non autorisé survenu le 18 décembre chez un prestataire informatique, dont le nom n'est pas donné.\n\nLes données concernées sont au moins le nom, le prénom, la date de naissance, l'adresse postale, le téléphone, l'e-mail, l'historique d'achat et le numéro de carte de fidélité. L'enseigne exclut le code secret, les données bancaires et le mot de passe du compte.\n\nLes accès ont été bloqués et la Cnil a été prévenue. L'incident est présenté comme maîtrisé. Il est conseillé de se méfier des messages et appels inattendus, et de porter plainte en cas d'usurpation d'identité.\n\nLe nombre de clients et la copie effective des données ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "Accès non autorisé chez un prestataire informatique de l'enseigne."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-26-mr-bricolage",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Dataiku",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.84,
+            "lon": 2.38,
+            "date": "2026-12-18",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "L'éditeur de logiciels de données et d'IA confirme un accès non autorisé aux espaces de certains clients de son service Dataiku Cloud. Une partie de leurs données a été consultée. Les clients touchés ont été contactés.",
+            "detail": "Un tiers a profité d'un problème de Dataiku Cloud, le service en ligne de l'éditeur, pour entrer le 18 décembre dans les espaces de certains clients. Une partie des données qui s'y trouvaient a été consultée. L'entreprise l'a annoncé dans un communiqué du 24 décembre.\n\nL'accès a été repéré et bloqué le jour même, les connexions aux espaces touchés ont été désactivées et un correctif a été installé. Dataiku dit n'avoir constaté aucun accès aux espaces des autres clients.\n\nLes clients concernés ont été contactés un par un à partir du 19 décembre et sont accompagnés dans leurs recherches. L'éditeur ne demande rien aux autres à ce stade. Il annonce une surveillance renforcée.\n\nLe nombre de clients touchés, leur identité et la nature des données n'ont pas été précisés : l'entreprise indique que cela varie d'un client à l'autre.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "Accès non autorisé, détecté et bloqué le même jour."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "Dataiku commence à contacter les clients concernés."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'entreprise publie un communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Dataiku, communiqué",
+                    "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224",
+                    "langue": "ja"
+                },
+                {
+                    "nom": "Borns IT- und Windows-Blog",
+                    "url": "https://borncity.com/blog/2026/12/28/sicherheits-news-sammelbeitrag-zum-28-12-2026",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "SPF Finances (fisc belge)",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.85,
+            "lon": 4.35,
+            "date": "2026-12-18",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "environ 600 000 contribuables, selon l'administration",
+            "texte": "Le nom et le code postal d'environ 600 000 contribuables belges ont été volés. Pour quelque 27 000 d'entre eux, l'adresse et le numéro de compte bancaire sont aussi concernés.",
+            "detail": "L'administration fiscale belge a annoncé le 18 décembre une cyberattaque survenue dans les jours précédents. Environ 600 000 contribuables sont touchés, selon elle.\n\nPour la plupart, il s'agit du nom et du code postal. Pour environ 27 000 personnes, liées à des dossiers antérieurs à la mi-2020, l'adresse et le numéro de compte bancaire ont aussi été pris. Les autorités précisent que ces données ne suffisent pas, seules, pour accéder à un compte ou utiliser une carte d'identité.\n\nLe Centre pour la cybersécurité Belgique, l'Autorité de protection des données et la police fédérale ont été informés. D'après le centre de recherche Cyber3Lab, les outils de sécurité du SPF ont repéré l'attaque et arrêté le transfert.\n\nL'administration met en garde contre des arnaques ciblées qui combineraient ces données avec d'autres. La date précise de l'attaque et la méthode ne sont pas données.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "L'administration annonce l'attaque et le vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La DH (AFP)",
+                    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/18/ladministration-fiscale-belge-victime-dune-cyberattaque-IQUFFCXHBZDWPOITNQBYWSGLJY/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Cyber3Lab (Howest)",
+                    "url": "https://www.cyber3lab.be/en/news/meer-dan-tien-hacks-in-twee-weken-december-2026",
+                    "langue": "nl"
+                }
+            ]
+        },
+        {
+            "victime": "bpost",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.85,
+            "lon": 4.35,
+            "date": "2026-12-18",
+            "type": "Intrusion",
+            "secteur": "Transport",
+            "chiffre": "",
+            "texte": "La poste belge confirme un accès non autorisé à ses plateformes. Juste avant Noël, de nombreuses boutiques en ligne ne pouvaient plus créer d'étiquettes d'envoi. Bureaux, distributeurs de colis et livraisons en cours fonctionnaient.",
+            "detail": "L'attaque a été détectée le vendredi 18 décembre au soir et confirmée le lendemain par un porte-parole de la poste belge. Des personnes non autorisées sont entrées sur ses plateformes.\n\nDe nombreuses boutiques en ligne ne pouvaient plus préparer leurs étiquettes d'expédition. La boutique de bpost et son service de cartes postales étaient aussi hors service. Les bureaux de poste, les distributeurs de colis et les envois déjà en route n'étaient pas touchés.\n\nL'entreprise a pris contact avec les boutiques concernées. Elle cherchait encore à savoir si des données personnelles avaient été prises, et s'est engagée à prévenir les personnes dans ce cas.\n\nLes articles consultés, du 19 et du 25 décembre, ne donnent ni l'auteur, ni l'ampleur, ni la date de retour complet du service.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "L'accès non autorisé est détecté le soir."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "Un porte-parole confirme l'attaque ; des services en ligne sont coupés."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La Libre Belgique",
+                    "url": "https://www.lalibre.be/belgique/societe/2026/12/19/les-services-en-ligne-de-bpost-perturbes-en-raison-dune-attaque-informatique-I6DFTE6JYVH2ZNSESTCWY6CNQI/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Cyber3Lab (Howest)",
+                    "url": "https://www.cyber3lab.be/en/news/meer-dan-tien-hacks-in-twee-weken-december-2026",
+                    "langue": "nl"
+                }
+            ]
+        },
+        {
             "victime": "Orlen",
             "ville": "Płock",
             "pays": "PL",
@@ -1174,6 +1573,38 @@
                     "nom": "SecurityWeek",
                     "url": "https://securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
                     "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "ISSeP (institut scientifique wallon)",
+            "ville": "Liège",
+            "pays": "BE",
+            "lat": 50.61,
+            "lon": 5.55,
+            "date": "2026-12-15",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Cet institut public chargé de la surveillance de l'environnement a perdu son site, ses téléphones et ses outils en ligne après une cyberattaque. Il disait n'avoir constaté aucune fuite de données au 19 décembre.",
+            "detail": "L'Institut scientifique de service public surveille l'environnement et étudie les risques en Wallonie. Depuis le mardi 15 décembre, son site internet, ses lignes téléphoniques et ses outils en ligne étaient indisponibles. Il a annoncé la cyberattaque lui-même.\n\nUne société spécialisée a été appelée dès la découverte de la panne. L'institut a prévenu le Centre pour la cybersécurité Belgique et prévoyait de porter plainte le 21 décembre.\n\nUn groupe de pirates revendique le vol de fichiers. L'ISSeP disait n'avoir constaté aucune fuite à ce stade, n'avoir reçu aucune demande de rançon et n'avoir eu aucun contact avec des pirates.\n\nLa réalité de cette revendication et la date de rétablissement ne sont pas connues.",
+            "chronologie": [
+                {
+                    "date": "2026-12-15",
+                    "fait": "Le site, les téléphones et les outils en ligne tombent en panne."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "La RTBF fait le point avec les informations de l'institut."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "RTBF",
+                    "url": "https://rtbf.be/article/l-institut-scientifique-de-service-public-victime-d-une-cyberattaque-11832797",
+                    "langue": "fr"
                 }
             ]
         },
@@ -1284,6 +1715,39 @@
             ]
         },
         {
+            "victime": "Cegedim",
+            "ville": "Boulogne-Billancourt",
+            "pays": "FR",
+            "lat": 48.84,
+            "lon": 2.24,
+            "date": "2026-12-12",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Le groupe français de logiciels de santé confirme une attaque avec vol de données. Elle a touché l'outil d'assistance utilisé par des clients de sa filiale Cegedim Outsourcing. Ses logiciels médicaux, de paie et d'assurance ne sont pas concernés, selon lui.",
+            "detail": "L'attaque a visé l'application Ivanti ITSM, qui sert à traiter les demandes d'assistance de certains clients de Cegedim Outsourcing. Le groupe l'a annoncée le 12 décembre. Selon lui, elle s'est produite pendant que ses équipes installaient les derniers correctifs de l'éditeur.\n\nCegedim a isolé l'application et juge l'incident limité. Il indique que ses logiciels pour les médecins, la paie et l'assurance ne sont pas touchés.\n\nUn groupe de pirates revendique le vol et affirme détenir des documents de santé et des coordonnées bancaires. Cegedim n'a pas confirmé les volumes avancés.\n\nLe nombre de personnes concernées, la date exacte de l'attaque et la faille utilisée ne sont pas connus. En cas de message inattendu d'un laboratoire, d'une mutuelle ou d'un médecin, mieux vaut contacter directement l'organisme avant de transmettre une information.",
+            "chronologie": [
+                {
+                    "date": "2026-12-12",
+                    "fait": "Cegedim communique sur l'attaque."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "LeBigData",
+                    "url": "https://www.lebigdata.fr/apres-le-chu-de-bordeaux-les-pirates-frappent-un-geant-francais-de-la-sante",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "SecNews",
+                    "url": "https://www.secnews.gr/en/758538/cegedim-ivanti-itsm-paraviasi/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
             "victime": "Aéroport de Changi",
             "ville": "Singapour",
             "pays": "SG",
@@ -1344,6 +1808,160 @@
                 {
                     "date": "2026-12-10",
                     "fait": "Intrusion dans la nuit du 9 au 10 décembre."
+                }
+            ]
+        },
+        {
+            "victime": "Nexi",
+            "ville": "Milan",
+            "pays": "IT",
+            "lat": 45.46,
+            "lon": 9.19,
+            "date": "2026-12-10",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "environ 42 000 transactions, selon Nexi",
+            "texte": "Le groupe italien de paiement confirme un accès non autorisé aux données d'environ 42 000 transactions par carte. Dans un nombre limité de cas, le code de sécurité de la carte a aussi été pris.",
+            "detail": "Nexi, qui gère des paiements par carte dans plusieurs pays d'Europe, a détecté un accès non autorisé le 10 décembre. Le groupe a communiqué 11 jours plus tard, puis précisé l'ampleur le 25 décembre.\n\nEnviron 42 000 transactions sont concernées, soit selon lui 0,0001 % de ce qu'il traite en un an. Des données de cartes ont été prises, avec dans un nombre limité de cas le code de sécurité (CVV), et parfois des coordonnées de clients. Nexi estime que ces données ne suffisent pas pour payer, car d'autres protections existent.\n\nLes clients concernés, les réseaux de cartes et l'autorité italienne de protection des données ont été informés. Nexi conseille de vérifier les opérations de sa carte, de ne valider aucun paiement inconnu et d'ignorer les messages suspects.\n\nLe nombre de cartes, leurs pays d'émission et la méthode ne sont pas connus. Le groupe indique que le marché polonais n'est pas concerné.",
+            "chronologie": [
+                {
+                    "date": "2026-12-10",
+                    "fait": "L'accès non autorisé est détecté."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "Nexi publie un premier communiqué."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "Le groupe précise l'ampleur de l'incident."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Faktura.pl",
+                    "url": "https://portal.faktura.pl/technologia/przelewy24-a-wyciek-danych-w-grupie-nexi-jest-stanowisko-w-sprawie-polskich-klientow/",
+                    "langue": "pl"
+                },
+                {
+                    "nom": "naTemat",
+                    "url": "https://natemat.pl/680638,wlasciciel-przelewy24-potwierdza-atak-w-czesci-przypadkow-wyciekly-kody-cvv",
+                    "langue": "pl"
+                }
+            ]
+        },
+        {
+            "victime": "Université libre de Bruxelles",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.81,
+            "lon": 4.38,
+            "date": "2026-12-07",
+            "type": "Service coupé",
+            "secteur": "Éducation",
+            "chiffre": "",
+            "texte": "L'université a arrêté par précaution la plupart de ses services informatiques après une cyberattaque détectée le 7 décembre. La plateforme de cours est revenue le 16. Aucun vol de données n'était confirmé au 25 décembre.",
+            "detail": "L'ULB a confirmé une cyberattaque le 7 décembre. Tous les systèmes hébergés sur sa propre infrastructure ont été arrêtés par précaution, ce qui a rendu indisponible la majorité de ses services.\n\nUne analyse a été lancée avec le Centre pour la cybersécurité Belgique pour mesurer l'étendue de l'attaque. Des dizaines de milliers d'étudiants et de membres du personnel ont dû changer de mot de passe.\n\nL'environnement de cours en ligne a été rétabli le 16 décembre. Selon un bilan publié le 25 décembre par le centre de recherche Cyber3Lab, le portail MonULB ne l'était pas encore, et il s'agissait de la deuxième attaque en quelques semaines.\n\nLa nature de l'attaque et son auteur ne sont pas connus, et le vol de données n'était pas confirmé.",
+            "chronologie": [
+                {
+                    "date": "2026-12-07",
+                    "fait": "L'attaque est détectée et les systèmes sont arrêtés par précaution."
+                },
+                {
+                    "date": "2026-12-16",
+                    "fait": "La plateforme de cours en ligne est rétablie."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La DH (Belga)",
+                    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/07/luniversite-libre-de-bruxelles-victime-dune-cyberattaque-MOVEROZS3BD5ZM6OWOBPSKEXPI/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Cyber3Lab (Howest)",
+                    "url": "https://www.cyber3lab.be/en/news/meer-dan-tien-hacks-in-twee-weken-december-2026",
+                    "langue": "nl"
+                }
+            ]
+        },
+        {
+            "victime": "Samsung Electronics",
+            "ville": "Suwon",
+            "pays": "KR",
+            "lat": 37.26,
+            "lon": 127.05,
+            "date": "2026-12-06",
+            "type": "Vol de données",
+            "secteur": "Industrie",
+            "chiffre": "plus de 1 600 numéros de téléphone",
+            "texte": "Des noms et numéros de téléphone de salariés de la division semi-conducteurs ont été volés début décembre. Les pirates ont utilisé un certificat de sécurité dérobé chez un fournisseur. L'autorité coréenne enquête.",
+            "detail": "Entre le 6 et le 8 décembre, des pirates sont entrés dans le cloud de Samsung avec un certificat de sécurité volé chez un fournisseur, selon l'agence Yonhap. L'affaire a été rendue publique par un député sud-coréen, qui cite l'agence publique de cybersécurité.\n\nPlus de 1 600 numéros sont concernés : 145 noms de salariés avec leur numéro, 830 numéros de mobile sans nom associé et 642 numéros professionnels.\n\nSamsung a repéré l'incident le 9 décembre, bloqué les accès extérieurs le 10 et prévenu l'autorité de protection des données le 11. Le certificat a été remplacé et la surveillance des connexions renforcée. L'autorité a ouvert une enquête le 23 décembre, dont Samsung dit attendre les résultats.\n\nLe nom du fournisseur et l'identité des pirates ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-06",
+                    "fait": "Début du vol de données, qui dure jusqu'au 8 décembre."
+                },
+                {
+                    "date": "2026-12-09",
+                    "fait": "Samsung repère l'incident."
+                },
+                {
+                    "date": "2026-12-11",
+                    "fait": "L'autorité coréenne de protection des données est prévenue."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "L'autorité ouvre une enquête."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Euronews",
+                    "url": "https://pt.euronews.com/2026/12/28/coreia-do-sul-ciberataque-a-fornecedor-expoe-dados-de-funcionarios-da-samsung",
+                    "langue": "pt"
+                }
+            ]
+        },
+        {
+            "victime": "Intersolve (cartes cadeaux)",
+            "ville": "Pays-Bas",
+            "pays": "NL",
+            "lat": 52.09,
+            "lon": 5.12,
+            "date": "2026-12-02",
+            "type": "Service coupé",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Les cartes cadeaux de nombreuses enseignes néerlandaises, dont Albert Heijn, HEMA et bol, ne fonctionnaient plus après le piratage de ce prestataire. Des données d'une partie des clients ont fuité. Les soldes sont en sécurité, selon Intersolve.",
+            "detail": "Intersolve fournit la technique d'environ 80 % des cartes cadeaux aux Pays-Bas, selon le média BusinessWise. Après un incident le 2 décembre, l'entreprise a mis toute sa plateforme hors ligne par précaution. Les cartes ne pouvaient plus être vendues ni utilisées.\n\nDes données personnelles d'une partie des clients ont fuité, et ces personnes ont été prévenues. Selon Intersolve, l'argent placé sur les cartes est en sécurité.\n\nLe rétablissement se fait par étapes : deux programmes, dont des cartes de la Croix-Rouge, fonctionnaient de nouveau le 11 décembre. À la mi-décembre, l'entreprise prévoyait que les cartes cadeaux resteraient bloquées pendant la semaine de Noël.\n\nLe nombre de clients, la nature exacte des données et la date de retour des cartes n'étaient pas donnés dans l'article consulté.",
+            "chronologie": [
+                {
+                    "date": "2026-12-02",
+                    "fait": "L'incident survient et la plateforme est mise hors ligne."
+                },
+                {
+                    "date": "2026-12-11",
+                    "fait": "Deux premiers programmes de cartes refonctionnent."
+                },
+                {
+                    "date": "2026-12-14",
+                    "fait": "L'entreprise annonce que les cartes cadeaux resteront bloquées à Noël."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "BusinessWise",
+                    "url": "https://www.businesswise.nl/it/cadeaukaarten-werken-niet-intersolve-hack~2bda681",
+                    "langue": "nl"
                 }
             ]
         },
@@ -1438,6 +2056,33 @@
         }
     ],
     "failles": [
+        {
+            "id": "iphone-ios-27-3-1-decembre-2026",
+            "nature": "Faille",
+            "nom": "iPhone et iPad : mise à jour urgente iOS 27.3.1",
+            "produit": "iOS et iPadOS",
+            "date": "2026-12-21",
+            "cve": [
+                "CVE-2026-145459"
+            ],
+            "gravite": "Élevée",
+            "exploitee": true,
+            "texte": "Une faille du service de sauvegarde de l'iPhone et de l'iPad permet à un pirate de lancer son propre code sur l'appareil. Apple indique qu'elle a pu servir dans une attaque très élaborée contre des personnes précises, sans dire qui ni combien. L'agence américaine CISA la classe parmi les failles exploitées. Le correctif date du 21 décembre 2026.",
+            "concerne": "Les iPhone et iPad qui n'ont pas la dernière mise à jour. iOS 27.3.1 est proposé à partir de l'iPhone 11. Les iPhone XS et XR reçoivent iOS 18.7.13, mais Apple n'a pas dit s'ils sont touchés par cette faille.",
+            "corriger": "Ouvrir Réglages, Général, Mise à jour logicielle, puis installer iOS ou iPadOS 27.3.1, ou la version proposée pour un modèle plus ancien. Continuer à faire des sauvegardes. Les personnes très exposées, comme les journalistes, peuvent aussi activer le mode Isolement.",
+            "sources": [
+                {
+                    "nom": "Malwarebytes",
+                    "url": "https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-exploited-iphone-flaw-in-latest-security-update",
+                    "langue": "en"
+                },
+                {
+                    "nom": "AnalogicTech",
+                    "url": "https://analogictech.com/ios-27-3-1-faille-sauvegarde",
+                    "langue": "fr"
+                }
+            ]
+        },
         {
             "id": "php2shell-octobre-2026",
             "nom": "PHP2Shell : prise de contrôle d'un serveur PHP à distance",
@@ -1581,9 +2226,9 @@
             "gravite": "Élevée",
             "exploitee": false,
             "resolue": false,
-            "texte": "La mise à jour de sécurité KB5135566 échoue sur certains PC, parfois à 99 %, avec le code 0x800f081f. Les correctifs suivants peuvent échouer aussi, et le PC reste alors sans les dernières protections. Microsoft a reconnu le problème et le classe comme atténué depuis la mi-décembre, sans date annoncée pour une correction automatique.",
+            "texte": "La mise à jour de sécurité KB5135566 échoue sur certains PC, parfois à 99 %, avec le code 0x800f081f. Les correctifs suivants peuvent échouer aussi, et le PC reste alors sans les dernières protections. Microsoft diffuse désormais une réparation automatique par Windows Update et classe le problème comme atténué depuis le 16 décembre. La correction de fond viendra dans une prochaine mise à jour, sans date annoncée.",
             "concerne": "Des PC sous Windows 11, surtout ceux qui ont reçu une mise à jour facultative fin octobre 2026.",
-            "corriger": "Regarder dans Windows Update si KB5135566 a bien été installée. Sinon, suivre la réparation indiquée par Microsoft, qui garde les fichiers, les applications et les réglages. Faire une sauvegarde avant.",
+            "corriger": "Lancer Windows Update : la réparation automatique doit débloquer l'installation. Sinon, ouvrir Paramètres, Système, Récupération, puis « Réinstaller maintenant » dans la partie sur Windows Update. Cette réparation garde les fichiers, les applications et les réglages. Faire une sauvegarde avant.",
             "sources": [
                 {
                     "nom": "Microsoft, problèmes connus",
@@ -1599,6 +2244,11 @@
                     "nom": "Génération NT",
                     "url": "https://www.generation-nt.com/actualites/windows-11-mise-jour-kb5135566-decembre-2026-bloque-99-reparer-2086323",
                     "langue": "fr"
+                },
+                {
+                    "nom": "Notebookcheck",
+                    "url": "https://www.notebookcheck.net/Windows-11-KB5135566-error-0x800f081f-gets-automatic-repair.1481615.0.html",
+                    "langue": "en"
                 }
             ]
         },
