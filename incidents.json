@@ -1436,5 +1436,390 @@
             "texte": "Le ministère de l'Intérieur a coupé le système qui gère les téléphones de ses agents après des connexions malveillantes. Le paiement en ligne des amendes et des portails clients de Suez ont aussi été suspendus. À La Ciotat, Lyon et Versailles, des collectivités ou leurs prestataires ont été touchés. Rien ne permet à ce stade de relier ces attaques entre elles.",
             "vedette": "Ministère de l'Intérieur"
         }
+    ],
+    "failles": [
+        {
+            "id": "php2shell-octobre-2026",
+            "nom": "PHP2Shell : prise de contrôle d'un serveur PHP à distance",
+            "produit": "PHP",
+            "date": "2026-10-21",
+            "cve": [
+                "CVE-2026-109618",
+                "CVE-2026-109619"
+            ],
+            "gravite": "Critique",
+            "exploitee": true,
+            "texte": "Deux failles au cœur de PHP permettent à un pirate de lancer ses propres commandes sur le serveur d'un site, sans mot de passe. Le problème vient de PHP lui-même : un site bien écrit peut donc être touché. L'agence américaine CISA les classe parmi les failles exploitées depuis le 26 octobre 2026.",
+            "concerne": "Les sites en PHP antérieur à 8.2.35, 8.3.36, 8.4.27 ou 8.5.12. Le CERT-FR ajoute toutes les versions 5, 7, 8.0 et 8.1, que PHP ne corrige plus. Certains hébergeurs et systèmes Linux ont corrigé leurs propres versions sans changer de numéro.",
+            "corriger": "Passer à une version égale ou supérieure à 8.2.35, 8.3.36, 8.4.27 ou 8.5.12, ou demander à l'hébergeur de confirmer que le correctif est en place. Les versions du 17 décembre 2026 sont préférables, car elles règlent aussi les failles suivantes.",
+            "sources": [
+                {
+                    "nom": "PHP, avis officiel",
+                    "url": "https://www.php.net/news/2026-10-21-5/security-advisory-critical-remote-code-execution-vulnerabilities-update-now",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Central CSP",
+                    "url": "https://centralcsp.com/fr/blog/php2shell-cve-2026-109618",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Elit-Technologies",
+                    "url": "https://www.elit-technologies.fr/failles-php2shell-verifier-corriger-serveurs-php/",
+                    "langue": "fr"
+                }
+            ],
+            "nature": "Faille"
+        },
+        {
+            "id": "php-decembre-2026",
+            "nom": "PHP : quinze failles corrigées, dont cinq critiques",
+            "produit": "PHP",
+            "date": "2026-12-17",
+            "cve": [
+                "CVE-2026-151070",
+                "CVE-2026-151113",
+                "CVE-2026-150630",
+                "CVE-2026-150691",
+                "CVE-2026-128988"
+            ],
+            "gravite": "Critique",
+            "exploitee": false,
+            "texte": "PHP a publié une nouvelle série de correctifs. Les cinq failles critiques demandent des réglages peu courants, par exemple PHP en module d'Apache avec une page d'erreur particulière, ou une base MySQL en jeu de caractères gb18030. Aucune attaque n'était confirmée au 22 décembre 2026, mais des démonstrations sont publiques pour l'une d'elles.",
+            "concerne": "PHP antérieur à 8.2.37, 8.3.38, 8.4.29, 8.5.14 ou 8.6.1. PHP 8.1 et les versions plus anciennes ne reçoivent plus de correctif de PHP.",
+            "corriger": "Installer 8.2.37, 8.3.38, 8.4.29, 8.5.14 ou 8.6.1 selon la version utilisée. PHP 8.2 n'est plus suivi après le 31 décembre 2026 : prévoir le passage à une version plus récente.",
+            "sources": [
+                {
+                    "nom": "PHP, annonce officielle",
+                    "url": "https://www.php.net/news/2026-12-17-1/php-8-2-37-php-8-3-38-php-8-4-29-php-8-5-14-and-php-8-6-1-released",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Flawfence",
+                    "url": "https://flawfence.com/blog/php-correctifs-securite-decembre-2026/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Central CSP",
+                    "url": "https://centralcsp.com/fr/blog/php-security-release-december-2026",
+                    "langue": "fr"
+                }
+            ],
+            "nature": "Faille"
+        },
+        {
+            "id": "wp-rocket-novembre-2026",
+            "nature": "Faille",
+            "nom": "WP Rocket : prise de contrôle d'un site WordPress",
+            "produit": "WordPress, extension WP Rocket",
+            "date": "2026-11-19",
+            "cve": [
+                "CVE-2026-125812"
+            ],
+            "gravite": "Critique",
+            "exploitee": true,
+            "texte": "Une faille de cette extension de cache très répandue permet d'exécuter du code sur le site sans compte. Le correctif date du 19 novembre 2026, et des tentatives d'attaque ont été observées dès le 25 novembre.",
+            "concerne": "Les versions 3.15 à 3.24.1, quand le chargement différé des images de fond CSS ou l'hébergement local des polices Google est activé.",
+            "corriger": "Installer la version 3.24.2 ou une plus récente. La mise à jour ne supprime pas un fichier déjà déposé par un pirate : vérifier aussi qu'aucun fichier PHP inconnu ne se trouve dans wp-content.",
+            "sources": [
+                {
+                    "nom": "WP Rocket, avis officiel",
+                    "url": "https://wp-rocket.me/docs/wp-rocket-security-advisory-and-mitigation-steps-for-cve-2026-125812/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Forget About IT",
+                    "url": "https://forgetaboutit.fr/blog/faille-wp-rocket-cve-2026-125812/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "HOL",
+                    "url": "https://hol.org/blog/cve-2026-125812-wp-rocket-rce",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "id": "nemesiis-decembre-2026",
+            "nature": "Faille",
+            "nom": "NemesIIS : serveurs web Windows attaqués",
+            "produit": "Microsoft .NET Framework et IIS",
+            "date": "2026-12-08",
+            "cve": [
+                "CVE-2026-142748"
+            ],
+            "gravite": "Critique",
+            "exploitee": true,
+            "texte": "Cette faille d'ASP.NET permet d'exécuter du code sur un serveur web Windows sans compte. Microsoft l'a corrigée le 8 décembre 2026, et le CERT-FR a signalé des tentatives d'attaque dès le lendemain. Microsoft a ensuite confirmé qu'un ver s'en sert pour passer d'un serveur à l'autre.",
+            "concerne": "Les serveurs Windows avec IIS qui font tourner des sites ou applications ASP.NET sur .NET Framework, surtout s'ils sont accessibles depuis internet.",
+            "corriger": "Installer la mise à jour .NET Framework du 8 décembre 2026 puis redémarrer. Si le serveur a pu être visité avant, rechercher une intrusion et renouveler les clés ASP.NET (machineKeys) : le correctif seul ne suffit pas.",
+            "sources": [
+                {
+                    "nom": "Orange Cyberdefense",
+                    "url": "https://www.orangecyberdefense.com/fr/insights/actualites/nemesiis-cve-2026-142748-une-faille-critique-de-microsoft-iis-exploitee-massivement",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/ver-nemesiis-serveurs-iis-correctif-redemarrage-windows-recherche-compromission/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Cyberwatch",
+                    "url": "https://cyberwatch.com/blog-posts/nemesiis-ce-quil-faut-savoir-sur-cve-2026-142748",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "id": "windows-11-kb5135566",
+            "nature": "Panne",
+            "nom": "Windows 11 : la mise à jour de décembre se bloque à 99 %",
+            "produit": "Windows 11",
+            "date": "2026-12-08",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": false,
+            "texte": "La mise à jour de sécurité KB5135566 échoue sur certains PC, parfois à 99 %, avec le code 0x800f081f. Les correctifs suivants peuvent échouer aussi, et le PC reste alors sans les dernières protections. Microsoft a reconnu le problème et le classe comme atténué depuis la mi-décembre, sans date annoncée pour une correction automatique.",
+            "concerne": "Des PC sous Windows 11, surtout ceux qui ont reçu une mise à jour facultative fin octobre 2026.",
+            "corriger": "Regarder dans Windows Update si KB5135566 a bien été installée. Sinon, suivre la réparation indiquée par Microsoft, qui garde les fichiers, les applications et les réglages. Faire une sauvegarde avant.",
+            "sources": [
+                {
+                    "nom": "Microsoft, problèmes connus",
+                    "url": "https://learn.microsoft.com/fr-fr/windows/release-health/status-windows-11-24h2",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectra",
+                    "url": "https://selectra.info/telecom/actualites/marche/windows-11-mise-a-jour-2026-bloquee-reinstaller",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Génération NT",
+                    "url": "https://www.generation-nt.com/actualites/windows-11-mise-jour-kb5135566-decembre-2026-bloque-99-reparer-2086323",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "id": "azure-13-decembre-2026",
+            "nature": "Panne",
+            "nom": "Microsoft Azure : onze heures de panne mondiale",
+            "produit": "Microsoft Azure",
+            "date": "2026-12-13",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "texte": "Le stockage du cloud de Microsoft est tombé dans 37 régions du monde, ce qui a coupé des machines virtuelles, des bases de données et de nombreux services en ligne, France comprise. Tout a été rétabli le 14 décembre 2026 au matin. L'incident est attribué à une mise à jour défectueuse, pas à une attaque.",
+            "concerne": "Les entreprises et services hébergés sur Azure.",
+            "corriger": "Rien à installer. Pour une activité importante, prévoir une sauvegarde et un plan de secours chez un autre fournisseur.",
+            "sources": [
+                {
+                    "nom": "Developpez.com",
+                    "url": "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Mon Carnet",
+                    "url": "https://moncarnet.com/2026/12/14/une-panne-majeure-de-microsoft-azure-perturbe-des-services-en-ligne-pendant-plus-de-11-heures/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/blog/microsoft-azure-panne-mondiale-cloud-decembre-2026",
+                    "langue": "fr"
+                }
+            ],
+            "duree": "11 h 10"
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "meta-14-decembre-2026",
+            "nom": "Facebook, Instagram et WhatsApp coupés dans le monde",
+            "produit": "Réseaux sociaux et messageries de Meta",
+            "date": "2026-12-14",
+            "texte": "Facebook, Instagram, WhatsApp et Messenger ont cessé de bien fonctionner pendant environ trois heures, tôt le matin du 14 décembre 2026. Des outils pour les entreprises, comme la publicité Facebook et WhatsApp Business, ont aussi été touchés. Meta parle d'un problème technique interne et écarte une cyberattaque.",
+            "concerne": "Les utilisateurs de ces applications, et les entreprises qui s'en servent pour leur publicité ou leurs clients.",
+            "corriger": "Rien à installer. Si une application ne répond plus, vérifier d'abord si la panne est générale avant de changer son mot de passe ou de réinstaller. Pour une entreprise, garder un autre moyen de joindre ses clients.",
+            "sources": [
+                {
+                    "nom": "Boursorama",
+                    "url": "https://www.boursorama.com/bourse/actualites/instagram-facebook-et-whatsapp-de-meta-retablis-apres-une-panne-ayant-touche-des-milliers-d-utilisateurs-a0fc48fd0c4e851e355e6c0244415ee6",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Branchez-vous",
+                    "url": "https://branchez-vous.com/actualites/meta-facebook-instagram-whatsapp-panne-decembre-2026/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Softonic",
+                    "url": "https://fr.softonic.com/articles/whatsapp-facebook-et-instagram-de-nouveau-disponibles-trois-heures-de-panne-mondiale",
+                    "langue": "fr"
+                }
+            ],
+            "duree": "environ 3 h"
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "free-1er-decembre-2026",
+            "nom": "Free : fibre et mobile perturbés dans plusieurs régions",
+            "produit": "Freebox et Free Mobile",
+            "date": "2026-12-01",
+            "texte": "Des abonnés Free ont perdu internet et parfois le réseau mobile dans la nuit du 1er au 2 décembre 2026, dans plusieurs régions de France. À 2 h 22, un site indépendant de suivi du réseau comptait 157 incidents. Le retour à la normale a été progressif. Dans les articles consultés, Free n'avait pas donné de cause, et rien n'indiquait une cyberattaque.",
+            "concerne": "Des abonnés Freebox et Free Mobile, par secteurs.",
+            "corriger": "Rien à installer. Si la box reste bloquée après le retour du réseau, la redémarrer, puis contacter Free.",
+            "sources": [
+                {
+                    "nom": "Urban Hit",
+                    "url": "https://www.urbanhit.fr/press/free-une-panne-de-box-et-de-reseau-mobile-dans-la-nuit",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/blog/panne-free-internet-fibre-reseau-mobile-decembre-2026",
+                    "langue": "fr"
+                }
+            ],
+            "duree": "une nuit"
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "microsoft-365-novembre-2026",
+            "nom": "Outlook, Teams et Microsoft 365 en panne mondiale",
+            "produit": "Microsoft 365",
+            "date": "2026-11-12",
+            "duree": "plus de 24 h",
+            "texte": "Des boîtes mail sont devenues inaccessibles dans plus de 70 pays, et Teams, SharePoint et Copilot ont aussi été touchés. Microsoft a annoncé le rétablissement complet le 14 novembre 2026. L'entreprise écarte une cyberattaque et met en cause un problème sur son propre réseau.",
+            "concerne": "Les entreprises, écoles et services publics qui utilisent Microsoft 365.",
+            "corriger": "Rien à installer. Garder un autre moyen de joindre ses clients et ses collègues, et une copie locale des documents importants.",
+            "sources": [
+                {
+                    "nom": "Neoqit",
+                    "url": "https://neoqit.com/blog/panne-microsoft-365-novembre-2026/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectra",
+                    "url": "https://selectra.info/telecom/actualites/marche/panne-microsoft-365-direct-13-novembre-outlook",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Blog Nouvelles Technologies",
+                    "url": "https://www.blog-nouvelles-technologies.fr/393435/microsoft-365-fin-panne-outlook-teams-copilot/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "cloudflare-novembre-2025",
+            "nom": "Cloudflare : une partie du web affiche une erreur",
+            "produit": "Cloudflare",
+            "date": "2025-11-18",
+            "duree": "près de 6 h",
+            "texte": "Des milliers de sites et de services, dont X, ChatGPT et Spotify, ont affiché une erreur 500. Cloudflare, par qui passe une grande partie du web, a d'abord craint une attaque. La cause était un fichier interne devenu trop gros après un changement de réglage.",
+            "concerne": "Les sites et applications protégés ou accélérés par Cloudflare, et leurs visiteurs.",
+            "corriger": "Rien à installer. Un site inaccessible n'est pas forcément piraté : regarder d'abord si d'autres grands sites sont touchés.",
+            "sources": [
+                {
+                    "nom": "Cloudflare, rapport officiel",
+                    "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/actualites/lire-cloudflare-detaille-la-cause-de-sa-panne-geante-du-18-novembre-98549.html",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Presse-citron",
+                    "url": "https://www.presse-citron.net/cause-panne-mondiale-cloudflare-pas-cyberattaque/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "aws-octobre-2025",
+            "nom": "Amazon Web Services : des applis coupées dans le monde",
+            "produit": "Amazon Web Services",
+            "date": "2025-10-20",
+            "duree": "environ 15 h",
+            "texte": "Une erreur dans l'annuaire interne (DNS) d'un centre d'Amazon en Virginie a coupé de nombreux services qui en dépendent, dont Snapchat, Slack et Fortnite. Amazon a ensuite annoncé le retour de tous ses systèmes. Le retour à la normale a pris une quinzaine d'heures, selon l'analyse de ThousandEyes.",
+            "concerne": "Les applications et sites qui s'appuient sur cette région d'Amazon Web Services.",
+            "corriger": "Rien à installer. Pour une activité importante, ne pas tout faire reposer sur un seul centre de données.",
+            "sources": [
+                {
+                    "nom": "ThousandEyes",
+                    "url": "https://www.thousandeyes.com/blog/aws-outage-analysis-october-20-2025",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Engadget",
+                    "url": "https://www.engadget.com/big-tech/aws-fell-on-its-face-knocking-many-apps-websites-and-games-offline-142935040.html",
+                    "langue": "en"
+                },
+                {
+                    "nom": "The Nation",
+                    "url": "https://www.nationthailand.com/news/world/40057079",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "nature": "Panne",
+            "cve": [],
+            "gravite": "Élevée",
+            "exploitee": false,
+            "resolue": true,
+            "id": "crowdstrike-juillet-2024",
+            "nom": "CrowdStrike : écran bleu sur 8,5 millions de PC Windows",
+            "produit": "Windows avec CrowdStrike Falcon",
+            "date": "2024-07-19",
+            "duree": "",
+            "texte": "Une mise à jour défectueuse d'un logiciel de sécurité a fait planter des ordinateurs Windows partout dans le monde. Des avions sont restés au sol, et des banques, hôpitaux et médias ont été perturbés. Un correctif a vite été diffusé, mais il fallait encore remettre en route les PC bloqués. Ce n'était pas une cyberattaque.",
+            "concerne": "Les entreprises équipées de ce logiciel. Selon Microsoft, moins de 1 % des PC Windows ont été touchés.",
+            "corriger": "Rien à installer aujourd'hui. Se méfier des faux sites de dépannage qui apparaissent après une grosse panne.",
+            "sources": [
+                {
+                    "nom": "Blog du Modérateur",
+                    "url": "https://www.blogdumoderateur.com/panne-mondiale-pourquoi-ordinateurs-microsoft-plante/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "La Libre Belgique",
+                    "url": "https://www.lalibre.be/economie/entreprises-startup/2024/07/20/la-panne-informatique-mondiale-a-affecte-85-millions-dordinateurs-YO3FQPZDRBAMBH6TFBTLN6ZCDM/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IBM",
+                    "url": "https://www.ibm.com/think/news/recent-crowdstrike-outage-what-you-should-know",
+                    "langue": "en"
+                }
+            ]
+        }
     ]
 }

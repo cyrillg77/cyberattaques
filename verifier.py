@@ -55,6 +55,26 @@ noms = {i["victime"] for i in j["incidents"]}
 for s in j.get("semaines", []):
     if not re.fullmatch(r"\d{4}-\d{2}", s.get("cle", "")) or not s.get("titre") or len(s["titre"]) > 110 or len(s.get("texte", "")) > 600 or s.get("vedette") not in noms:
         err.append("semaine " + s.get("cle", "?"))
+ids = set()
+for f in j.get("failles", []):
+    n = "faille " + str(f.get("id"))
+    if not re.fullmatch(r"[a-z0-9-]{3,80}", str(f.get("id"))) or f["id"] in ids: err.append(n + " : id")
+    ids.add(f.get("id"))
+    for k, m in (("nom", 120), ("produit", 60), ("texte", 700), ("concerne", 400), ("corriger", 400)):
+        t = f.get(k)
+        if not isinstance(t, str) or not t or len(t) > m or re.search(LIEN, t, re.I): err.append(f"{n} : {k}")
+    if f.get("gravite") not in ("Critique", "Élevée", "Moyenne") or not isinstance(f.get("exploitee"), bool): err.append(n + " : gravite/exploitee")
+    if not isinstance(f.get("duree", ""), str) or len(f.get("duree", "")) > 40: err.append(n + " : duree")
+    if f.get("nature") not in ("Faille", "Panne") or (f.get("nature") == "Panne" and (not isinstance(f.get("resolue"), bool) or f.get("exploitee"))): err.append(n + " : nature/resolue")
+    if any(not re.fullmatch(r"CVE-\d{4}-\d{4,7}", c) for c in f.get("cve", [])): err.append(n + " : cve")
+    try:
+        if d.date.fromisoformat(f["date"]) > auj: err.append(n + " : date")
+    except Exception: err.append(n + " : date")
+    if not f.get("sources"): err.append(n + " : aucune source")
+    for s in f.get("sources", []):
+        h = urlparse(s.get("url", "")).hostname or ""
+        if not h or not s.get("nom") or s.get("langue") not in LANGUES or any(h == b or h.endswith("." + b) for b in REFUSES): err.append(n + " : source " + h)
+if len(j.get("failles", [])) > 60: err.append("plus de 60 failles")
 if avis: print("Sans détail suffisant (avis, pas une erreur) : " + ", ".join(avis))
-print("\n".join(err) or f"OK : {len(j['incidents'])} incidents")
+print("\n".join(err) or f"OK : {len(j['incidents'])} incidents, {len(j.get('failles', []))} failles")
 sys.exit(bool(err))
