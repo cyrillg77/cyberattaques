@@ -1,0 +1,458 @@
+{
+    "genere": "2026-12-28T16:08:10+00:00",
+    "incidents": [
+        {
+            "victime": "Blackboard",
+            "ville": "États-Unis",
+            "pays": "US",
+            "lat": 38.9,
+            "lon": -77.2,
+            "date": "2026-12-26",
+            "type": "Service coupé",
+            "secteur": "Éducation",
+            "chiffre": "",
+            "texte": "La plateforme de cours est mise hors ligne dans le monde entier par précaution. Une partie des clients serait touchée.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "DataBreaches.net",
+                    "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+                },
+                {
+                    "nom": "BreachNews",
+                    "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/"
+                }
+            ]
+        },
+        {
+            "victime": "Mouvement réformateur",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.85,
+            "lon": 4.35,
+            "date": "2026-12-25",
+            "type": "Vol de données",
+            "secteur": "Associations et partis",
+            "chiffre": "plus de 100 000 personnes",
+            "texte": "Des données détenues par le parti politique francophone ont été divulguées.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La Libre",
+                    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/25/le-mr-victime-dune-cyberattaque-des-donnees-personnelles-dadherents-et-delus-liberaux-divulguees-EBTYA4QMTBC65PWBGJGGGO5B2M/"
+                },
+                {
+                    "nom": "Belinfos",
+                    "url": "https://belinfos.be/cyberattaque-mr-noel-2026-donnees-adherents-elus/"
+                }
+            ]
+        },
+        {
+            "victime": "PointClickCare",
+            "ville": "Mississauga",
+            "pays": "CA",
+            "lat": 43.6,
+            "lon": -79.65,
+            "date": "2026-12-25",
+            "type": "Service coupé",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Le dossier médical utilisé en maisons de retraite est coupé le jour de Noël, puis rétabli par étapes dès le lendemain. Effet sur les données non communiqué.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "The Next Web",
+                    "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+                },
+                {
+                    "nom": "Hacked.com",
+                    "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/"
+                }
+            ]
+        },
+        {
+            "victime": "Snappi",
+            "ville": "Athènes",
+            "pays": "GR",
+            "lat": 37.98,
+            "lon": 23.73,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "20 737 clients potentiellement touchés",
+            "texte": "La banque en ligne annonce une attaque la veille de Noël. Des données personnelles et financières de clients pourraient avoir été exposées.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Ta Nea",
+                    "url": "https://www.tanea.gr/2026/12/25/economy/kyvernoepithesi-sti-snappi-sto-mikroskopio-prosopika-dedomena-20-737-pelaton-ti-anaferei-i-psifiaki-trapeza/"
+                },
+                {
+                    "nom": "Skai",
+                    "url": "https://www.skai.gr/news/business/kyvernoepithesi-dexthike-i-snappi-pithani-diarroi-prosopikon-dedomenon-20737-pelaton"
+                }
+            ]
+        },
+        {
+            "victime": "SUEZ",
+            "ville": "La Défense",
+            "pays": "FR",
+            "lat": 48.89,
+            "lon": 2.24,
+            "date": "2026-12-24",
+            "type": "Service coupé",
+            "secteur": "Énergie et eau",
+            "chiffre": "27 portails coupés",
+            "texte": "L'espace client « Tout sur mon eau » et des portails d'eau locaux sont suspendus. Aucun vol de données confirmé au 25 décembre.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "France 3 Occitanie",
+                    "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html"
+                },
+                {
+                    "nom": "Putsch",
+                    "url": "https://putsch.media/20261226/actualites/cyberattaque-suez-factures-eau/"
+                }
+            ]
+        },
+        {
+            "victime": "BENU.ch et McDrogerie.ch",
+            "ville": "Suisse",
+            "pays": "CH",
+            "lat": 46.95,
+            "lon": 7.45,
+            "date": "2026-12-22",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Données de clients et de commandes copiées dans deux drogueries en ligne. Les cartes bancaires ne sont pas touchées, selon le groupe.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La Télé",
+                    "url": "https://latele.ch/articles/mcdrogerie-et-benu-ch-victimes-d-une-fuite-de-donnees"
+                },
+                {
+                    "nom": "Nau",
+                    "url": "https://www.nau.ch/news/schweiz/datenabfluss-bei-online-shops-mcdrogerie-und-benuch-bestatigt-67219383"
+                }
+            ]
+        },
+        {
+            "victime": "Zurich Life Japan",
+            "ville": "Tokyo",
+            "pays": "JP",
+            "lat": 35.68,
+            "lon": 139.76,
+            "date": "2026-12-22",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "jusqu'à 1,5 million d'enregistrements",
+            "texte": "Accès non autorisé aux portails des clients et des agents. Le chiffre compte des enregistrements, pas des personnes.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Japan Cyberwatch",
+                    "url": "https://japancyberwatch.com/articles/japan-cyber-week-2026-12-26"
+                },
+                {
+                    "nom": "TMCnet",
+                    "url": "https://insight.tmcnet.com/insight/zurich-life-japan-confirms-breach-exposing-15m-entries-55d5bb"
+                }
+            ]
+        },
+        {
+            "victime": "Kansas Department of Labor",
+            "ville": "Topeka",
+            "pays": "US",
+            "lat": 39.05,
+            "lon": -95.68,
+            "date": "2026-12-21",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Des données de demandeurs d'emploi ont été obtenues par un agent IA. Activité vue le 7, état d'urgence déclaré le 21.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Quartz",
+                    "url": "https://qz.com/kansas-disaster-declaration-ai-cyberattack-unemployment-122326"
+                },
+                {
+                    "nom": "KSNT",
+                    "url": "https://www.ksnt.com/news/kansas/kansas-declares-state-of-disaster-emergency-after-cyberattack-on-department-of-labor/"
+                }
+            ]
+        },
+        {
+            "victime": "Waton Financial",
+            "ville": "Hong Kong",
+            "pays": "HK",
+            "lat": 22.3,
+            "lon": 114.17,
+            "date": "2026-12-21",
+            "type": "Fraude",
+            "secteur": "Finance",
+            "chiffre": "10 millions HK$",
+            "texte": "Un ordre de paiement frauduleux est parti, puis a été bloqué. Les fonds ont été restitués.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "SEC, formulaire 6-K",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1987363/000114036126049306/ef20088407_6k.htm"
+                }
+            ]
+        },
+        {
+            "victime": "Kaliti, prestataire de Nexity",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-21",
+            "type": "Vol de données",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Des identifiants d'acheteurs de logements ont été copiés chez ce prestataire. Nexity a prévenu ses clients le 25 décembre.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/"
+                },
+                {
+                    "nom": "CyberSIXT",
+                    "url": "https://cybersixt.com/originals/nexity-kaliti-data-breach"
+                }
+            ]
+        },
+        {
+            "victime": "Canadian Blood Services",
+            "ville": "Ottawa",
+            "pays": "CA",
+            "lat": 45.42,
+            "lon": -75.7,
+            "date": "2026-12-21",
+            "type": "Service coupé",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Accès non autorisé au réseau. La prise de rendez-vous en ligne des donneurs tombe pendant la semaine de Noël, les centres restent ouverts.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Canadian Blood Services",
+                    "url": "https://at.blood.ca/updates/"
+                },
+                {
+                    "nom": "CBC",
+                    "url": "https://www.cbc.ca/lite/story/9.7473953?feature=related-link"
+                }
+            ]
+        },
+        {
+            "victime": "Orlando Health",
+            "ville": "Orlando",
+            "pays": "US",
+            "lat": 28.54,
+            "lon": -81.38,
+            "date": "2026-12-20",
+            "type": "Service coupé",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Le réseau hospitalier de Floride débranche ses systèmes pour contenir une attaque.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Orlando Health",
+                    "url": "https://www.orlandohealth.com/updates"
+                },
+                {
+                    "nom": "BleepingComputer",
+                    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+                }
+            ]
+        },
+        {
+            "victime": "Hôpital Caism, Unicamp",
+            "ville": "Campinas",
+            "pays": "BR",
+            "lat": -22.9,
+            "lon": -47.06,
+            "date": "2026-12-20",
+            "type": "Rançongiciel",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Un ordinateur de l'appareil de radiothérapie est bloqué. Des séances sont reportées, puis la machine repart.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "CBN Campinas",
+                    "url": "https://cbncampinas.com.br/2026/12/ataque-cibernetico-suspende-temporariamente-radioterapia-no-caism-em-campinas/"
+                },
+                {
+                    "nom": "Terra",
+                    "url": "https://www.terra.com.br/noticias/brasil/cidades/ataque-hacker-atinge-hospital-da-unicamp-que-atende-quase-5-milhoes-de-pessoas-no-interior-de-sp,cc41d8e50bab49c74cf0680c949c0cfb4ywdiwct.html"
+                }
+            ]
+        },
+        {
+            "victime": "Interbank",
+            "ville": "Lima",
+            "pays": "PE",
+            "lat": -12.05,
+            "lon": -77.04,
+            "date": "2026-12-20",
+            "type": "Service coupé",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "La banque coupe ses services pour stopper l'attaque et le reconnaît trois jours plus tard. Elle assure que les comptes sont en sécurité.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "El Comercio",
+                    "url": "https://elcomercio.pe/economia/interbank-reconoce-intento-de-ciberataque-banco-detecto-amenaza-digital-potenciada-por-inteligencia-artificial-ultimas-noticia/"
+                },
+                {
+                    "nom": "RPP",
+                    "url": "https://rpp.pe/economia/economia/sbs-sobre-ciberataque-a-interbank-querian-capturar-las-claves-de-manejo-del-banco-que-mueven-todas-las-transacciones-agregadas-noticia-1724168"
+                }
+            ]
+        },
+        {
+            "victime": "Sites du gouvernement libyen",
+            "ville": "Tripoli",
+            "pays": "LY",
+            "lat": 32.89,
+            "lon": 13.19,
+            "date": "2026-12-19",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Les serveurs d'un opérateur télécom public sont attaqués, plusieurs sites officiels deviennent inaccessibles.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Al Jazeera",
+                    "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services"
+                },
+                {
+                    "nom": "allAfrica",
+                    "url": "https://fr.allafrica.com/stories/202612210270.html"
+                }
+            ]
+        },
+        {
+            "victime": "Orlen",
+            "ville": "Płock",
+            "pays": "PL",
+            "lat": 52.55,
+            "lon": 19.7,
+            "date": "2026-12-17",
+            "type": "Service coupé",
+            "secteur": "Énergie et eau",
+            "chiffre": "",
+            "texte": "Négoce de gaz suspendu et paiements perturbés dans des stations-service. Les raffineries continuent de tourner. Orlen soupçonne une origine russe.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Insurance Journal",
+                    "url": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm"
+                },
+                {
+                    "nom": "SecurityWeek",
+                    "url": "https://securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw"
+                }
+            ]
+        },
+        {
+            "victime": "Linxo (Crédit Agricole)",
+            "ville": "Aix-en-Provence",
+            "pays": "FR",
+            "lat": 43.53,
+            "lon": 5.45,
+            "date": "2026-12-14",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "environ 400 000 utilisateurs potentiellement touchés",
+            "texte": "Noms, e-mails, IBAN, soldes et relevés d'opérations dérobés dans l'application de gestion de comptes.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Journal du Geek",
+                    "url": "https://www.journaldugeek.com/2026/12/18/cette-appli-du-credit-agricole-vient-de-se-faire-pirater-les-iban-et-soldes-de-milliers-dutilisateurs-dans-la-nature/"
+                },
+                {
+                    "nom": "Actu.fr",
+                    "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html"
+                }
+            ]
+        },
+        {
+            "victime": "Aéroport de Changi",
+            "ville": "Singapour",
+            "pays": "SG",
+            "lat": 1.36,
+            "lon": 103.99,
+            "date": "2026-12-10",
+            "type": "Vol de données",
+            "secteur": "Transport",
+            "chiffre": "environ 1,7 million de passagers",
+            "texte": "Données de réservation exposées, passeports compris. Intrusion détectée le 6, annoncée le 10.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Bloomberg",
+                    "url": "https://www.bloomberg.com/news/articles/2026-12-10/singapore-changi-airport-says-1-7-million-passengers-data-stolen"
+                },
+                {
+                    "nom": "Ticker News",
+                    "url": "https://tickernews.co/changi-airport-cyberattack-exposes-data-of-1-7-million-passengers/"
+                }
+            ]
+        },
+        {
+            "victime": "Direction générale du Trésor",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.84,
+            "lon": 2.38,
+            "date": "2026-12-10",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Entrée par une faille critique récente d'un logiciel Microsoft. Des services sont coupés par précaution.",
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Ouest-France",
+                    "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-bercy-de-nouveau-victime-dun-piratage-la-direction-generale-du-tresor-visee-b9fde1ec-f649-11f1-a42a-9e0dd52ecb90"
+                },
+                {
+                    "nom": "BFM Tech",
+                    "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html"
+                }
+            ]
+        }
+    ],
+    "semaines": []
+}
