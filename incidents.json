@@ -1,6 +1,148 @@
 {
-    "genere": "2026-12-28T16:08:10+00:00",
+    "genere": "2026-12-28T17:31:30+00:00",
     "incidents": [
+        {
+            "victime": "Mistral AI",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-27",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "L'entreprise française d'intelligence artificielle confirme une intrusion dans un nombre limité d'espaces de travail de son outil Vibe. Du code, des fichiers et des clés d'accès de clients ont pu être exposés, sans que leur copie soit établie.",
+            "detail": "L'intrusion a touché des espaces de travail en ligne de Vibe, créés les 3 et 4 novembre et encore actifs au moment de l'attaque. Mistral a écrit aux clients concernés le 24 décembre, puis a confirmé l'incident publiquement le 27.\n\nCes espaces pouvaient contenir du code importé depuis GitHub, des fichiers, l'historique des sessions, des mots de passe et des clés d'accès. L'entreprise dit ne pas pouvoir préciser ce que contenait chaque espace, ni ce qui a réellement été copié. Elle parle d'une part très mineure de son infrastructure.\n\nSelon Mistral, l'accès a été contenu en quelques heures, les identifiants volés ont été révoqués et les espaces touchés désactivés ou supprimés. Les clients concernés doivent remplacer les mots de passe et les clés confiés à Vibe ces jours-là et surveiller l'activité de leurs comptes. Pour la suite, elle conseille des identifiants de test aux droits réduits.\n\nLa date de découverte, le nombre de clients, l'auteur et la méthode n'ont pas été communiqués.",
+            "chronologie": [
+                {
+                    "date": "2026-11-03",
+                    "fait": "Début de la période de création des espaces concernés, qui se termine le 4 novembre."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Mistral prévient par e-mail les clients concernés."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "L'entreprise confirme l'intrusion publiquement."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "L'Éclaireur Fnac",
+                    "url": "https://leclaireur.fnac.com/article/705927-mistral-ai-reconnait-une-intrusion-dans-vibe-et-demande-a-des-clients-de-remplacer-leurs-cles/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "MacGeneration",
+                    "url": "https://www.macg.co/ailleurs/2026/12/mistral-ai-victime-dune-cyberattaque-des-donnees-de-clients-potentiellement-derobees-313347",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Ville de Lausanne",
+            "ville": "Lausanne",
+            "pays": "CH",
+            "lat": 46.52,
+            "lon": 6.63,
+            "date": "2026-12-27",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "La Ville a détecté une attaque informatique dimanche. Son site internet était hors service lundi et une cellule de crise est en place.",
+            "detail": "Le service informatique de Lausanne a repéré l'attaque le dimanche 27 décembre. La Ville l'a annoncée le lendemain dans un communiqué. Le site lausanne.ch était alors hors service.\n\nLa Municipalité a réuni une cellule de crise. Les analyses sont menées avec la Force cantonale d'intervention en cybersécurité et des spécialistes extérieurs. Des mesures d'urgence ont été prises, mais la Ville juge qu'il est trop tôt pour en mesurer les conséquences sur les services et la population.\n\nElle promet de communiquer régulièrement, notamment sur les réseaux sociaux. La nature de l'attaque, ses auteurs et le sort d'éventuelles données ne sont pas connus à ce stade.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "Le service informatique de la Ville détecte l'attaque."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "La Ville annonce l'attaque. Son site est hors service."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "LFM, avec Keystone-ATS",
+                    "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/la-ville-de-lausanne-visee-par-une-attaque-informatique/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Le Temps",
+            "ville": "Genève",
+            "pays": "CH",
+            "lat": 46.2,
+            "lon": 6.14,
+            "date": "2026-12-27",
+            "type": "Vol de données",
+            "secteur": "Médias",
+            "chiffre": "",
+            "texte": "Le site du quotidien suisse a été attaqué. Des noms, des prénoms et des adresses e-mail ont été dérobés. Ni les mots de passe ni les données bancaires n'ont été pris, selon le journal.",
+            "detail": "Le Temps a annoncé le 28 décembre que son site internet avait été attaqué la veille. Selon le journal, la faille a été corrigée dès qu'elle a été repérée.\n\nLes pirates ont pris des noms, des prénoms et des adresses e-mail. Le journal assure qu'aucun mot de passe et aucune donnée bancaire n'ont été volés.\n\nLa direction dit avoir encore renforcé la sécurité de ses infrastructures et avoir contacté les autorités. Elle appelle à se méfier de faux messages envoyés au nom du Temps pour demander un mot de passe, un paiement ou une mise à jour d'informations personnelles.\n\nLe nombre de personnes concernées et l'auteur de l'attaque n'ont pas été communiqués.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "Le site du journal est attaqué."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le Temps annonce l'attaque et le vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Watson, avec Keystone-ATS",
+                    "url": "https://www.watson.ch/fr/suisse/medias/167593864-des-pirates-informatiques-s-en-prennent-au-temps",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "DIAN (impôts et douanes de Colombie)",
+            "ville": "Bogota",
+            "pays": "CO",
+            "lat": 4.71,
+            "lon": -74.07,
+            "date": "2026-12-27",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "L'administration colombienne des impôts et des douanes signale un incident sur son portail des certificats d'origine. Elle dit ne pas avoir de preuve concluante d'un vol de données.",
+            "detail": "L'incident a été signalé le dimanche 27 décembre, après un message laissé par les attaquants tôt le matin. Il touche le portail des certificats d'origine. La DIAN a déclenché ses procédures de réponse.\n\nL'administration indique ne pas disposer d'éléments concluants sur une extraction de données. Des informations non confirmées évoquent un vol de fichiers et une demande de rançon.\n\nLe 21 décembre, elle avait déjà suspendu par précaution deux autres services en ligne, dont la prise de rendez-vous. Elle promet de publier ses résultats par ses canaux officiels. Les auteurs et la date de retour à la normale ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-21",
+                    "fait": "La DIAN suspend par précaution deux services en ligne."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "L'incident sur le portail des certificats d'origine est signalé."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Semana",
+                    "url": "https://www.semana.com/economia/articulo/alerta-por-nuevo-ataque-digital-contra-la-dian-la-entidad-analiza-el-alcance-de-los-delincuentes/202617/",
+                    "langue": "es"
+                }
+            ]
+        },
         {
             "victime": "Blackboard",
             "ville": "États-Unis",
@@ -11,7 +153,7 @@
             "type": "Service coupé",
             "secteur": "Éducation",
             "chiffre": "",
-            "texte": "La plateforme de cours est mise hors ligne dans le monde entier par précaution. Une partie des clients serait touchée.",
+            "texte": "La plateforme de cours a été mise hors ligne dans le monde entier le 26 décembre après un accès non autorisé. Elle a été rétablie le lendemain.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -24,6 +166,96 @@
                     "nom": "BreachNews",
                     "url": "https://breachnews.com/cyber-attacks/blackboard-lms-offline-worldwide-security-incident/",
                     "langue": "en"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
+                }
+            ],
+            "chronologie": [
+                {
+                    "date": "2026-12-26",
+                    "fait": "La plateforme est mise hors ligne."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "Le service est restauré."
+                }
+            ]
+        },
+        {
+            "victime": "La Poste Mobile",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-26",
+            "type": "Vol de données",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "L'opérateur prévient des clients que leurs données de commande ont été exposées chez Infflux, son prestataire logistique. Ni les données bancaires ni les mots de passe ne sont concernés, selon lui.",
+            "detail": "La Poste Mobile a écrit à des clients ayant passé commande pour les prévenir d'un incident chez Infflux, un éditeur de logiciels logistiques.\n\nLes données exposées sont le nom, le prénom, l'e-mail, le téléphone et le contenu de la commande, ainsi que l'adresse postale en cas de livraison à domicile. L'opérateur exclut les données bancaires, les moyens de paiement et les mots de passe.\n\nIl indique que l'incident est contenu et résolu, que la Cnil a été prévenue et qu'une plainte a été déposée. Il est conseillé de se méfier des messages envoyés au nom de l'opérateur, de ne pas se connecter depuis un lien reçu et de ne jamais donner un code reçu par SMS. L'enseigne Mr.Bricolage est aussi citée parmi les clients d'Infflux touchés.\n\nLa date de l'incident et le nombre de clients n'ont pas été donnés, et l'opérateur ne dit pas si les données ont été copiées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-26",
+                    "fait": "L'incident chez Infflux est révélé pour les clients de La Poste Mobile."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-26-la-poste-mobile",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Banque ouest-africaine de développement (BOAD)",
+            "ville": "Lomé",
+            "pays": "TG",
+            "lat": 6.13,
+            "lon": 1.22,
+            "date": "2026-12-26",
+            "type": "Rançongiciel",
+            "secteur": "Finance",
+            "chiffre": "257 Go de fichiers, chiffre revendiqué par les pirates",
+            "texte": "L'institution financière régionale confirme un rançongiciel dans son système informatique et une divulgation non autorisée de données. Elle ne signale pas d'interruption de ses activités.",
+            "detail": "La BOAD, dont le siège est à Lomé, annonce dans un communiqué daté du 26 décembre avoir détecté un rançongiciel dans son environnement informatique. Des données ont été divulguées sans autorisation et repérées sur des sources extérieures.\n\nLe groupe de pirates LockBit avait inscrit la banque sur son site le 24 décembre. Il revendique environ 257 Go de fichiers et menace de les publier. Ce volume n'a pas été vérifié de façon indépendante, et la banque ne donne ni volume ni nom d'auteur.\n\nDes spécialistes ont été mobilisés, la surveillance des systèmes sensibles a été renforcée et des démarches sont engagées auprès des autorités. La banque ne fait état d'aucune interruption d'activité. Elle appelle à la vigilance face aux sollicitations inhabituelles et à suivre ses canaux officiels.\n\nLa date de l'attaque, la nature des données et l'existence d'une demande de rançon n'ont pas été précisées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Le groupe LockBit revendique l'attaque."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "Date du communiqué de la BOAD, rendu public le lendemain."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Dakaractu",
+                    "url": "https://www.dakaractu.com/Cyberattaque-la-BOAD-confirme-avoir-ete-victime-d-un-rancongiciel-et-d-une-fuite-de-donnees_a279731.html",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Afrik.com",
+                    "url": "https://www.afrik.com/la-boad-confirme-une-cyberattaque-de-type-rancongiciel-apres-les-menaces-de-lockbit",
+                    "langue": "fr"
                 }
             ]
         },
@@ -36,7 +268,7 @@
             "date": "2026-12-25",
             "type": "Vol de données",
             "secteur": "Associations et partis",
-            "chiffre": "plus de 100 000 personnes",
+            "chiffre": "plus de 100 000 personnes, selon la presse",
             "texte": "Des données détenues par le parti politique francophone ont été divulguées.",
             "reconnu": true,
             "conteste": false,
@@ -50,6 +282,18 @@
                     "nom": "Belinfos",
                     "url": "https://belinfos.be/cyberattaque-mr-noel-2026-donnees-adherents-elus/",
                     "langue": "fr"
+                },
+                {
+                    "nom": "BX1",
+                    "url": "https://bx1.be/categories/news/une-cyberattaque-frappe-le-mr-les-donnees-de-membres-et-delus-se-retrouvent-en-ligne/",
+                    "langue": "fr"
+                }
+            ],
+            "detail": "Dans la nuit précédant Noël, le parti libéral francophone belge a été visé par une cyberattaque. Des adhérents, des élus et d'autres contacts ont reçu un courriel envoyé depuis une adresse au nom du parti. Il renvoyait vers plusieurs sites, devenus depuis inaccessibles.\n\nSelon la RTBF, citée par BX1, des données de membres, de mandataires et de clients ont été divulguées. Les pirates disent dénoncer un manque d'investissement dans la sécurité des données.\n\nLe parti a reconnu l'attaque dans un message interne et annoncé une plainte. Son président affirme que la situation est sous contrôle et que des éléments permettraient d'identifier les auteurs. Le site du parti a été rétabli le 25 décembre en début d'après-midi.\n\nL'identité des auteurs et la nature exacte de toutes les données divulguées restent à établir.",
+            "chronologie": [
+                {
+                    "date": "2026-12-25",
+                    "fait": "Attaque durant la nuit. Le site du parti est rétabli en début d'après-midi."
                 }
             ]
         },
@@ -76,6 +320,48 @@
                     "nom": "Hacked.com",
                     "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/",
                     "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Ville de La Ciotat",
+            "ville": "La Ciotat",
+            "pays": "FR",
+            "lat": 43.17,
+            "lon": 5.61,
+            "date": "2026-12-25",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "plus de 11 Go de données, chiffre revendiqué par le pirate",
+            "texte": "Le site de la mairie a été détourné le jour de Noël, puis fermé. La Ville reconnaît un acte de malveillance informatique. Un vol de données d'habitants est revendiqué, mais la mairie ne l'a pas confirmé.",
+            "detail": "Le 25 décembre, la page d'accueil du site municipal a été remplacée par un écran noir et un message du pirate. La mairie a réagi le lendemain sur sa page Facebook, et le site a été fermé jusqu'au lundi 28 décembre.\n\nLe pirate affirme avoir pris plus de 11 Go de fichiers et en a publié un échantillon. Selon le site spécialisé FrenchBreaches, on y trouve des noms, des adresses, des téléphones, des demandes d'abonnement de stationnement et des fichiers dont le nom évoque des pièces d'identité. Ces comptages ne correspondent pas à un nombre de personnes, et le contenu n'a pas été entièrement vérifié.\n\nLa mairie n'a pas parlé de vol de données au départ. Elle promet de prévenir les habitants s'il est confirmé, et une société de cybersécurité travaille au rétablissement du site. Les habitants sont invités à ne pas ouvrir les messages du pirate et à ne jamais envoyer de pièce d'identité ou de coordonnées bancaires en réponse à une demande inattendue.\n\nLe nombre de personnes touchées et la manière dont le pirate est entré restent inconnus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-25",
+                    "fait": "La page d'accueil du site municipal est détournée."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "La mairie réagit sur sa page Facebook. Le site est fermé."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Ouest-France",
+                    "url": "https://www.ouest-france.fr/provence-alpes-cote-dazur/la-ciotat-13600/la-municipalite-de-la-ciotat-pourrait-avoir-ete-victime-dune-cyberattaque-quels-sont-les-risques-pour-les-habitants-eb103e9c-02b0-11f2-b7d9-eb0434d0b818",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Var Actu",
+                    "url": "https://www.varactu.fr/cartes-didentite-donnees-personnelles-la-mairie-de-la-ciotat-victime-dune-cyberattaque-a-noel/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
                 }
             ]
         },
@@ -114,8 +400,8 @@
             "date": "2026-12-24",
             "type": "Service coupé",
             "secteur": "Énergie et eau",
-            "chiffre": "27 portails coupés",
-            "texte": "L'espace client « Tout sur mon eau » et des portails d'eau locaux sont suspendus. Aucun vol de données confirmé au 25 décembre.",
+            "chiffre": "au moins 27 portails coupés, selon la presse spécialisée",
+            "texte": "L'espace client « Tout sur mon eau » et des portails d'eau locaux sont suspendus après une cyberattaque reconnue par Suez. Aucun vol de données n'est confirmé. La distribution d'eau n'est pas touchée.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -127,6 +413,244 @@
                 {
                     "nom": "Putsch",
                     "url": "https://putsch.media/20261226/actualites/cyberattaque-suez-factures-eau/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ],
+            "detail": "Depuis le 24 décembre, des abonnés ne peuvent plus consulter leurs factures ni leur consommation en ligne. Suez reconnaît une cyberattaque et précise qu'elle se limite au site et à l'application « Tout sur mon eau ». Les installations d'eau ne sont pas affectées, selon le groupe.\n\nPlusieurs portails locaux sont aussi indisponibles. Les comptages varient : 24 sites sur 30 examinés le 25 décembre selon un relevé, au moins 27 selon un autre. Parmi les territoires cités figurent Toulouse, Calais, Dunkerque, Orléans, Dijon, Auxerre et le Grand Avignon.\n\nAucun vol de données personnelles n'est confirmé, mais Suez n'a pas dit clairement s'il y en avait eu un. La date de l'intrusion, son auteur et la date de retour du service ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Les portails clients sont suspendus."
+                }
+            ]
+        },
+        {
+            "victime": "Ministère de l'Intérieur",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.87,
+            "lon": 2.32,
+            "date": "2026-12-24",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "moins d'une vingtaine de comptes sur 15 000, selon le ministère",
+            "texte": "Des connexions malveillantes ont visé le système qui gère les téléphones professionnels des agents et donne accès à leur messagerie. Le ministère a coupé ce système et reconnaît l'attaque.",
+            "detail": "L'Anssi, l'agence nationale de cybersécurité, a prévenu le ministère de connexions suspectes sur Hesperis, l'outil qui gère les téléphones professionnels. Ces connexions permettaient d'atteindre des boîtes mail. Le ministère l'a annoncé le 24 décembre et parle d'une attaque avérée.\n\nMoins d'une vingtaine de comptes sur 15 000 seraient concernés, surtout ceux d'agents administratifs. Selon le ministère, cette messagerie n'ouvre l'accès à aucun de ses fichiers, et les moyens opérationnels des policiers et des gendarmes ne sont pas touchés.\n\nLe système a été coupé et les certificats des comptes concernés ont été renouvelés. La Cnil et les autres ministères ont été informés. Le parquet de Paris a confié l'enquête à la DGSI, notamment pour des faits qui auraient été commis dans l'intérêt d'une puissance étrangère. Aucun pays n'est désigné.\n\nOn ne connaît pas encore les auteurs, leur méthode, ni le contenu exact des messages qui ont pu être consultés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Le ministère annonce l'attaque et la coupure du système Hesperis."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "AFP, via Bourse Direct",
+                    "url": "https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-afp-d8bc0c153f3fd3cdc4d5bcd1af23b95921fb070a",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Euronews",
+                    "url": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Antai (paiement des amendes)",
+            "ville": "Rennes",
+            "pays": "FR",
+            "lat": 48.11,
+            "lon": -1.68,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "2,7 millions d'amendes, chiffre revendiqué par les pirates",
+            "texte": "Un fichier présenté comme issu du service de paiement des amendes a été publié sur un forum de pirates. Le site de télépaiement est suspendu. Le parquet parle d'une compromission confirmée par l'Anssi, tandis que le ministère de l'Intérieur reste prudent.",
+            "detail": "Le 24 décembre, un pirate a mis en ligne un fichier qu'il attribue à l'Agence nationale de traitement automatisé des infractions. Il y aurait des numéros d'amende, des dates, des montants, des références de paiement et des numéros de carte en partie masqués. Le site spécialisé FrenchBreaches, qui a examiné le fichier, n'y a pas trouvé de numéro de carte complet.\n\nLes versions diffèrent. Selon le parquet de Paris, interrogé par Le Monde, l'Anssi a confirmé la compromission. Le ministère de l'Intérieur estime de son côté que rien ne permet d'affirmer qu'il y a eu un accès non autorisé, et assure qu'aucune donnée personnelle n'est concernée. Les données sont hébergées chez un prestataire dont le nom n'a pas été donné.\n\nLe paiement en ligne a été suspendu par précaution et une enquête est ouverte. Les amendes peuvent toujours être réglées par courrier, par chèque, par serveur vocal, chez un buraliste ou sur un terminal FDJ. La presse spécialisée appelle à la prudence face aux faux SMS d'amende, qui pourraient reprendre de vraies références.\n\nLa date de réouverture, la méthode utilisée et le nombre de personnes concernées ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Un fichier attribué à l'Antai est publié sur un forum. Le télépaiement est suspendu et une enquête est ouverte."
+                }
+            ],
+            "reconnu": true,
+            "conteste": true,
+            "sources": [
+                {
+                    "nom": "AFP, via Bourse Direct",
+                    "url": "https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-par-une-cyberattaque-afp-d8bc0c153f3fd3cdc4d5bcd1af23b95921fb070a",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Euronews",
+                    "url": "https://fr.euronews.com/2026/12/25/le-ministere-de-linterieur-francais-touche-par-de-nouvelles-cyberattaques",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Ville de Lyon (stationnement résidentiel)",
+            "ville": "Lyon",
+            "pays": "FR",
+            "lat": 45.76,
+            "lon": 4.84,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Des données d'habitants titulaires d'un droit de stationnement résidentiel ont été touchées après une attaque contre un prestataire informatique de la Ville. Les données bancaires ne sont pas concernées, selon elle.",
+            "detail": "La Ville de Lyon a écrit le 24 décembre aux titulaires d'un droit de stationnement résidentiel. Elle leur annonce qu'un de ses prestataires informatiques, dont elle ne donne pas le nom, a subi une cyberattaque.\n\nLes informations concernées sont l'identité, les coordonnées, des données de localisation et des informations socio-économiques. Aucune donnée bancaire ou financière n'est touchée, selon la Ville. Le service a été interrompu un temps, puis rétabli.\n\nLa Ville indique que rien ne montre pour l'instant une diffusion ou une utilisation frauduleuse, et que les autorités ont été prévenues. Elle conseille de changer de mot de passe, de se méfier des messages et appels inattendus, et de ne pas cliquer sur le lien d'une prétendue amende.\n\nLe nombre de personnes concernées n'a pas été communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "La Ville prévient par e-mail les usagers concernés."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Lyon Mag",
+                    "url": "https://www.lyonmag.com/article/155644/lyon-cyberattaque-contre-service-stationnement-ville-donnees-personnelles-volees",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Aéroport de Nice Côte d'Azur",
+            "ville": "Nice",
+            "pays": "FR",
+            "lat": 43.66,
+            "lon": 7.21,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Transport",
+            "chiffre": "",
+            "texte": "L'exploitant de l'aéroport confirme une violation de données après le piratage d'Isoskèle, une filiale de La Poste. Les données bancaires ne sont pas concernées, selon lui.",
+            "detail": "Aéroports de la Côte d'Azur a annoncé le 24 décembre que des données avaient été touchées par le piratage de son prestataire Isoskèle, filiale du groupe La Poste.\n\nLes informations concernées sont les noms, les prénoms, les dates de naissance, les coordonnées, les téléphones et les références de clients. L'exploitant exclut les données bancaires, et ses services en ligne fonctionnent.\n\nIl a suspendu les échanges de données avec Isoskèle, renouvelé les identifiants et prévenu la Cnil et l'Anssi. Le nombre de personnes concernées n'est pas indiqué dans l'article consulté.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'exploitant de l'aéroport annonce la violation de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Foodstuffs (New World et Pak'nSave)",
+            "ville": "Nouvelle-Zélande",
+            "pays": "NZ",
+            "lat": -41.29,
+            "lon": 174.78,
+            "date": "2026-12-24",
+            "type": "Service coupé",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le groupe de supermarchés a coupé ses sites de vente en ligne la veille de Noël après des activités malveillantes. Les magasins sont restés ouverts.",
+            "detail": "Le 24 décembre dans l'après-midi, Foodstuffs a repéré des activités malveillantes visant son infrastructure numérique. Le groupe a mis hors ligne par précaution les sites de New World et de Pak'nSave. Il n'était plus possible de commander, et un petit nombre de commandes n'ont pas été livrées. Les magasins et les caisses ont continué de fonctionner.\n\nL'entreprise a d'abord assuré qu'aucune donnée de client n'était touchée. Elle a ensuite signalé une tentative apparente d'accès à un petit nombre de factures, qui contiennent des informations de base sur les achats. Rien n'indique à ce stade que des données sensibles ou des mots de passe soient concernés, selon elle. Les vérifications continuent.\n\nPour un remboursement ou une commande non livrée, les clients doivent s'adresser à leur magasin. Au 26 décembre, aucune date de retour des sites n'était annoncée et l'auteur n'était pas identifié.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Des activités malveillantes sont détectées et les sites sont coupés."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "L'entreprise n'annonce toujours pas de date de retour."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "1News",
+                    "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "TotalEnergies Power & Gas Belgium",
+            "ville": "Bruxelles",
+            "pays": "BE",
+            "lat": 50.85,
+            "lon": 4.35,
+            "date": "2026-12-23",
+            "type": "Intrusion",
+            "secteur": "Énergie et eau",
+            "chiffre": "",
+            "texte": "Le fournisseur d'énergie a fermé son espace client belge après la découverte d'un accès non autorisé. Des noms, des e-mails et des références de clients ont pu être exposés.",
+            "detail": "La filiale belge de TotalEnergies a découvert le 23 décembre un accès non autorisé à son espace client. Elle l'a fermé aussitôt : les clients ne peuvent plus se connecter au site ni à l'application. Les centres de contact restent joignables.\n\nLes données possiblement concernées sont les noms, les prénoms, les adresses e-mail et les références de clients. L'entreprise compte plus de 450 000 clients en Belgique, mais n'a pas dit combien sont touchés.\n\nElle a prévenu ses clients par e-mail et enquête avec des experts en cybersécurité. Elle leur demande d'être très attentifs aux messages envoyés en son nom, même si leurs données y figurent correctement.\n\nL'auteur, la méthode et la date de réouverture de l'espace client restent inconnus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-23",
+                    "fait": "L'accès non autorisé est découvert et l'espace client est fermé."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Les clients belges sont prévenus par e-mail."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "La Libre, avec Belga",
+                    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/24/totalenergies-egalement-touche-par-un-incident-informatique-UA7H3DHAH5BUXEMZ6NLH4NR5QY/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
                     "langue": "fr"
                 }
             ]
@@ -180,6 +704,50 @@
                     "nom": "TMCnet",
                     "url": "https://insight.tmcnet.com/insight/zurich-life-japan-confirms-breach-exposing-15m-entries-55d5bb",
                     "langue": "en"
+                },
+                {
+                    "nom": "Nextlabs",
+                    "url": "https://nextlabs.jp/insights/security-log-2026-12/",
+                    "langue": "ja"
+                }
+            ],
+            "detail": "Zurich Life a détecté le 22 décembre une intrusion sur les sites utilisés par ses clients au Japon. L'entreprise a donné des précisions le 25.\n\nJusqu'à 1,5 million d'enregistrements pourraient avoir été exposés. Ils contiennent des numéros de contrat, des noms et des coordonnées. Ce chiffre compte des enregistrements et non des personnes.\n\nÀ ce stade, aucune fuite de coordonnées bancaires ou de données de santé n'est confirmée.",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "L'intrusion est détectée."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "L'entreprise publie des précisions."
+                }
+            ]
+        },
+        {
+            "victime": "Vaudoise Assurances",
+            "ville": "Lausanne",
+            "pays": "CH",
+            "lat": 46.52,
+            "lon": 6.63,
+            "date": "2026-12-22",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "L'assureur suisse confirme que des données ont été extraites par une application connectée à ses systèmes, dont le nom n'est pas donné. Des agents d'intelligence artificielle auraient été utilisés.",
+            "detail": "",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "L'assureur confirme l'extraction de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
                 }
             ]
         },
@@ -253,6 +821,27 @@
                     "nom": "CyberSIXT",
                     "url": "https://cybersixt.com/originals/nexity-kaliti-data-breach",
                     "langue": "en"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/cyberattaque-nexity-kaliti-donnees-clients-que-faire/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
+                }
+            ],
+            "detail": "Kaliti fournit aux promoteurs une plateforme pour suivre la livraison des logements et les réserves des acheteurs. Une intrusion y a été détectée le soir du 21 décembre, dans une ancienne base de données. L'accès a été coupé dans l'heure.\n\nNexity a prévenu ses clients par e-mail le 25 décembre. Les données concernées sont des adresses e-mail, des identifiants, des mots de passe chiffrés, des données techniques de connexion et des noms présents dans des traces techniques. Les coordonnées bancaires ne sont pas touchées, selon le promoteur.\n\nNexity dit n'avoir constaté ni modification, ni suppression, ni utilisation frauduleuse. La Cnil a été prévenue, des plaintes ont été déposées et des experts indépendants sont mobilisés. Les spécialistes conseillent de changer ses mots de passe et de se méfier des faux changements de coordonnées bancaires.\n\nLe nombre de clients et l'auteur de l'intrusion ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-21",
+                    "fait": "L'intrusion est détectée le soir et l'accès est coupé."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "Nexity prévient ses clients par e-mail."
                 }
             ]
         },
@@ -283,6 +872,47 @@
             ]
         },
         {
+            "victime": "HelloFresh",
+            "ville": "Berlin",
+            "pays": "DE",
+            "lat": 52.52,
+            "lon": 13.4,
+            "date": "2026-12-21",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le vendeur de repas à cuisiner confirme un accès non autorisé à des informations de clients de plusieurs de ses marques. Les mots de passe et les données de paiement complètes ne sont pas concernés, selon lui.",
+            "detail": "Le groupe dit avoir découvert le 21 décembre que des personnes non autorisées avaient utilisé des outils d'intelligence artificielle pour accéder à des informations sur ses clients. Des clients ont été prévenus directement, dont ceux d'Australie le 26 décembre.\n\nLes données concernées sont les noms, les adresses postales et de facturation, les e-mails, les téléphones et le détail des commandes. HelloFresh exclut les mots de passe et les données de paiement complètes. Ses activités ne sont pas perturbées.\n\nAvant cette annonce, des messages en ligne revendiquaient plus de 12 millions d'enregistrements. Ce chiffre n'est pas vérifié, et on ignore s'il se rapporte au même incident.\n\nL'entreprise enquête avec des experts. Elle conseille de se méfier des e-mails, SMS et appels qui mentionnent des données personnelles ou d'anciennes commandes. Le nombre de clients touchés n'a pas été communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-21",
+                    "fait": "HelloFresh découvre l'accès non autorisé."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Le groupe publie un communiqué à Berlin."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "Les clients australiens sont prévenus."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "1News",
+                    "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Mirage News",
+                    "url": "https://www.miragenews.com/hellofresh-confirms-hack-days-after-leak-claims-1800321/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
             "victime": "Orlando Health",
             "ville": "Orlando",
             "pays": "US",
@@ -292,7 +922,7 @@
             "type": "Service coupé",
             "secteur": "Santé",
             "chiffre": "",
-            "texte": "Le réseau hospitalier de Floride débranche ses systèmes pour contenir une attaque.",
+            "texte": "Le réseau hospitalier de Floride a débranché ses systèmes pour contenir une attaque. Le 27 décembre, il pense l'avoir contenue, mais ne donne pas de date de retour complet à la normale.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -305,6 +935,30 @@
                     "nom": "BleepingComputer",
                     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
                     "langue": "en"
+                },
+                {
+                    "nom": "WEIS Radio",
+                    "url": "https://weisradio.com/2026/12/27/orlando-health-cyberattack-anniston-hospital/",
+                    "langue": "en"
+                }
+            ],
+            "detail": "Le soir du 20 décembre, Orlando Health a mis ses systèmes informatiques hors ligne pour protéger ses patients et son personnel. La perturbation touche aussi un hôpital d'Anniston, en Alabama, qui a rejoint le réseau en octobre. Les soins continuent, selon l'établissement.\n\nLe 24 décembre, le réseau a relié l'attaque à Artex, présenté comme un outil de piratage qui utilise l'intelligence artificielle. Les patients peuvent de nouveau voir une partie de leurs informations de santé en ligne. Ils ne peuvent pas encore prendre rendez-vous, payer une facture ou demander un renouvellement d'ordonnance par ce moyen.\n\nLe 27 décembre, Orlando Health dit penser avoir contenu l'attaque. Des experts extérieurs doivent vérifier les systèmes avant leur remise en route. Les patients sont invités à garder leurs rendez-vous et à se méfier des faux employés qui réclament de l'argent ou des données.\n\nL'établissement n'a pas confirmé si des données de patients ont été volées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "Les systèmes sont mis hors ligne le soir."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "Premier communiqué public."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'outil Artex est mis en cause. Un accès partiel aux informations des patients est rétabli."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "L'établissement pense avoir contenu l'attaque."
                 }
             ]
         },
@@ -318,7 +972,7 @@
             "type": "Rançongiciel",
             "secteur": "Santé",
             "chiffre": "",
-            "texte": "Un ordinateur de l'appareil de radiothérapie est bloqué. Des séances sont reportées, puis la machine repart.",
+            "texte": "Un rançongiciel a bloqué un serveur lié à l'appareil de radiothérapie. Des séances ont été reportées, puis le système a été restauré à partir de sauvegardes.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -331,6 +985,11 @@
                     "nom": "Terra",
                     "url": "https://www.terra.com.br/noticias/brasil/cidades/ataque-hacker-atinge-hospital-da-unicamp-que-atende-quase-5-milhoes-de-pessoas-no-interior-de-sp,cc41d8e50bab49c74cf0680c949c0cfb4ywdiwct.html",
                     "langue": "pt"
+                },
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
                 }
             ]
         },
@@ -361,6 +1020,76 @@
             ]
         },
         {
+            "victime": "Extenso (stationnement à Versailles)",
+            "ville": "Versailles",
+            "pays": "FR",
+            "lat": 48.8,
+            "lon": 2.13,
+            "date": "2026-12-20",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Le portail des autorisations de stationnement de Versailles, géré par cette filiale de Flowbird, a subi un accès non autorisé. Des coordonnées d'usagers sont concernées. D'autres collectivités clientes sont aussi touchées.",
+            "detail": "L'intrusion a eu lieu dans la nuit du 20 au 21 décembre, sur le portail qu'Extenso gère pour les autorisations de stationnement de Versailles. La Ville en a informé les usagers le 23 décembre.\n\nLes données concernées sont les noms, les adresses, les e-mails, les téléphones et les secteurs de stationnement. La Ville écarte les données bancaires, les mots de passe, les pièces d'identité et les plaques d'immatriculation.\n\nExtenso a coupé l'accès et corrigé la faille. D'autres collectivités sont touchées, mais leur nom n'a pas été donné. Le nombre d'usagers concernés n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "Intrusion dans la nuit du 20 au 21 décembre."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "La Ville de Versailles informe les usagers."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "DiviaMobilités",
+            "ville": "Dijon",
+            "pays": "FR",
+            "lat": 47.32,
+            "lon": 5.04,
+            "date": "2026-12-20",
+            "type": "Vol de données",
+            "secteur": "Transport",
+            "chiffre": "",
+            "texte": "Le réseau de mobilité de Dijon confirme un vol de données après l'attaque d'un prestataire informatique. Des coordonnées d'usagers et des plaques de comptes professionnels sont concernées.",
+            "detail": "DiviaMobilités, exploité par Keolis Dijon Multimodalité, confirme que des données ont été volées lors d'une attaque contre l'un de ses prestataires informatiques, les 20 et 21 décembre.\n\nIl s'agit des coordonnées d'usagers et, pour les comptes professionnels, de plaques d'immatriculation. Les dates sont les mêmes que celles de l'attaque contre Extenso, un prestataire du stationnement, mais aucun lien entre les deux n'a été confirmé.\n\nLe nombre de personnes concernées n'est pas indiqué dans les articles consultés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "Attaque contre un prestataire informatique, les 20 et 21 décembre."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Le Monde Informatique",
+                    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "IT for Business",
+                    "url": "https://www.itforbusiness.fr/cyberattaques-noel-antai-suez-beauvau-debrancher-111526",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
             "victime": "Sites du gouvernement libyen",
             "ville": "Tripoli",
             "pays": "LY",
@@ -383,6 +1112,42 @@
                     "nom": "allAfrica",
                     "url": "https://fr.allafrica.com/stories/202612210270.html",
                     "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Mairie de Recife (santé)",
+            "ville": "Recife",
+            "pays": "BR",
+            "lat": -8.05,
+            "lon": -34.9,
+            "date": "2026-12-19",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Le système de rendez-vous du réseau municipal de santé a été attaqué chez un prestataire. Des fiches d'inscription de patients ont pu être copiées. Les consultations et les examens continuent.",
+            "detail": "L'attaque du 19 décembre a visé Absens, la plateforme qui gère les consultations et les examens du réseau de santé de la ville. Elle est exploitée par une entreprise prestataire. La mairie en a été informée le 21 et l'a rendue publique le 23.\n\nSelon les premières informations, les fiches qui ont pu être copiées contiennent le nom complet, le numéro de carte de santé, le nom de la mère, le numéro fiscal et parfois d'autres données personnelles. Les dossiers médicaux, les diagnostics et les données de consultation ne seraient pas touchés.\n\nLe prestataire a bloqué des accès et changé des mots de passe. L'entreprise informatique municipale est intervenue, l'autorité brésilienne de protection des données a été prévenue et les personnes concernées ont été averties, selon la mairie. Le nombre de patients et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-19",
+                    "fait": "Attaque contre la plateforme Absens."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "La mairie est informée."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "L'incident est rendu public."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Diario de Pernambuco",
+                    "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732416-prefeitura-do-recife-sofre-ataque-hacker-contra-sistema-de-gestao-da-saude.html",
+                    "langue": "pt"
                 }
             ]
         },
@@ -434,6 +1199,86 @@
                 {
                     "nom": "Actu.fr",
                     "url": "https://actu.fr/sciences-technologie/iban-mails-ou-encore-depenses-une-cyberattaque-a-frappe-une-filiale-du-credit-agricole-400-000-personnes-volees_65190702.html",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FranceTransactions",
+                    "url": "https://www.francetransactions.com/actus/news-banques/agregateurs-comptes-bancaires-alerte-powens-linxo.html",
+                    "langue": "fr"
+                }
+            ],
+            "detail": "Linxo permet de suivre plusieurs comptes bancaires dans une seule application. Cette filiale du Crédit Agricole a subi une intrusion le 14 décembre, confirmée le 16. Environ 400 000 utilisateurs pourraient être concernés.\n\nLes données dérobées sont le nom, le prénom, l'e-mail, l'IBAN, les soldes et l'historique des opérations. Selon Linxo, les identifiants et les mots de passe des comptes bancaires reliés à l'application n'ont pas été compromis, et aucune opération n'a pu être faite à l'insu des clients.\n\nLe Crédit Agricole précise que seuls les utilisateurs directs de Linxo sont concernés. L'incident est présenté comme maîtrisé et une plainte a été déposée. Il est conseillé de surveiller ses comptes, de se méfier des appels et des messages, et de ne jamais communiquer un mot de passe ou un code. Couper l'accès de l'application n'efface pas les données déjà copiées.\n\nLes auteurs, leur méthode et le nombre exact de personnes touchées ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-14",
+                    "fait": "Intrusion dans l'application Linxo."
+                },
+                {
+                    "date": "2026-12-16",
+                    "fait": "L'incident est confirmé."
+                }
+            ]
+        },
+        {
+            "victime": "Mairie de Cuiabá",
+            "ville": "Cuiabá",
+            "pays": "BR",
+            "lat": -15.6,
+            "lon": -56.1,
+            "date": "2026-12-14",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "deux serveurs compromis, selon la mairie",
+            "texte": "Deux serveurs de la mairie ont été compromis. Les services en ligne liés aux impôts locaux ont été suspendus par sécurité.",
+            "detail": "Le service informatique de la mairie de Cuiabá, dans l'ouest du Brésil, a repéré une intrusion sur deux serveurs. La mairie l'a annoncé dans un communiqué, repris par la presse locale le 14 décembre.\n\nDeux services ont été suspendus temporairement : le programme de régularisation des dettes fiscales et la gestion du recouvrement des taxes. Les contribuables devaient attendre le rétablissement des accès, sans date annoncée.\n\nLa mairie n'a dit ni comment l'intrusion s'est produite, ni qui en est l'auteur, ni si des données ont été consultées ou copiées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-14",
+                    "fait": "La presse locale rapporte le communiqué de la mairie."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "HiperNotícias",
+                    "url": "https://www.hnt.com.br/cidades/ataque-hacker-derruba-sistemas-de-arrecadacao-da-prefeitura-de-cuiaba/592074",
+                    "langue": "pt"
+                }
+            ]
+        },
+        {
+            "victime": "Spendesk",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-13",
+            "type": "Intrusion",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "La plateforme de gestion des dépenses d'entreprise a prévenu ses clients d'une intrusion. Des noms, des e-mails, des IBAN et des soldes de comptes ont pu être consultés.",
+            "detail": "L'intrusion date du 13 décembre. Spendesk a écrit une première fois à ses clients le 15. Le 17, l'entreprise a constaté que l'accès allait plus loin que prévu et touchait aussi un outil de statistiques. Elle dit l'avoir désactivé vingt minutes après cette découverte.\n\nSelon l'entreprise, les données qui ont pu être consultées sont des noms, des e-mails, des IBAN, des soldes de comptes et des statistiques de dépenses. Elle exclut les virements, les transactions individuelles, les numéros de carte et les fonds. Un courriel envoyé aux clients citait d'autres catégories, comme des adresses de livraison de cartes, que l'entreprise n'a pas reprises ensuite.\n\nLa Cnil a été prévenue et une plainte a été déposée. Les clients sont invités à surveiller leurs relevés, à contester tout prélèvement non autorisé et à se méfier des faux changements de coordonnées bancaires envoyés au nom de Spendesk.\n\nLe nombre d'entreprises clientes concernées et l'auteur de l'intrusion ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-13",
+                    "fait": "Intrusion."
+                },
+                {
+                    "date": "2026-12-15",
+                    "fait": "Premier courriel aux clients."
+                },
+                {
+                    "date": "2026-12-17",
+                    "fait": "L'entreprise constate que l'accès était plus étendu qu'estimé."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-24-spendesk",
                     "langue": "fr"
                 }
             ]
@@ -487,9 +1332,109 @@
                     "nom": "BFM Tech",
                     "url": "https://www.bfmtv.com/tech/cybersecurite/un-acteur-malveillant-a-exploite-une-recente-faille-critique-la-direction-generale-du-tresor-touchee-par-une-cyberattaque_AN-202612120243.html",
                     "langue": "fr"
+                },
+                {
+                    "nom": "Clubic",
+                    "url": "https://www.clubic.com/actualite-644140-cyberattaque-direction-generale-tresor-faille-microsoft.html",
+                    "langue": "fr"
+                }
+            ],
+            "detail": "Des pirates sont entrés dans le système informatique de la direction générale du Trésor dans la nuit du 9 au 10 décembre, en passant par une faille d'un logiciel Microsoft. Le ministère de l'Économie a confirmé l'attaque dans un communiqué.\n\nDes services ont été coupés par précaution, avec la promesse d'un rétablissement dans les meilleurs délais. Le ministère n'a pas dit quel logiciel était en cause. Le CERT-FR, le centre public d'alerte, avait signalé la même semaine trois failles Microsoft déjà exploitées, mais rien ne permet de dire laquelle a servi.\n\nL'étendue de l'intrusion, les données éventuellement emportées et l'auteur ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-10",
+                    "fait": "Intrusion dans la nuit du 9 au 10 décembre."
+                }
+            ]
+        },
+        {
+            "victime": "Redsys",
+            "ville": "Madrid",
+            "pays": "ES",
+            "lat": 40.42,
+            "lon": -3.7,
+            "date": "2026-11-30",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "environ 500 000 cartes, estimation non confirmée officiellement",
+            "texte": "Le système de paiement par carte Redsys, utilisé en Espagne, a été attaqué pendant le Cyber Monday. Des données de cartes ont pu être exposées. La Banque d'Espagne demande aux banques de prévenir les clients concernés.",
+            "detail": "L'attaque date du 30 novembre, mais elle n'a été rendue publique que le 14 décembre. Selon la presse espagnole, Redsys dit l'avoir neutralisée le jour même.\n\nEnviron 500 000 cartes pourraient être concernées, un chiffre avancé notamment par une association de consommateurs. Les données exposées comprendraient le numéro de carte, la date d'expiration et le cryptogramme, mais pas le nom des titulaires. Ces éléments restent des estimations.\n\nLe 16 décembre, la Banque d'Espagne a demandé aux banques de renforcer la surveillance des fraudes, de prévenir individuellement les clients qui pourraient être touchés et de bloquer ou de remplacer les cartes en cas de risque important. Des sources financières indiquent que certaines cartes ont déjà été bloquées, sans mesure massive.\n\nLes banques doivent expliquer à leurs clients comment signaler un paiement non autorisé. L'auteur et la méthode de l'attaque ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-11-30",
+                    "fait": "Attaque contre Redsys."
+                },
+                {
+                    "date": "2026-12-14",
+                    "fait": "L'affaire est rendue publique."
+                },
+                {
+                    "date": "2026-12-16",
+                    "fait": "La Banque d'Espagne publie ses consignes aux banques."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Infobae, avec EFE",
+                    "url": "https://www.infobae.com/espana/agencias/2026/12/16/el-banco-de-espana-pide-a-la-banca-informar-y-proteger-al-cliente-tras-el-ataque-a-redsys/",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Zamora News",
+                    "url": "https://www.zamoranews.com/internacional/redsys-renfe-hacienda-aena-seur-oleada-ciberataques-que-pone-alerta-millones-espanoles/20261221102038427820.html",
+                    "langue": "es"
+                }
+            ]
+        },
+        {
+            "victime": "Grupa Impel",
+            "ville": "Wrocław",
+            "pays": "PL",
+            "lat": 51.11,
+            "lon": 17.03,
+            "date": "2026-11-30",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Ce grand prestataire polonais, qui travaille notamment pour des hôpitaux, a subi un accès non autorisé à ses systèmes. Il dit ne pas avoir d'indice d'une fuite de données de ses clients.",
+            "detail": "L'intrusion s'est produite entre le 30 novembre et le 2 décembre, jour où elle a été repérée. Impel fournit du nettoyage, de la restauration, du personnel et de l'entretien, notamment à des hôpitaux et à l'industrie pharmaceutique.\n\nLes serveurs et les postes touchés ont été isolés, et les mots de passe de tous les utilisateurs ont été changés. L'entreprise dit ne pas avoir d'information indiquant une fuite de données de ses clients, mais l'analyse se poursuit avec des experts.\n\nElle a prévenu la police, l'autorité polonaise de protection des données et l'équipe nationale de réponse aux incidents. Les personnes concernées ont été averties. Impel conseille de se méfier des messages qui demandent un paiement, des données ou un changement de numéro de compte, même s'ils semblent venir de l'entreprise.\n\nLes auteurs et la cause de départ ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-11-30",
+                    "fait": "Début de la période d'intrusion."
+                },
+                {
+                    "date": "2026-12-02",
+                    "fait": "L'intrusion est détectée."
+                },
+                {
+                    "date": "2026-12-10",
+                    "fait": "Déclaration officielle de l'entreprise."
+                },
+                {
+                    "date": "2026-12-18",
+                    "fait": "La presse polonaise révèle l'affaire."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Alert Medyczny",
+                    "url": "https://alertmedyczny.pl/cyberatak-na-firme-obslugujaca-szpitale-grupa-impel-ostrzega-klientow/",
+                    "langue": "pl"
                 }
             ]
         }
     ],
-    "semaines": []
+    "semaines": [
+        {
+            "cle": "2026-52",
+            "titre": "Noël sous tension : le ministère de l'Intérieur, les amendes et Suez débranchent",
+            "texte": "Le ministère de l'Intérieur a coupé le système qui gère les téléphones de ses agents après des connexions malveillantes. Le paiement en ligne des amendes et des portails clients de Suez ont aussi été suspendus. À La Ciotat, Lyon et Versailles, des collectivités ou leurs prestataires ont été touchés. Rien ne permet à ce stade de relier ces attaques entre elles.",
+            "vedette": "Ministère de l'Intérieur"
+        }
+    ]
 }
