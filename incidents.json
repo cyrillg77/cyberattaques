@@ -1,5 +1,5 @@
 {
-    "genere": "2026-12-28T17:31:30+00:00",
+    "genere": "2026-12-28T17:32:04+00:00",
     "incidents": [
         {
             "victime": "Mistral AI",
@@ -223,7 +223,7 @@
             ]
         },
         {
-            "victime": "Banque ouest-africaine de développement (BOAD)",
+            "victime": "Banque ouest-africaine de développement",
             "ville": "Lomé",
             "pays": "TG",
             "lat": 6.13,
