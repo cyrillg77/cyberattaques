@@ -1775,11 +1775,11 @@
             "lat": 60.21,
             "lon": 24.66,
             "date": "2026-12-18",
-            "type": "Intrusion",
+            "type": "Vol de données",
             "secteur": "Numérique",
             "chiffre": "",
-            "texte": "Des clients du spécialiste finlandais de la facture électronique signalent un accès non autorisé à ses systèmes. Achats et paiements sont perturbés dans plusieurs pays.",
-            "detail": "Plusieurs clients de Basware ont été prévenus d'une atteinte à ses systèmes. Selon Engie en Belgique, l'accès non autorisé remonte au 18 décembre. L'incident a été détecté le 21.\n\nLe loueur de matériel Ramirent indique que des données de fournisseurs, de factures et de comptes d'utilisateurs ont été consultées, dans un périmètre présenté comme très limité. Equans, en Belgique, évoque une possible exposition de coordonnées bancaires. En Finlande, l'organisme public Metsähallitus n'a plus accès à son système d'achats.\n\nEngie a rétabli le 24 décembre sa connexion pour les factures électroniques. Les sites spécialisés conseillent de vérifier par téléphone, à un numéro déjà connu, tout changement de coordonnées bancaires sur une facture.\n\nAucune déclaration publique de Basware n'avait été trouvée par ces sites au 28 décembre. Les auteurs et le nombre de clients touchés ne sont pas connus.",
+            "texte": "Des clients de ce spécialiste finlandais de la facture électronique signalent un accès à leurs données. En France, Geodis (groupe SNCF) est concerné. Achats et paiements sont perturbés dans plusieurs pays.",
+            "detail": "Plusieurs clients de Basware ont été prévenus d'une atteinte à ses systèmes. Selon Engie en Belgique, l'accès non autorisé remonte au 18 décembre. L'incident a été détecté le 21.\n\nLe loueur de matériel Ramirent indique que des données de fournisseurs, de factures et de comptes d'utilisateurs ont été consultées, dans un périmètre présenté comme très limité. Equans, en Belgique, évoque une possible exposition de coordonnées bancaires. En Finlande, l'organisme public Metsähallitus n'a plus accès à son système d'achats.\n\nEn France, Geodis, filiale de la SNCF, indique que Basware lui a confirmé le 24 décembre un vol de données. Il s'agit de coordonnées, de données bancaires et de factures de ses partenaires et sous-traitants. Rien n'indique une intrusion chez Geodis ou à la SNCF.\n\nEngie a rétabli le 24 décembre sa connexion pour les factures électroniques. Les sites spécialisés conseillent de vérifier par téléphone, à un numéro déjà connu, tout changement de coordonnées bancaires sur une facture.\n\nAucune déclaration publique de Basware n'avait été trouvée par ces sites au 28 décembre. Les auteurs et le nombre de clients touchés ne sont pas connus.",
             "chronologie": [
                 {
                     "date": "2026-12-18",
@@ -1794,7 +1794,7 @@
                     "fait": "Engie rétablit sa connexion en Belgique."
                 }
             ],
-            "reconnu": false,
+            "reconnu": true,
             "conteste": false,
             "sources": [
                 {
@@ -1806,6 +1806,16 @@
                     "nom": "BeyondMachines",
                     "url": "https://beyondmachines.net/event_details/attackers-reportedly-breach-basware-systems-exposing-customer-accounting-data-u-s-h-6-9",
                     "langue": "en"
+                },
+                {
+                    "nom": "FrenchBreaches, sur Geodis",
+                    "url": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Compta Online",
+                    "url": "https://www.compta-online.com/cyberattaque-experts-comptables-logiciels-ao9137",
+                    "langue": "fr"
                 }
             ]
         },
@@ -2694,6 +2704,245 @@
                     "nom": "Alert Medyczny",
                     "url": "https://alertmedyczny.pl/cyberatak-na-firme-obslugujaca-szpitale-grupa-impel-ostrzega-klientow/",
                     "langue": "pl"
+                }
+            ]
+        },
+        {
+            "victime": "Cadastre (Direction générale des Finances publiques)",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.84,
+            "lon": 2.376,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Le site cadastre.gouv.fr est fermé depuis le 24 décembre après un vol de données. Des comptes d'utilisateurs et des informations sur les parcelles, les locaux et leurs propriétaires sont touchés. Le nombre de personnes n'est pas connu.",
+            "detail": "L'intrusion a été repérée dans la nuit du 23 au 24 décembre. L'administration dit avoir arrêté le vol, puis elle a fermé le site le 24 en début d'après-midi. Le ministère de l'Économie l'a annoncé le 28 décembre.\n\nUn propriétaire peut être concerné même s'il n'a jamais ouvert de compte sur ce site. Selon le ministère, les espaces personnels d'impots.gouv.fr et leur mot de passe ne sont pas touchés.\n\nL'administration travaille avec l'Anssi et annonce une plainte. Elle prévoit d'informer les usagers, sans donner de date. Elle conseille de se méfier des mails et des appels qui parlent d'impôts, de ne donner ni mot de passe ni coordonnées bancaires, et de taper soi-même l'adresse impots.gouv.fr.\n\nEn attendant, un plan peut se consulter en mairie ou au centre des impôts fonciers. L'ampleur du vol et la date de réouverture ne sont pas connues.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'intrusion est détectée dans la nuit, le site est fermé en début d'après-midi."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le ministère de l'Économie annonce le vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Génération NT",
+                    "url": "https://www.generation-nt.com/actualites/cadastre-vol-donnees-dgfip-cyberattaque-2086717",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectra",
+                    "url": "https://selectra.info/telecom/actualites/marche/cadastre-cyberattaque-2026-donnees-proprietaires",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "MacGeneration",
+                    "url": "https://www.macg.co/ailleurs/2026/12/paris-est-magique-sauf-en-defense-informatique-fuite-de-donnees-au-psg-et-encore-bercy-313365",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Paris Saint-Germain (billetterie)",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.841,
+            "lon": 2.253,
+            "date": "2026-12-21",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Le club a prévenu des supporters que leurs coordonnées ont pu être vues par un tiers. Le problème vient d'un prestataire d'applications de billetterie. Mots de passe, données bancaires et billets ne sont pas concernés, selon le PSG.",
+            "detail": "Le PSG a écrit à des supporters le 21 décembre. L'incident avait été détecté le 25 novembre chez un prestataire, dont le nom n'est pas donné. Le club affirme que la faille a été corrigée le jour même.\n\nLes informations en cause sont le nom, le prénom, le genre, la date de naissance, l'adresse e-mail, le téléphone et l'adresse postale.\n\nLe club demande de se méfier des tentatives de fraude. Un message qui parle de billets ou d'abonnement est à vérifier sur le site officiel, sans passer par le lien reçu.\n\nLe PSG ne dit pas combien de personnes sont concernées. On ne sait pas non plus si les données ont été copiées. D'autres clubs ont signalé un incident daté du même jour chez un prestataire, sans que le lien soit établi.",
+            "chronologie": [
+                {
+                    "date": "2026-11-25",
+                    "fait": "L'incident est détecté chez le prestataire et la faille est corrigée, selon le club."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "Le PSG prévient des supporters par e-mail."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-21-psg",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "MacGeneration",
+                    "url": "https://www.macg.co/ailleurs/2026/12/paris-est-magique-sauf-en-defense-informatique-fuite-de-donnees-au-psg-et-encore-bercy-313365",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Campus France (France Alumni)",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.875,
+            "lon": 2.369,
+            "date": "2026-12-17",
+            "type": "Vol de données",
+            "secteur": "Éducation",
+            "chiffre": "",
+            "texte": "Des données de membres de France Alumni, le réseau des anciens étudiants étrangers en France, ont été extraites entre le 17 et le 20 décembre. Le mot de passe du compte peut en faire partie, sous forme protégée. Il faut le changer.",
+            "detail": "L'attaque est passée par les systèmes du prestataire technique de Campus France. Le site France Alumni a été coupé le 19 décembre et rouvert le 28, après correction des failles et changement des accès techniques.\n\nPour beaucoup de membres, seuls le nom, le prénom et parfois la date de naissance sont touchés. Pour d'autres, il peut s'y ajouter le lieu de naissance, l'e-mail, le téléphone, des informations professionnelles, une photo, l'identifiant et le mot de passe. Campus France prévient que la protection de ce mot de passe n'est pas suffisante.\n\nAucune donnée bancaire n'a été repérée à ce stade. La Cnil a été prévenue le 23 décembre.\n\nChaque membre doit choisir un nouveau mot de passe, en tapant lui-même l'adresse du site, et le changer aussi partout où il servait. Le nombre de personnes concernées n'est pas donné.",
+            "chronologie": [
+                {
+                    "date": "2026-12-17",
+                    "fait": "Début de la période où des données ont été extraites."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "France Alumni est mis hors ligne."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "Campus France prévient la Cnil."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le site rouvre et les membres sont informés."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Campus France",
+                    "url": "https://www.campusfrance.org/fr/incident-de-securite-france-alumni-information-sur-vos-donnees-personnelles",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-28-campus-france",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Magnolia.fr et Simulassur",
+            "ville": "Boulogne-Billancourt",
+            "pays": "FR",
+            "lat": 48.835,
+            "lon": 2.24,
+            "date": "2026-12-24",
+            "type": "Intrusion",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "Un tiers a eu accès à des documents d'assurance de prêt signés en ligne par des clients de ce courtier. Ils peuvent contenir un IBAN et les détails du crédit immobilier. L'entreprise dit avoir corrigé la faille et prévenu la Cnil.",
+            "detail": "Magnolia.fr dit avoir constaté l'accès le 24 décembre. Il visait les fichiers PDF des signatures électroniques, pas l'espace client. Simulassur, plateforme du même groupe, a averti ses clients le 28 décembre d'un incident semblable. Le lien technique entre les deux n'est pas confirmé.\n\nSelon les dossiers, les documents contiennent l'identité, les coordonnées, l'IBAN, le montant et la durée du prêt, le nom de la banque et le questionnaire de souscription. Les contrats et les garanties ne changent pas.\n\nDes sites spécialisés conseillent de surveiller ses relevés, de signaler à sa banque tout prélèvement inconnu et de raccrocher si un prétendu conseiller demande un virement ou un code.\n\nLe nombre de clients n'est pas communiqué. On ne sait pas si les fichiers ont été copiés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Magnolia.fr constate l'accès aux documents."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Des clients de Magnolia.fr et de Simulassur sont avertis par e-mail."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Selectronic",
+                    "url": "https://www.selectronic.fr/web/magnolia-simulassur-fuite-iban/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-28-magnolia-fr",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "e-Liberty (forfaits de ski)",
+            "ville": "Salzbourg",
+            "pays": "AT",
+            "lat": 47.8,
+            "lon": 13.04,
+            "date": "2026-12-02",
+            "type": "Vol de données",
+            "secteur": "Tourisme",
+            "chiffre": "environ 200 entreprises clientes, selon la presse",
+            "texte": "Ce prestataire autrichien vend en ligne les forfaits de nombreuses stations. Des données de skieurs ont été volées dans une sauvegarde. En France, Les Saisies, La Clusaz et Les Contamines-Montjoie ont prévenu leurs clients.",
+            "detail": "L'intrusion remonte à la nuit du 1er au 2 décembre. Elle a touché un système de sauvegarde. Une partie des données personnelles qui s'y trouvaient a été prise. Les clients d'e-Liberty sont surtout des stations de ski et des sites de loisirs.\n\nSelon les stations, il s'agit du nom, de l'adresse, de l'e-mail, du téléphone, parfois de la date de naissance et de l'historique des commandes. Les stations françaises citées excluent les coordonnées bancaires.\n\nD'après la presse, e-Liberty a porté plainte et prévenu l'autorité de protection des données. Les Saisies et Les Contamines-Montjoie ont averti la Cnil. Les Saisies conseillent de changer de mot de passe.\n\nLe nombre de skieurs concernés n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-12-02",
+                    "fait": "L'intrusion a lieu dans la nuit du 1er au 2 décembre."
+                },
+                {
+                    "date": "2026-12-14",
+                    "fait": "Les Saisies préviennent leurs clients."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Altitude News",
+                    "url": "https://www.altitude.news/business/2026/12/15/stations-de-ski-cyberattaque/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-09-e-liberty",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Neoteem (logiciel Lojii)",
+            "ville": "Meylan",
+            "pays": "FR",
+            "lat": 45.21,
+            "lon": 5.78,
+            "date": "2026-12-22",
+            "type": "Vol de données",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "Des adresses e-mail liées à ce logiciel de syndics et de gestion locative ont été extraites. De faux messages demandent de payer un loyer ou des charges sur un nouveau RIB. Le lien entre les deux n'est pas prouvé.",
+            "detail": "L'incident date de la nuit du 21 au 22 décembre. Il est connu par le message qu'un cabinet immobilier client a envoyé le 28 décembre. Neoteem a coupé une partie des accès, puis rétabli ses services le 24.\n\nD'après les premières analyses de l'éditeur, seules des adresses e-mail de comptes extranet sont sorties. Aucun vol de mot de passe n'a été constaté.\n\nSelon ce cabinet, une plainte a été déposée et la Cnil prévenue le 23 décembre.\n\nLocataires, propriétaires et copropriétaires : avant de payer sur un nouveau RIB, appelez votre agence ou votre syndic à son numéro habituel. Le nombre de personnes concernées n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "L'incident est détecté le matin."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Les services sont rétablis."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Un cabinet immobilier client prévient ses propres clients."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-28-neoteem",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/fuite-donnees-lojii-neoteem-syndics-gestion-locative/",
+                    "langue": "fr"
                 }
             ]
         }
