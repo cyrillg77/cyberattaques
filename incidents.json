@@ -1,5 +1,5 @@
 {
-    "genere": "2026-12-28T18:11:56+00:00",
+    "genere": "2026-12-29T03:55:30+00:00",
     "incidents": [
         {
             "victime": "Mistral AI",
@@ -58,7 +58,7 @@
             "secteur": "Secteur public",
             "chiffre": "",
             "texte": "La Ville a détecté une attaque informatique dimanche. Son site internet était hors service lundi et une cellule de crise est en place.",
-            "detail": "Le service informatique de Lausanne a repéré l'attaque le dimanche 27 décembre. La Ville l'a annoncée le lendemain dans un communiqué. Le site lausanne.ch était alors hors service.\n\nLa Municipalité a réuni une cellule de crise. Les analyses sont menées avec la Force cantonale d'intervention en cybersécurité et des spécialistes extérieurs. Des mesures d'urgence ont été prises, mais la Ville juge qu'il est trop tôt pour en mesurer les conséquences sur les services et la population.\n\nElle promet de communiquer régulièrement, notamment sur les réseaux sociaux. La nature de l'attaque, ses auteurs et le sort d'éventuelles données ne sont pas connus à ce stade.",
+            "detail": "Le service informatique de Lausanne a repéré l'attaque le dimanche 27 décembre. La Ville l'a annoncée le lendemain dans un communiqué. Le site lausanne.ch était alors hors service.\n\nLa Municipalité a réuni une cellule de crise. Les analyses sont menées avec la Force cantonale d'intervention en cybersécurité et des spécialistes extérieurs. Des mesures d'urgence ont été prises, mais la Ville juge qu'il est trop tôt pour en mesurer les conséquences sur les services et la population.\n\nElle promet de communiquer régulièrement, notamment sur les réseaux sociaux. La nature de l'attaque, ses auteurs et le sort d'éventuelles données ne sont pas connus à ce stade.\n\nUn groupe de pirates a depuis inscrit la ville sur sa liste de victimes, sans publier de preuve. La ville n'a confirmé ni ce lien ni un vol de données, selon la presse spécialisée.",
             "chronologie": [
                 {
                     "date": "2026-12-27",
@@ -76,6 +76,11 @@
                     "nom": "LFM, avec Keystone-ATS",
                     "url": "https://www.lfm.ch/actualite/suisse/romandie/vaud/lausanne/la-ville-de-lausanne-visee-par-une-attaque-informatique/",
                     "langue": "fr"
+                },
+                {
+                    "nom": "BreachNews",
+                    "url": "https://breachnews.com/ransomware/wasp-ransomware-17-victims-lausanne-fronius/",
+                    "langue": "en"
                 }
             ]
         },
@@ -376,6 +381,55 @@
             ]
         },
         {
+            "victime": "État du Wyoming",
+            "ville": "Cheyenne",
+            "pays": "US",
+            "lat": 41.14,
+            "lon": -104.82,
+            "date": "2026-12-25",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Le gouverneur déclare l'état d'urgence après plusieurs attaques contre les serveurs de l'État. Des données personnelles d'agents et d'habitants ont été prises, selon les autorités.",
+            "detail": "Le gouverneur Mark Gordon a signé l'état d'urgence le 28 décembre. Son décret cite quatre incidents en un mois : l'arrêt des systèmes du prestataire financier CGI vers le 8 décembre, une alerte sur des serveurs le 9, puis deux attaques contre des serveurs web les 20 et 25 décembre.\n\nLes autorités confirment que des données personnelles d'employés de l'État et de particuliers ont été prises. Plusieurs sites publics, dont celui du secrétariat d'État, ont été mis hors ligne par précaution. Aucun rançongiciel n'a été observé.\n\nDes systèmes ont été reconstruits. La Garde nationale et l'agence fédérale CISA apportent leur aide. Selon le service informatique de l'État, les deux dernières attaques ont été menées avec l'aide d'une intelligence artificielle.\n\nLes personnes concernées seront prévenues une par une. Les autorités demandent de se méfier des messages inattendus. Le nombre de victimes, la nature exacte des données et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-08",
+                    "fait": "Le prestataire financier CGI met des systèmes hors ligne."
+                },
+                {
+                    "date": "2026-12-09",
+                    "fait": "Une alerte signale une attaque de grande ampleur touchant des serveurs de l'État."
+                },
+                {
+                    "date": "2026-12-20",
+                    "fait": "Première attaque contre des serveurs web de l'État."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "Nouvelle attaque, vers 2 h du matin."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Le gouverneur déclare l'état d'urgence et le vol de données est confirmé."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Wyoming Public Media",
+                    "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks",
+                    "langue": "en"
+                },
+                {
+                    "nom": "BreachNews",
+                    "url": "https://breachnews.com/cyber-attacks/wyoming-declares-state-of-emergency-cyberattacks-personal-data/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
             "victime": "Mouvement réformateur",
             "ville": "Bruxelles",
             "pays": "BE",
@@ -511,6 +565,38 @@
                     "nom": "Computer Sweden",
                     "url": "https://computersweden.se/article/4265383/coinbase-bekraftar-omfattande-cyberattack.html",
                     "langue": "sv"
+                }
+            ]
+        },
+        {
+            "victime": "Endesa",
+            "ville": "Madrid",
+            "pays": "ES",
+            "lat": 40.42,
+            "lon": -3.7,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Énergie et eau",
+            "chiffre": "",
+            "texte": "L'énergéticien espagnol confirme que des noms et des téléphones de clients ont été pris lors d'une attaque contre un prestataire de signature électronique.",
+            "detail": "Endesa a confirmé le 24 décembre un vol de données chez un prestataire qui gère la signature électronique de contrats par courriel et SMS. L'entreprise en avait eu connaissance le 9 décembre. Elle ne donne pas le nom du prestataire.\n\nLes noms, les prénoms et les numéros de téléphone de clients sont concernés. Des médias espagnols évoquent aussi des adresses électroniques et des numéros de carte d'identité. Endesa assure que les données bancaires, son propre réseau et ses services ne sont pas touchés.\n\nL'autorité espagnole de protection des données a été prévenue. Endesa conseille de se méfier des messages suspects et de ne jamais donner un mot de passe ou un code de vérification.\n\nLe nombre de clients et la date exacte de l'attaque ne sont pas communiqués. L'entreprise n'a pas connaissance d'une utilisation frauduleuse.",
+            "chronologie": [
+                {
+                    "date": "2026-12-09",
+                    "fait": "Endesa apprend l'attaque contre son prestataire."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'entreprise confirme le vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Euronews",
+                    "url": "https://es.euronews.com/2026/12/24/endesa-confirma-el-robo-de-datos-personales-de-clientes-tras-un-ciberataque-a-un-proveedor",
+                    "langue": "es"
                 }
             ]
         },
@@ -718,7 +804,7 @@
             "secteur": "Transport",
             "chiffre": "",
             "texte": "L'exploitant de l'aéroport confirme une violation de données après le piratage d'Isoskèle, une filiale de La Poste. Les données bancaires ne sont pas concernées, selon lui.",
-            "detail": "Aéroports de la Côte d'Azur a annoncé le 24 décembre que des données avaient été touchées par le piratage de son prestataire Isoskèle, filiale du groupe La Poste.\n\nLes informations concernées sont les noms, les prénoms, les dates de naissance, les coordonnées, les téléphones et les références de clients. L'exploitant exclut les données bancaires, et ses services en ligne fonctionnent.\n\nIl a suspendu les échanges de données avec Isoskèle, renouvelé les identifiants et prévenu la Cnil et l'Anssi. Le nombre de personnes concernées n'est pas indiqué dans l'article consulté.",
+            "detail": "Aéroports de la Côte d'Azur a annoncé le 24 décembre que des données avaient été touchées par le piratage de son prestataire Isoskèle, filiale du groupe La Poste.\n\nLes informations concernées sont les noms, les prénoms, les dates de naissance, les coordonnées, les téléphones et les références de clients. L'exploitant exclut les données bancaires, et ses services en ligne fonctionnent.\n\nIl a suspendu les échanges de données avec Isoskèle, renouvelé les identifiants et prévenu la Cnil et l'Anssi. Le nombre de personnes concernées n'est pas indiqué dans l'article consulté.\n\nD'autres clients du même prestataire sont concernés, dont le Département de la Seine-Saint-Denis. Un groupe de pirates revendique une attaque contre Isoskèle, mais le lien avec ces données n'est pas établi.",
             "chronologie": [
                 {
                     "date": "2026-12-24",
@@ -731,6 +817,11 @@
                 {
                     "nom": "Le Monde Informatique",
                     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-22-isoskele",
                     "langue": "fr"
                 }
             ]
@@ -764,6 +855,43 @@
                     "nom": "1News",
                     "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/",
                     "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Département de la Seine-Saint-Denis",
+            "ville": "Bobigny",
+            "pays": "FR",
+            "lat": 48.91,
+            "lon": 2.44,
+            "date": "2026-12-23",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Des données de bénéficiaires d'aides sociales ont été volées chez Isoskèle, un prestataire du groupe La Poste. Le Département a porté plainte et assure que les droits ne changent pas.",
+            "detail": "Le Département a écrit à des bénéficiaires d'aides après un vol de données chez Isoskèle, une filiale de La Poste chargée de mettre à jour leurs coordonnées. Le prestataire l'avait prévenu le 16 décembre. Le courrier a été rendu public le 23.\n\nLes personnes concernées touchent l'allocation personnalisée d'autonomie, la prestation de compensation du handicap ou le forfait Améthyste. Nom, adresse, téléphone, courriel et nature de l'aide ont pu être pris. Les systèmes du Département ne sont pas touchés et les aides continuent.\n\nLe Département a prévenu la Cnil, porté plainte et saisi le procureur. Les sites spécialisés conseillent de ne jamais donner un code reçu par SMS, un mot de passe ou un numéro de compte à une personne qui appelle, et de rappeler le service à son numéro habituel.\n\nLe nombre de personnes n'est pas communiqué. L'exploitant de l'aéroport de Nice a signalé un incident chez le même prestataire. Un groupe de pirates revendique une attaque contre Isoskèle, sans que le lien avec ces données soit établi.",
+            "chronologie": [
+                {
+                    "date": "2026-12-16",
+                    "fait": "Isoskèle prévient le Département."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "Le courrier du Département aux bénéficiaires est rendu public."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-23-departement-de-la-seine-saint-denis",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectronic",
+                    "url": "https://www.selectronic.fr/web/isoskele-seine-saint-denis-fuite-donnees/",
+                    "langue": "fr"
                 }
             ]
         },
@@ -933,6 +1061,80 @@
                 {
                     "nom": "T-Online",
                     "url": "https://t-online.de/digital/aktuelles/id_101595084/cyberangriff-auf-vodafone-datenleck-betrifft-kunden-in-grossbritannien.html",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "Fulli (télépéage)",
+            "ville": "Saint-Apollinaire",
+            "pays": "FR",
+            "lat": 47.33,
+            "lon": 5.08,
+            "date": "2026-12-21",
+            "type": "Intrusion",
+            "secteur": "Transport",
+            "chiffre": "",
+            "texte": "Le service de télépéage prévient ses usagers d'une attaque contre une base qui contient des IBAN. Selon l'entreprise, l'attaquant a été arrêté avant d'avoir pu exploiter les données.",
+            "detail": "Fulli a écrit à ses usagers pour signaler une attaque contre une base de données détenue par Mobilis, la société du groupe APRR qui gère ses services. Le message a été rendu public le 21 décembre.\n\nLa base contient des noms, des prénoms, des adresses postales et électroniques et des coordonnées bancaires. Les mots de passe ne sont pas concernés, selon Fulli. L'entreprise dit prévenir par précaution et travailler avec son prestataire de paiement.\n\nLes sites qui relaient l'alerte conseillent de surveiller ses relevés et de se méfier des courriels au nom de Fulli. Attention : les prélèvements portant le nom Mobilis sont normaux depuis le 1er janvier 2026. Il faut donc vérifier le montant avant de les contester.\n\nUne copie des données n'est pas confirmée par l'entreprise. La date de l'attaque et le nombre d'usagers concernés ne sont pas publiés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-21",
+                    "fait": "L'alerte envoyée aux usagers est rendue publique."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "L'Automobiliste",
+                    "url": "https://lautomobiliste.fr/23/12/2026/cyberattaque-fulli-telepeage-mobilis-donnees-bancaires-vigilance/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-21-fulli",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "adesso",
+            "ville": "Dortmund",
+            "pays": "DE",
+            "lat": 51.51,
+            "lon": 7.47,
+            "date": "2026-12-21",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "Le prestataire informatique allemand a coupé des outils de gestion de projet après une attaque. Il cherche encore à savoir si des données ont été copiées.",
+            "detail": "adesso a repéré des activités inhabituelles le matin du 21 décembre. Les premiers relevés font remonter l'attaque au 18. L'entreprise l'a annoncée le 24.\n\nSont touchés les outils Jira et Confluence de son activité Mobile Solutions, hébergés chez un prestataire, ainsi qu'Aurum, un outil interne qui gère les projets et les droits d'accès. Les autres systèmes ne sont pas concernés, selon l'entreprise.\n\nLes outils et les comptes concernés ont été coupés. Les autorités ont été prévenues, et les clients et salariés sont en cours d'information. Le service ne reprendra qu'après correction de la faille.\n\nUne analyse est en cours pour savoir quelles données ont été consultées ou copiées. Les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "Première activité suspecte, selon les relevés provisoires."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "Le service informatique d'adesso détecte l'attaque."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'entreprise publie un communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "adesso (communiqué)",
+                    "url": "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+                    "langue": "de"
+                },
+                {
+                    "nom": "BornCity",
+                    "url": "https://borncity.com/blog/2026/12/27/it-dienstleister-adesso-opfer-eines-cyberangriffs-dezember-2026/",
                     "langue": "de"
                 }
             ]
@@ -1128,6 +1330,161 @@
                     "nom": "La Libre Belgique",
                     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/cyberattaques-une-nouvelle-cyberattaque-cible-un-geant-francais-de-lelectromenager-4FQFYWGUCNH6JIUAN7CBH4KFMM/",
                     "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "MGEN",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.84,
+            "lon": 2.31,
+            "date": "2026-12-20",
+            "type": "Intrusion",
+            "secteur": "Santé",
+            "chiffre": "quelques centaines de comptes, selon la MGEN",
+            "texte": "La mutuelle prévient des adhérents que leur espace personnel a pu être consulté sans autorisation. Numéro de Sécurité sociale et coordonnées bancaires font partie des données potentiellement exposées.",
+            "detail": "La MGEN a repéré le 20 décembre une attaque ciblée contre des espaces personnels d'adhérents. Elle en a informé les personnes concernées par un message individuel et parle de quelques centaines de comptes.\n\nLes données accessibles sont l'identité, les coordonnées, le numéro de Sécurité sociale, le contrat, les coordonnées bancaires et les remboursements. Les ayants droit peuvent aussi être concernés. Aucun dossier médical n'est mentionné.\n\nLa mutuelle dit avoir coupé les accès frauduleux, renforcé la connexion et prévenu la Cnil. Les sites spécialisés qui ont vu le message conseillent de surveiller ses relevés bancaires et de se méfier des faux messages de la mutuelle ou de l'Assurance maladie.\n\nLe message ne dit pas si des données ont été copiées. La méthode et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "La MGEN repère l'attaque contre des espaces personnels."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "Un premier signalement est publié par un site spécialisé."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Le message envoyé aux adhérents est rendu public par la presse spécialisée."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-23-mgen",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/signalement-fuite-donnees-mgen-adherents-que-verifier/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Cegid",
+            "ville": "Lyon",
+            "pays": "FR",
+            "lat": 45.76,
+            "lon": 4.84,
+            "date": "2026-12-20",
+            "type": "Service coupé",
+            "secteur": "Numérique",
+            "chiffre": "environ 3 % des clients de Qonto privés de synchronisation",
+            "texte": "L'éditeur lyonnais de logiciels de gestion a mis hors ligne deux plateformes qui relient les banques aux logiciels comptables. La banque en ligne Qonto a suspendu les paiements qui passaient par elles.",
+            "detail": "Un accès non autorisé a été détecté le 20 décembre sur CRB et CSB, deux services de Cegid qui transportent les relevés et les ordres de paiement entre les banques et les logiciels de comptabilité. Cegid a confirmé le 22 décembre un problème de sécurité et a débranché les deux plateformes par précaution.\n\nQonto a suspendu la synchronisation et les paiements passant par Cegid. L'interruption touche environ 3 % de ses clients, soit de l'ordre de 22 000 petites entreprises selon le site ERP Conseil. Qonto assure que ses propres systèmes ne sont pas compromis, mais a vu des essais de faible montant sur un nombre très limité de comptes.\n\nCegid enquête avec des spécialistes extérieurs. Qonto conseille de ne pas reconnecter soi-même les services, de ne pas renvoyer un virement déjà transmis, de refuser tout virement inconnu et de prendre ses relevés directement auprès de sa banque.\n\nAucun vol de données n'est établi publiquement. La cause, l'étendue et la date de retour du service ne sont pas connues.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "Un accès non autorisé est détecté."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Cegid confirme un problème de sécurité sur ses services CRB et CSB."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "ERP Conseil",
+                    "url": "https://erp-conseil.fr/actualites/cyberattaque-chez-cegid-les-passerelles-bancaires-crb-et-csb-coupees",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Linformatique.org",
+                    "url": "https://www.linformatique.org/cegid-cyberattaque-plateformes-crb-csb-qonto-themis-banque/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Kelag",
+            "ville": "Klagenfurt",
+            "pays": "AT",
+            "lat": 46.62,
+            "lon": 14.31,
+            "date": "2026-12-20",
+            "type": "Vol de données",
+            "secteur": "Énergie et eau",
+            "chiffre": "jusqu'à 240 000 fiches de clients, estimation de Kelag",
+            "texte": "Le fournisseur d'énergie autrichien annonce un accès non autorisé à des données de clients. Les coordonnées bancaires de 121 d'entre eux ont été prises. L'électricité n'est pas touchée.",
+            "detail": "Kelag, fournisseur d'énergie de Carinthie, dans le sud de l'Autriche, a été attaqué le 20 décembre et l'a annoncé le 23. L'entreprise estime que jusqu'à 240 000 fiches de clients peuvent être concernées.\n\nLes coordonnées bancaires de 121 clients ont été prises. Les espaces clients ont été coupés quelque temps, puis rouverts. La fourniture d'énergie et l'exploitation n'ont pas été touchées, selon Kelag.\n\nUne cellule de crise travaille avec des experts extérieurs. Les autorités de cybersécurité et de protection des données ont été prévenues. Les clients sont informés par courriel, et ceux dont les données bancaires ont été prises sont contactés personnellement.\n\nKelag ne demande aucune démarche, mais appelle à la prudence face aux messages sur des factures, des remboursements ou des tarifs. L'entreprise rappelle qu'elle ne réclame jamais un mot de passe ou des données bancaires par courriel, SMS ou téléphone. Les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "L'attaque a lieu."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Déclaration au titre des règles de cybersécurité."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "Kelag informe l'autorité de protection des données et le public."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Mein Klagenfurt",
+                    "url": "https://www.mein-klagenfurt.at/aktuelle-pressemeldungen/nachrichten-dezember-2026/cyberangriff-auf-kelag-bis-zu-240000-kundendatensaetze-betroffen",
+                    "langue": "de"
+                },
+                {
+                    "nom": "Salzburg24",
+                    "url": "https://www.salzburg24.at/news/oesterreich/cyberangriff-auf-kelag-bis-zu-240000-kundendaten-und-auch-bankdaten-abgegriffen-art-348841",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "Jetro (commerce extérieur du Japon)",
+            "ville": "Tokyo",
+            "pays": "JP",
+            "lat": 35.67,
+            "lon": 139.74,
+            "date": "2026-12-20",
+            "type": "Vol de données",
+            "secteur": "Secteur public",
+            "chiffre": "29 122 personnes et 6 358 entreprises",
+            "texte": "L'agence japonaise du commerce extérieur annonce une fuite chez un prestataire chargé d'une enquête auprès d'entreprises. Des coordonnées et des mots de passe sont concernés.",
+            "detail": "Un tiers a accédé sans autorisation, les 20 et 21 décembre, au serveur d'un prestataire de la Jetro. Ce serveur servait à une enquête auprès des entreprises japonaises installées à l'étranger.\n\nLa fuite concerne 29 122 personnes et les réponses de 6 358 entreprises, selon l'agence. On y trouve des noms, des fonctions, des courriels, des téléphones, des mots de passe du site de l'enquête et des informations sur l'activité des entreprises. Toutes les rubriques n'ont pas fui pour chacun.\n\nLe prestataire a arrêté le serveur le 21 décembre. La Jetro a prévenu les personnes par courriel, ainsi que la police et l'autorité de protection des données.\n\nL'agence demande de ne pas ouvrir les liens reçus dans des messages suspects et rappelle qu'elle ne réclame jamais un mot de passe ou un numéro de carte. Aucune utilisation frauduleuse n'était confirmée au 28 décembre. Le nom du prestataire n'est pas donné.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "Début de l'accès non autorisé."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "Le prestataire arrête le serveur."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "La Jetro publie son communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Jetro (communiqué)",
+                    "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html",
+                    "langue": "ja"
                 }
             ]
         },
@@ -1412,6 +1769,47 @@
             ]
         },
         {
+            "victime": "Basware",
+            "ville": "Espoo",
+            "pays": "FI",
+            "lat": 60.21,
+            "lon": 24.66,
+            "date": "2026-12-18",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "Des clients du spécialiste finlandais de la facture électronique signalent un accès non autorisé à ses systèmes. Achats et paiements sont perturbés dans plusieurs pays.",
+            "detail": "Plusieurs clients de Basware ont été prévenus d'une atteinte à ses systèmes. Selon Engie en Belgique, l'accès non autorisé remonte au 18 décembre. L'incident a été détecté le 21.\n\nLe loueur de matériel Ramirent indique que des données de fournisseurs, de factures et de comptes d'utilisateurs ont été consultées, dans un périmètre présenté comme très limité. Equans, en Belgique, évoque une possible exposition de coordonnées bancaires. En Finlande, l'organisme public Metsähallitus n'a plus accès à son système d'achats.\n\nEngie a rétabli le 24 décembre sa connexion pour les factures électroniques. Les sites spécialisés conseillent de vérifier par téléphone, à un numéro déjà connu, tout changement de coordonnées bancaires sur une facture.\n\nAucune déclaration publique de Basware n'avait été trouvée par ces sites au 28 décembre. Les auteurs et le nombre de clients touchés ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-18",
+                    "fait": "Début de l'accès non autorisé, selon Engie en Belgique."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "L'incident est détecté et des clients sont prévenus."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "Engie rétablit sa connexion en Belgique."
+                }
+            ],
+            "reconnu": false,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "PlayCISO",
+                    "url": "https://playciso.com/breach-index/basware",
+                    "langue": "en"
+                },
+                {
+                    "nom": "BeyondMachines",
+                    "url": "https://beyondmachines.net/event_details/attackers-reportedly-breach-basware-systems-exposing-customer-accounting-data-u-s-h-6-9",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
             "victime": "Mr.Bricolage",
             "ville": "La Chapelle-Saint-Mesmin",
             "pays": "FR",
@@ -1551,6 +1949,55 @@
             ]
         },
         {
+            "victime": "Opper, prestataire de la presse (Le Point, L'Express, Charlie Hebdo)",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-17",
+            "type": "Vol de données",
+            "secteur": "Médias",
+            "chiffre": "une quarantaine de médias, selon Opper",
+            "texte": "Un outil de gestion d'abonnements utilisé par la presse a été attaqué. Des données d'abonnés de plusieurs titres, dont Le Point, L'Express et Charlie Hebdo, ont pu être copiées.",
+            "detail": "Opper gère les abonnements de nombreux journaux. L'entreprise a reconnu le 22 décembre qu'un de ses outils avait été visé, avec un accès aux données d'abonnés d'une quarantaine de médias, soit environ 10 % de ses clients. Selon son président, tous n'ont pas forcément subi un vol.\n\nParmi les titres qui ont prévenu leurs lecteurs figurent Le Point, L'Express, Charlie Hebdo, L'Humanité, Alternatives Économiques, Pour la Science, Socialter, La Déferlante et les journaux pour enfants de PlayBac.\n\nIl s'agit le plus souvent du nom, des adresses postale et électronique, du téléphone et de l'abonnement. Selon les titres, s'y ajoutent des mots de passe, les quatre derniers chiffres de la carte ou, pour certains prélèvements rejetés chez Charlie Hebdo, l'IBAN.\n\nOpper a porté plainte et prévenu la Cnil. Il est conseillé de changer le mot de passe concerné, y compris sur les autres sites où il sert, et de se méfier des faux messages. Ni la liste complète des titres ni le nombre d'abonnés touchés n'ont été publiés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-17",
+                    "fait": "Premières activités malveillantes, selon Opper."
+                },
+                {
+                    "date": "2026-12-18",
+                    "fait": "Des données commencent à être consultées et copiées, selon Le Point."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "L'attaque est stoppée dans la matinée, selon Le Point."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Opper confirme l'attaque dans un communiqué."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "PlayBac Presse prévient ses abonnés."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Selectra",
+                    "url": "https://selectra.info/telecom/actualites/marche/opper-cyberattaque-2026-donnees-abonnes-presse",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/alertes/la-deferlante-cyberattaque-fuite-donnees-abonnes-my79vpxaonqrd7ur1i",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
             "victime": "Orlen",
             "ville": "Płock",
             "pays": "PL",
@@ -1560,7 +2007,7 @@
             "type": "Service coupé",
             "secteur": "Énergie et eau",
             "chiffre": "",
-            "texte": "Négoce de gaz suspendu et paiements perturbés dans des stations-service. Les raffineries continuent de tourner. Orlen soupçonne une origine russe.",
+            "texte": "Le groupe énergétique polonais a coupé des systèmes après une attaque. Négoce de gaz suspendu et paiements par carte perturbés dans des stations-service. Les raffineries ont continué de tourner.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -1573,6 +2020,59 @@
                     "nom": "SecurityWeek",
                     "url": "https://securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw",
                     "langue": "en"
+                },
+                {
+                    "nom": "CyberDefence24",
+                    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-potwierdza-atak-hakerski",
+                    "langue": "pl"
+                },
+                {
+                    "nom": "Business Insider Pologne",
+                    "url": "https://businessinsider.com.pl/wiadomosci/orlen-po-cyberataku-przywrocil-bazy-paliwowe-platnosci-karta-znow-dzialaja/1th5lwg",
+                    "langue": "pl"
+                }
+            ],
+            "detail": "Orlen a annoncé le 17 décembre une attaque grave contre son infrastructure, survenue avant midi. Une partie des systèmes a été coupée par précaution et une réunion de crise a été convoquée.\n\nLes paiements par carte ont été perturbés dans une partie des stations-service. La vente de gaz sur la bourse polonaise de l'énergie, certains dépôts de carburant et les commandes de gros de la filiale tchèque ont aussi été touchés. Les raffineries et les centrales ont continué de fonctionner, selon le groupe.\n\nLe lendemain, Orlen a indiqué que ses dépôts avaient repris une activité normale et que les stations acceptaient de nouveau la carte. Le ministre polonais du Numérique a déclaré que les services de l'État aidaient l'entreprise.\n\nSelon le service de presse d'Orlen, l'attaque vient probablement de l'Est. Aucune preuve publique n'a été présentée sur l'identité des auteurs. Les communications consultées ne parlent pas de vol de données personnelles.",
+            "chronologie": [
+                {
+                    "date": "2026-12-17",
+                    "fait": "Attaque avant midi : Orlen coupe une partie de ses systèmes."
+                },
+                {
+                    "date": "2026-12-18",
+                    "fait": "Orlen annonce la reprise des dépôts de carburant et des paiements par carte."
+                }
+            ]
+        },
+        {
+            "victime": "KIR (chambre de compensation polonaise)",
+            "ville": "Varsovie",
+            "pays": "PL",
+            "lat": 52.23,
+            "lon": 21.01,
+            "date": "2026-12-15",
+            "type": "Intrusion",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "L'organisme polonais des paiements entre banques signale une attaque contre son site de vente de certificats. Des numéros d'identité nationaux ont pu être exposés.",
+            "detail": "La KIR gère les échanges entre banques en Pologne et délivre aussi des signatures électroniques. Le 15 décembre, une partie de son site de vente, utilisée pour renouveler des certificats sur carte, a été attaquée.\n\nLes données potentiellement exposées sont le nom, le courriel, le numéro d'identité national (Pesel), les références de la pièce d'identité et celles du certificat. Aucun certificat n'a été pris, selon la KIR, et il n'y a donc pas lieu de les annuler.\n\nL'organisme dit avoir coupé l'accès pendant l'attaque. Il travaille avec le centre polonais de réponse aux incidents et le gendarme financier, et a prévenu l'autorité de protection des données. Les personnes concernées sont informées une par une.\n\nLa KIR leur conseille de bloquer leur numéro Pesel et de surveiller les crédits ouverts à leur nom. Elle n'a repéré aucune publication des données. Leur nombre n'est pas communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-15",
+                    "fait": "Une partie du site de vente est attaquée."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "La presse polonaise rapporte l'annonce de la KIR."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Strefa Biznesu",
+                    "url": "https://strefabiznesu.pl/wyciekly-wrazliwe-dane-klientow-wazna-instytucja-potwierdza-cyberatak/ar/c3p2-29633511",
+                    "langue": "pl"
                 }
             ]
         },
@@ -1604,6 +2104,51 @@
                 {
                     "nom": "RTBF",
                     "url": "https://rtbf.be/article/l-institut-scientifique-de-service-public-victime-d-une-cyberattaque-11832797",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Renault Retail Group",
+            "ville": "Boulogne-Billancourt",
+            "pays": "FR",
+            "lat": 48.83,
+            "lon": 2.24,
+            "date": "2026-12-14",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le réseau de concessions de Renault prévient des clients après une attaque chez le prestataire qui gère leurs appels. Coordonnées et plaques d'immatriculation sont concernées.",
+            "detail": "Une personne non autorisée a accédé le 14 décembre à des données détenues par un prestataire chargé des appels et des demandes des clients de Renault Retail Group, filiale de Renault. Le nom de ce prestataire n'est pas publié.\n\nLes données concernées sont les noms, les téléphones, les adresses électroniques, les plaques d'immatriculation, l'objet des demandes faites en concession et leur suivi. Rien n'indique que les systèmes du constructeur aient été touchés.\n\nLe prestataire a bloqué l'accès. Renault Retail Group, informé le 15 décembre, a prévenu la Cnil le 17, puis ses clients. Il leur est demandé de se méfier des appels, SMS et courriels au nom de Renault, Dacia ou Alpine, et de joindre leur concession par ses coordonnées habituelles.\n\nLe nombre de clients concernés n'a pas été communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-14",
+                    "fait": "Accès non autorisé aux données chez le prestataire."
+                },
+                {
+                    "date": "2026-12-15",
+                    "fait": "Renault Retail Group est informé."
+                },
+                {
+                    "date": "2026-12-17",
+                    "fait": "La Cnil est prévenue."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Le message envoyé aux clients est rapporté par la presse spécialisée."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "NetCost Security",
+                    "url": "https://www.netcost-security.fr/actualites/278379/un-renault-ou-dacia-chez-vous-une-cyberattaque-devoile-vos-informations-personnelles-et-votre-plaque-dimmatriculation/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://www.dpo-partage.fr/fuite-donnees-retail-renault-group-prestataire-appels-que-faire/",
                     "langue": "fr"
                 }
             ]
@@ -1679,6 +2224,38 @@
             ]
         },
         {
+            "victime": "Matrix42",
+            "ville": "Francfort",
+            "pays": "DE",
+            "lat": 50.11,
+            "lon": 8.68,
+            "date": "2026-12-13",
+            "type": "Intrusion",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "L'éditeur allemand de logiciels de gestion informatique dit avoir repoussé une attaque contre certains de ses systèmes. Des courriels échangés avec des clients ont pu être exposés.",
+            "detail": "Matrix42 édite des logiciels qui servent à gérer les ordinateurs des entreprises. Certains de ses systèmes internes ont été attaqués le dimanche 13 décembre. L'éditeur affirme avoir repoussé l'attaque le jour même.\n\nIl dit n'avoir aucun indice d'un accès à l'environnement de ses clients. Une partie des courriels échangés avec certains d'entre eux a toutefois pu être exposée. Le portail d'assistance était encore indisponible le 16 décembre.\n\nDes experts extérieurs participent à l'enquête. Par prudence, Matrix42 recommande à ses clients de changer les mots de passe et les clés liés à ses logiciels.\n\nLe nombre de clients concernés et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-13",
+                    "fait": "L'attaque a lieu et est repoussée le jour même, selon l'éditeur."
+                },
+                {
+                    "date": "2026-12-16",
+                    "fait": "Le portail d'assistance est toujours indisponible."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "BornCity",
+                    "url": "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
             "victime": "Spendesk",
             "ville": "Paris",
             "pays": "FR",
@@ -1744,6 +2321,43 @@
                     "nom": "SecNews",
                     "url": "https://www.secnews.gr/en/758538/cegedim-ivanti-itsm-paraviasi/",
                     "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Renfe",
+            "ville": "Madrid",
+            "pays": "ES",
+            "lat": 40.42,
+            "lon": -3.7,
+            "date": "2026-12-11",
+            "type": "Vol de données",
+            "secteur": "Transport",
+            "chiffre": "",
+            "texte": "La compagnie ferroviaire espagnole confirme le vol de données d'utilisateurs inscrits sur son site : courriels, téléphones et mots de passe sous forme protégée.",
+            "detail": "Renfe a détecté l'attaque le lundi 14 décembre. Selon les premiers éléments de l'enquête, elle aurait commencé le 11.\n\nLes données prises sont des adresses électroniques, des numéros de téléphone, des mots de passe enregistrés sous forme protégée et, selon la presse, des numéros de carte de fidélité Más Renfe. La compagnie n'a pas constaté d'atteinte aux cartes bancaires ni aux pièces d'identité, et n'a connaissance d'aucune utilisation frauduleuse.\n\nRenfe a pris des mesures pour contenir l'attaque et lancé une enquête technique. La Garde civile, l'autorité espagnole de protection des données et les services de cybersécurité ont été saisis.\n\nLes usagers sont invités à changer leur mot de passe, y compris sur les autres sites où il sert, et à se méfier des messages inattendus. Le nombre de comptes concernés n'est pas communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-11",
+                    "fait": "Début probable de l'attaque, selon l'enquête."
+                },
+                {
+                    "date": "2026-12-14",
+                    "fait": "Renfe détecte l'attaque."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Computerworld Espagne",
+                    "url": "https://www.computerworld.es/article/4263660/renfe-sufre-un-ciberataque-que-compromete-los-datos-personales-y-las-contrasenas-de-sus-usuarios.html",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Moncloa.com",
+                    "url": "https://www.moncloa.com/2026/12/19/ciberataque-renfe-robo-datos-usuarios-3489721",
+                    "langue": "es"
                 }
             ]
         },
@@ -1849,6 +2463,43 @@
                     "nom": "naTemat",
                     "url": "https://natemat.pl/680638,wlasciciel-przelewy24-potwierdza-atak-w-czesci-przypadkow-wyciekly-kody-cvv",
                     "langue": "pl"
+                }
+            ]
+        },
+        {
+            "victime": "Nestlé",
+            "ville": "Vevey",
+            "pays": "CH",
+            "lat": 46.46,
+            "lon": 6.84,
+            "date": "2026-12-07",
+            "type": "Vol de données",
+            "secteur": "Industrie",
+            "chiffre": "",
+            "texte": "Le groupe suisse confirme un accès non autorisé à des données de salariés, de consommateurs et de partenaires. Son activité n'est pas touchée, selon lui.",
+            "detail": "Nestlé a d'abord indiqué le 7 décembre enquêter sur une possible attaque. Le 10, le groupe a confirmé qu'un tiers avait accédé sans autorisation à une partie de ses données.\n\nIl s'agit d'informations sur des salariés et de certaines données de consommateurs et de partenaires commerciaux. La production et le service aux clients ne sont pas touchés, selon l'entreprise, qui a pris des mesures pour contenir l'incident et engagé des experts extérieurs.\n\nUn groupe de pirates revendique l'attaque et dit réclamer 80 millions de dollars. Un autre affirme détenir près d'un million de fiches de comptes. Nestlé n'a confirmé ni ces chiffres, ni la rançon, ni l'identité des auteurs.\n\nLe nombre de personnes concernées n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-12-07",
+                    "fait": "Nestlé indique enquêter sur une possible attaque."
+                },
+                {
+                    "date": "2026-12-10",
+                    "fait": "Le groupe confirme l'accès à des données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Infosecurity Magazine",
+                    "url": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "El Tiempo",
+                    "url": "https://www.eltiempo.com/economia/empresas/nestle-confirma-ciberataque-que-comprometio-datos-de-empleados-y-clientes-hackers-exigen-80-millones-de-dolares-para-no-filtrarlos-3608318",
+                    "langue": "es"
                 }
             ]
         },
@@ -2056,6 +2707,33 @@
         }
     ],
     "failles": [
+        {
+            "id": "wordpress-mise-a-jour-octobre-2026",
+            "nature": "Faille",
+            "nom": "WordPress : faille exploitée pendant la mise à jour du site",
+            "produit": "WordPress",
+            "date": "2026-10-28",
+            "cve": [
+                "CVE-2026-119977"
+            ],
+            "gravite": "Élevée",
+            "exploitee": true,
+            "texte": "Une faille du système de mise à jour de WordPress peut permettre à un inconnu de lancer du code sur le site, pendant le court moment où la mise à jour s'installe. Elle a été corrigée le 28 octobre 2026 avec la version 7.1.4. L'agence américaine CISA l'a ajoutée le 3 novembre à sa liste des failles exploitées, sans dire comment elle a été utilisée. La société Wordfence la classe en gravité élevée. Aucun site touché n'a été nommé publiquement.",
+            "concerne": "Les sites WordPress de la version 4.7 à la version 7.1.3. Des correctifs existent aussi pour les branches plus anciennes, par exemple 7.0.8, 6.9.11, 6.8.12 ou 6.7.11.",
+            "corriger": "Installer la dernière version proposée : WordPress 7.2 est sortie le 8 décembre 2026. Vérifier ensuite la version réellement en place et la liste des comptes administrateurs. En cas de fichier ou de compte inconnu, demander à l'hébergeur une copie des journaux et faire contrôler le site.",
+            "sources": [
+                {
+                    "nom": "Le Lab du Web",
+                    "url": "https://lelabduweb.fr/dev-tech-8434-wordpress-la-faille-du-mecanisme-de-mise-a-jour-est-activement-exploitee-alerte-la-cisa",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "HOL",
+                    "url": "https://hol.org/blog/cve-2026-119977-wordpress-update-hijack-cisa-kev",
+                    "langue": "en"
+                }
+            ]
+        },
         {
             "id": "iphone-ios-27-3-1-decembre-2026",
             "nature": "Faille",
