@@ -3466,6 +3466,34 @@
                     "langue": "fr"
                 }
             ]
+        },
+        {
+            "victime": "Monoprix (programme de fidélité)",
+            "ville": "Clichy",
+            "pays": "FR",
+            "lat": 48.904,
+            "lon": 2.306,
+            "date": "2026-12-29",
+            "type": "Intrusion",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Monoprix a prévenu des clients par e-mail d'un accès non autorisé à leurs informations, d'après le site spécialisé qui a obtenu ce message. Coordonnées, dates de naissance et données de fidélité sont concernées. Ni données bancaires ni mots de passe, selon l'enseigne.",
+            "detail": "L'information vient pour l'instant d'une seule publication, le site cyberattaque.org, qui dit avoir une copie du message envoyé aux clients. Nous n'avons pas trouvé de communiqué public de Monoprix.\n\nD'après ce message, un intrus a pu consulter, et peut-être copier, des noms, des adresses postales et e-mail, des numéros de téléphone, des dates de naissance et une partie des données des comptes de fidélité. L'enseigne dit avoir coupé l'accès, sécurisé ses systèmes et prévenu la Cnil.\n\nClients de Monoprix : attention aux messages qui parlent d'un remboursement, d'une promotion, d'une livraison ou de points de fidélité. Mieux vaut ne pas cliquer et passer directement par le site ou l'application de l'enseigne.\n\nLa date de l'intrusion, son origine et le nombre de clients concernés ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-29",
+                    "fait": "Le message envoyé aux clients est rendu public par un site spécialisé."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/",
+                    "langue": "fr"
+                }
+            ]
         }
     ],
     "semaines": [
