@@ -93,9 +93,9 @@
             "date": "2026-12-27",
             "type": "Vol de données",
             "secteur": "Médias",
-            "chiffre": "",
+            "chiffre": "environ 30 000 abonnés, selon le journal",
             "texte": "Le site du quotidien suisse a été attaqué. Des noms, des prénoms et des adresses e-mail ont été dérobés. Ni les mots de passe ni les données bancaires n'ont été pris, selon le journal.",
-            "detail": "Le Temps a annoncé le 28 décembre que son site internet avait été attaqué la veille. Selon le journal, la faille a été corrigée dès qu'elle a été repérée.\n\nLes pirates ont pris des noms, des prénoms et des adresses e-mail. Le journal assure qu'aucun mot de passe et aucune donnée bancaire n'ont été volés.\n\nLa direction dit avoir encore renforcé la sécurité de ses infrastructures et avoir contacté les autorités. Elle appelle à se méfier de faux messages envoyés au nom du Temps pour demander un mot de passe, un paiement ou une mise à jour d'informations personnelles.\n\nLe nombre de personnes concernées et l'auteur de l'attaque n'ont pas été communiqués.",
+            "detail": "Le Temps a annoncé le 28 décembre que son site internet avait été attaqué la veille. Selon le journal, la faille a été corrigée dès qu'elle a été repérée.\n\nLes pirates ont pris des noms, des prénoms et des adresses e-mail. Le journal assure qu'aucun mot de passe et aucune donnée bancaire n'ont été volés.\n\nLa direction dit avoir encore renforcé la sécurité de ses infrastructures et avoir contacté les autorités. Elle appelle à se méfier de faux messages envoyés au nom du Temps pour demander un mot de passe, un paiement ou une mise à jour d'informations personnelles.\n\nEnviron 30 000 abonnés sont concernés, d'après le journal cité par l'agence ATS. L'auteur de l'attaque n'est pas connu.",
             "chronologie": [
                 {
                     "date": "2026-12-27",
@@ -112,6 +112,16 @@
                 {
                     "nom": "Watson, avec Keystone-ATS",
                     "url": "https://www.watson.ch/fr/suisse/medias/167593864-des-pirates-informatiques-s-en-prennent-au-temps",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Blick, avec l'ATS",
+                    "url": "https://www.blick.ch/fr/suisse/romande/le-temps-noms-prenoms-et-adresses-e-mail-derobes-apres-une-cyberattaque/ce831jq",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "RTS",
+                    "url": "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-et-le-temps-vises-par-une-cyberattaque-29460689.html",
                     "langue": "fr"
                 }
             ]
@@ -144,6 +154,16 @@
                 {
                     "nom": "Semana",
                     "url": "https://www.semana.com/economia/articulo/alerta-por-nuevo-ataque-digital-contra-la-dian-la-entidad-analiza-el-alcance-de-los-delincuentes/202617/",
+                    "langue": "es"
+                },
+                {
+                    "nom": "DIAN (communiqué)",
+                    "url": "https://www.dian.gov.co/Prensa/Paginas/NG-Comunicado-de-Prensa-154-2026.aspx",
+                    "langue": "es"
+                },
+                {
+                    "nom": "La FM",
+                    "url": "https://www.lafm.com.co/actualidad/dian-alerta-ciberseguridad-portal-certificados-origen-421408",
                     "langue": "es"
                 }
             ]
@@ -578,7 +598,7 @@
             "type": "Vol de données",
             "secteur": "Énergie et eau",
             "chiffre": "",
-            "texte": "L'énergéticien espagnol confirme que des noms et des téléphones de clients ont été pris lors d'une attaque contre un prestataire de signature électronique.",
+            "texte": "L'énergéticien espagnol confirme que des noms et des téléphones de clients ont été pris lors d'une attaque contre un prestataire de signature électronique. Plusieurs médias citent aussi des adresses e-mail et des numéros d'identité.",
             "detail": "Endesa a confirmé le 24 décembre un vol de données chez un prestataire qui gère la signature électronique de contrats par courriel et SMS. L'entreprise en avait eu connaissance le 9 décembre. Elle ne donne pas le nom du prestataire.\n\nLes noms, les prénoms et les numéros de téléphone de clients sont concernés. Des médias espagnols évoquent aussi des adresses électroniques et des numéros de carte d'identité. Endesa assure que les données bancaires, son propre réseau et ses services ne sont pas touchés.\n\nL'autorité espagnole de protection des données a été prévenue. Endesa conseille de se méfier des messages suspects et de ne jamais donner un mot de passe ou un code de vérification.\n\nLe nombre de clients et la date exacte de l'attaque ne sont pas communiqués. L'entreprise n'a pas connaissance d'une utilisation frauduleuse.",
             "chronologie": [
                 {
@@ -596,6 +616,16 @@
                 {
                     "nom": "Euronews",
                     "url": "https://es.euronews.com/2026/12/24/endesa-confirma-el-robo-de-datos-personales-de-clientes-tras-un-ciberataque-a-un-proveedor",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Escudo Digital",
+                    "url": "https://www.escudodigital.com/ciberseguridad/endesa-vuelve-a-sufrir-un-ciberataque-que-expone-los-dni-y-datos-personales-de-sus-clientes.html",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Diari de Tarragona",
+                    "url": "https://www.diaridetarragona.com/sociedad/278980/ciberataque-proveedor-endesa-expone-datos-clientes-incluidos-dni-telefono.html",
                     "langue": "es"
                 }
             ]
@@ -855,6 +885,11 @@
                     "nom": "1News",
                     "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/",
                     "langue": "en"
+                },
+                {
+                    "nom": "Otago Daily Times",
+                    "url": "https://www.odt.co.nz/business/new-world-paknsave-websites-offline-after-attempted-cyber-attack-ose5mxzx",
+                    "langue": "en"
                 }
             ]
         },
@@ -1024,6 +1059,16 @@
                 {
                     "nom": "Le Monde Informatique",
                     "url": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Vaudoise Assurances (communiqué)",
+                    "url": "https://www.webdisclosure.com/press-release/la-vaudoise-assurances-confrontee-a-un-vol-de-donnees-gxDwG1VDlAS",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "blue News",
+                    "url": "https://www.bluewin.ch/fr/infos/suisse/cyberattaque-contre-la-vaudoise-l-assureur-met-en-garde-contre-l-usurpation-d-identite-li.3725520",
                     "langue": "fr"
                 }
             ]
@@ -1724,6 +1769,11 @@
                     "nom": "Diario de Pernambuco",
                     "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732416-prefeitura-do-recife-sofre-ataque-hacker-contra-sistema-de-gestao-da-saude.html",
                     "langue": "pt"
+                },
+                {
+                    "nom": "Folha de Pernambuco",
+                    "url": "https://www.folhape.com.br/noticias/prefeitura-do-recife-alerta-pacientes-apos-ataque-cibernetico-a/531517/",
+                    "langue": "pt"
                 }
             ]
         },
@@ -2083,6 +2133,16 @@
                     "nom": "Strefa Biznesu",
                     "url": "https://strefabiznesu.pl/wyciekly-wrazliwe-dane-klientow-wazna-instytucja-potwierdza-cyberatak/ar/c3p2-29633511",
                     "langue": "pl"
+                },
+                {
+                    "nom": "Bankier.pl",
+                    "url": "https://www.bankier.pl/wiadomosc/atak-hakerski-na-kir-wyciekly-dane-czesci-uzytkownikow-podpisu-elektronicznego-9243242.html",
+                    "langue": "pl"
+                },
+                {
+                    "nom": "ITwiz",
+                    "url": "https://itwiz.pl/cyberatak-na-kir-wyciekly-dane-klientow-w-tym-pesel/",
+                    "langue": "pl"
                 }
             ]
         },
@@ -2114,6 +2174,11 @@
                 {
                     "nom": "RTBF",
                     "url": "https://rtbf.be/article/l-institut-scientifique-de-service-public-victime-d-une-cyberattaque-11832797",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DH, avec Belga",
+                    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/19/lissep-victime-dune-cyberattaque-BUFHKJC6E5GK3FBQD3Q3U6NFPI/",
                     "langue": "fr"
                 }
             ]
@@ -2230,6 +2295,11 @@
                     "nom": "HiperNotícias",
                     "url": "https://www.hnt.com.br/cidades/ataque-hacker-derruba-sistemas-de-arrecadacao-da-prefeitura-de-cuiaba/592074",
                     "langue": "pt"
+                },
+                {
+                    "nom": "Convergência Digital",
+                    "url": "https://convergenciadigital.com.br/seguranca/hackers-atacam-prefeitura-de-cuiaba-e-suspendem-servicos-tributarios/",
+                    "langue": "pt"
                 }
             ]
         },
@@ -2243,8 +2313,8 @@
             "type": "Intrusion",
             "secteur": "Numérique",
             "chiffre": "",
-            "texte": "L'éditeur allemand de logiciels de gestion informatique dit avoir repoussé une attaque contre certains de ses systèmes. Des courriels échangés avec des clients ont pu être exposés.",
-            "detail": "Matrix42 édite des logiciels qui servent à gérer les ordinateurs des entreprises. Certains de ses systèmes internes ont été attaqués le dimanche 13 décembre. L'éditeur affirme avoir repoussé l'attaque le jour même.\n\nIl dit n'avoir aucun indice d'un accès à l'environnement de ses clients. Une partie des courriels échangés avec certains d'entre eux a toutefois pu être exposée. Le portail d'assistance était encore indisponible le 16 décembre.\n\nDes experts extérieurs participent à l'enquête. Par prudence, Matrix42 recommande à ses clients de changer les mots de passe et les clés liés à ses logiciels.\n\nLe nombre de clients concernés et les auteurs ne sont pas connus.",
+            "texte": "L'éditeur allemand de logiciels de gestion informatique a subi une attaque contre certains de ses systèmes. Des courriels échangés avec des clients ont pu être exposés. L'université de Vienne, cliente, signale que des données de comptes d'utilisateurs ont été extraites.",
+            "detail": "Matrix42 édite des logiciels qui servent à gérer les ordinateurs des entreprises. Certains de ses systèmes internes ont été attaqués le dimanche 13 décembre. L'éditeur affirme avoir repoussé l'attaque le jour même.\n\nIl dit n'avoir aucun indice d'un accès à l'environnement de ses clients. Une partie des courriels échangés avec certains d'entre eux a toutefois pu être exposée. Le portail d'assistance était encore indisponible le 16 décembre.\n\nDes experts extérieurs participent à l'enquête. Par prudence, Matrix42 recommande à ses clients de changer les mots de passe et les clés liés à ses logiciels.\n\nL'université de Vienne, qui fait partie des clients, a signalé de son côté que des données liées à ses comptes d'utilisateurs avaient été extraites.\n\nLe nombre total de clients concernés et les auteurs ne sont pas connus.",
             "chronologie": [
                 {
                     "date": "2026-12-13",
@@ -2261,6 +2331,11 @@
                 {
                     "nom": "BornCity",
                     "url": "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/",
+                    "langue": "de"
+                },
+                {
+                    "nom": "Der Standard",
+                    "url": "https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien",
                     "langue": "de"
                 }
             ]
@@ -2559,7 +2634,7 @@
             "date": "2026-12-06",
             "type": "Vol de données",
             "secteur": "Industrie",
-            "chiffre": "plus de 1 600 numéros de téléphone",
+            "chiffre": "1 625 données personnelles, selon l'autorité coréenne",
             "texte": "Des noms et numéros de téléphone de salariés de la division semi-conducteurs ont été volés début décembre. Les pirates ont utilisé un certificat de sécurité dérobé chez un fournisseur. L'autorité coréenne enquête.",
             "detail": "Entre le 6 et le 8 décembre, des pirates sont entrés dans le cloud de Samsung avec un certificat de sécurité volé chez un fournisseur, selon l'agence Yonhap. L'affaire a été rendue publique par un député sud-coréen, qui cite l'agence publique de cybersécurité.\n\nPlus de 1 600 numéros sont concernés : 145 noms de salariés avec leur numéro, 830 numéros de mobile sans nom associé et 642 numéros professionnels.\n\nSamsung a repéré l'incident le 9 décembre, bloqué les accès extérieurs le 10 et prévenu l'autorité de protection des données le 11. Le certificat a été remplacé et la surveillance des connexions renforcée. L'autorité a ouvert une enquête le 23 décembre, dont Samsung dit attendre les résultats.\n\nLe nom du fournisseur et l'identité des pirates ne sont pas connus.",
             "chronologie": [
@@ -2587,6 +2662,11 @@
                     "nom": "Euronews",
                     "url": "https://pt.euronews.com/2026/12/28/coreia-do-sul-ciberataque-a-fornecedor-expoe-dados-de-funcionarios-da-samsung",
                     "langue": "pt"
+                },
+                {
+                    "nom": "Kyunghyang Shinmun",
+                    "url": "https://www.khan.co.kr/en/article/202612271759017",
+                    "langue": "en"
                 }
             ]
         },
@@ -2623,6 +2703,16 @@
                     "nom": "BusinessWise",
                     "url": "https://www.businesswise.nl/it/cadeaukaarten-werken-niet-intersolve-hack~2bda681",
                     "langue": "nl"
+                },
+                {
+                    "nom": "NL Times",
+                    "url": "https://nltimes.nl/2026/12/03/gift-cars-bolcom-vvv-hema-unusable-cyberattack-processor",
+                    "langue": "en"
+                },
+                {
+                    "nom": "DH, avec Belga",
+                    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/21/cyberattaques-des-cartes-cadeaux-de-plusieurs-enseignes-ne-seront-pas-utilisables-avant-le-nouvel-an-4AMBRHG3BBELXPRA7EHP4IDD5I/",
+                    "langue": "fr"
                 }
             ]
         },
