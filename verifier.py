@@ -74,6 +74,24 @@ for f in j.get("failles", []):
     for s in f.get("sources", []):
         h = urlparse(s.get("url", "")).hostname or ""
         if not h or not s.get("nom") or s.get("langue") not in LANGUES or any(h == b or h.endswith("." + b) for b in REFUSES): err.append(n + " : source " + h)
+GESTES = {"sauvegardes", "mots-de-passe", "site-internet-a-jour", "mails-frauduleux", "usurpation-adresse-mail"}
+ids = set()
+for c in j.get("contexte", []):
+    n = "contexte " + str(c.get("id"))
+    if not re.fullmatch(r"[a-z0-9-]{3,60}", str(c.get("id"))) or c["id"] in ids: err.append(n + " : id")
+    ids.add(c.get("id"))
+    for k, m in (("titre", 110), ("situation", 600), ("internet", 700), ("reserve", 500)):
+        t = c.get(k)
+        if not isinstance(t, str) or not t.strip() or len(t) > m or re.search(LIEN, t, re.I): err.append(n + " : " + k)
+    try:
+        if d.date.fromisoformat(c["maj"]) > auj: err.append(n + " : maj dans le futur")
+    except Exception: err.append(n + " : maj")
+    if not isinstance(c.get("gestes", []), list) or any(g not in GESTES for g in c.get("gestes", [])): err.append(n + " : gestes")
+    hs = [(urlparse(s.get("url", "")).hostname or "") for s in c.get("sources", [])]
+    if len(set(hs)) < 2 or len(hs) > 6: err.append(n + " : il faut 2 à 6 sources de sites différents")
+    for h, s in zip(hs, c.get("sources", [])):
+        if not h or not s.get("nom") or s.get("langue") not in LANGUES or any(h == b or h.endswith("." + b) for b in REFUSES): err.append(n + " : source " + h)
+if len(j.get("contexte", [])) > 10: err.append("plus de 10 sujets de contexte")
 if len(j.get("failles", [])) > 60: err.append("plus de 60 failles")
 if avis: print("Sans détail suffisant (avis, pas une erreur) : " + ", ".join(avis))
 print("\n".join(err) or f"OK : {len(j['incidents'])} incidents, {len(j.get('failles', []))} failles")

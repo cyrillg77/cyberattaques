@@ -3149,5 +3149,194 @@
                 }
             ]
         }
+    ],
+    "contexte": [
+        {
+            "id": "iran",
+            "titre": "Iran : l'affaire des frigos de supermarchés",
+            "maj": "2026-12-29",
+            "situation": "Une guerre a éclaté fin février 2026 entre l'Iran d'un côté, Israël et les États-Unis de l'autre. Les tensions touchent aussi l'Europe : le 14 décembre, l'Union européenne a sanctionné trois responsables iraniens et une unité spécialisée dans les attaques informatiques.",
+            "internet": "En octobre, des pirates ont déréglé à distance le froid d'environ 700 magasins français. Des stocks ont été perdus et au moins 15 incendies se sont déclarés, selon le Conseil de l'Union européenne. La France et l'Union européenne accusent une unité des Gardiens de la révolution, Shahid Kaveh. D'autres pays, dont la Belgique, ont signalé des cas semblables.",
+            "reserve": "L'Iran nie toute implication. Au début, deux groupes prorusses avaient revendiqué ces attaques, et la Russie avait démenti elle aussi. Cette affaire montre qu'une revendication ne suffit pas pour désigner un coupable. Le communiqué européen ne détaille pas ses preuves.",
+            "gestes": [
+                "site-internet-a-jour",
+                "mots-de-passe"
+            ],
+            "sources": [
+                {
+                    "nom": "Conseil de l'Union européenne",
+                    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Boursorama, avec AFP",
+                    "url": "https://www.boursorama.com/actualite-economique/actualites/refrigerateurs-de-supermarches-pirates-l-ue-impose-des-sanctions-a-l-iran-1f93a82d127b2495d3838ee4095ba4ac",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "La DH, démenti iranien",
+                    "url": "https://dhnet.be/dernieres-depeches/2026/12/24/attaques-dinstallations-frigorifiques-le-president-iranien-rejette-fermement-les-accusations-francaises-de-cyberattaque-GEQ6Q5XYLFF35APQ3SEQ2S2RJU",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Noovo Info, revendication et démenti russe",
+                    "url": "https://www.noovo.info/nouvelles/international/article/la-russie-dit-ne-pas-etre-implique-dans-les-cyberattaques-contre-des-refrigerateurs-en-europe/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "SOCRadar, suivi du conflit",
+                    "url": "https://socradar.io/iran-israel-cyber-conflict-dashboard/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "id": "ukraine",
+            "titre": "Guerre en Ukraine : l'Europe aussi visée",
+            "maj": "2026-12-29",
+            "situation": "La Russie mène une guerre à grande échelle contre l'Ukraine depuis février 2022. L'Union européenne soutient l'Ukraine et a adopté le 17 décembre 2026 son vingt-deuxième train de sanctions contre la Russie.",
+            "internet": "Le 16 novembre 2026, l'Union européenne a placé le groupe prorusse NoName057(16) sur sa liste de sanctions contre les cyberattaques. Il revendique des attaques contre des administrations et des entreprises en Ukraine, en Europe et aux États-Unis. En France, l'agence nationale de cybersécurité (ANSSI) dit avoir encore observé en 2025 des activités de groupes que des publications relient aux intérêts de l'État russe.",
+            "reserve": "Un groupe qui soutient la Russie n'agit pas forcément sur ordre de l'État russe. Le Kremlin juge infondées les accusations de cyberattaques venant de pays européens. Et ce que ces groupes revendiquent n'est pas toujours vérifié.",
+            "gestes": [
+                "mails-frauduleux",
+                "mots-de-passe"
+            ],
+            "sources": [
+                {
+                    "nom": "Conseil de l'Union européenne",
+                    "url": "https://www.consilium.europa.eu/fr/topics/russia-s-war-against-ukraine/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Agence Europe",
+                    "url": "https://agenceurope.eu/fr/bulletin/article/13982/1/lue-sanctionne-plus-de-140-personnes-et-entites-liees-aux-attaques-de-la-russie-a-ses-activites-cybernetiques-et-a-la-desinformation",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "ANSSI, panorama 2025",
+                    "url": "https://www.cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-003.pdf",
+                    "langue": "en"
+                },
+                {
+                    "nom": "RTBF, démenti du Kremlin",
+                    "url": "https://www.rtbf.be/article/attaques-contre-les-frigos-en-europe-la-russie-affirme-ne-pas-etre-impliquee-dans-les-cyberattaques-11811320",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "id": "presidentielle-2027",
+            "titre": "Présidentielle 2027 : manipulations en ligne",
+            "maj": "2026-12-29",
+            "situation": "La France élit son président en avril 2027. Pendant une campagne, de faux comptes et de faux sites peuvent servir à tromper les électeurs. Le service de l'État Viginum surveille ces manœuvres quand elles viennent de l'étranger.",
+            "internet": "Début décembre, Viginum disait avoir repéré un peu plus de 150 opérations étrangères depuis l'été contre des candidats. Les méthodes : fausses accusations, doutes semés sur le vote, imitation de vrais médias. Son responsable cite la Russie comme l'acteur le plus agressif. La Cnil et Viginum conseillent de vérifier l'image, la source et la raison pour laquelle un contenu s'affiche, avant de le croire ou de le partager.",
+            "reserve": "Une manipulation en ligne n'est pas un piratage. Selon Viginum, ces opérations sont souvent maladroites et peu vues, et leur effet sur le vote est difficile à mesurer. Ce site ne cite aucun candidat et ne donne aucune consigne de vote.",
+            "gestes": [
+                "mails-frauduleux"
+            ],
+            "sources": [
+                {
+                    "nom": "LCP",
+                    "url": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Maire-info",
+                    "url": "https://www.maire-info.com/article.php?param=31400",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "id": "cables-sous-marins",
+            "titre": "Câbles sous-marins : internet passe aussi par la mer",
+            "maj": "2026-12-29",
+            "situation": "Depuis l'invasion de l'Ukraine en 2022, des câbles ont été coupés à plusieurs reprises en mer Baltique, et la région est en alerte. Une grande partie des échanges internet entre pays passe par des câbles posés au fond de la mer.",
+            "internet": "Le 5 novembre 2026, un tribunal d'Helsinki a condamné le capitaine et un membre d'équipage du cargo Fitburg à de la prison ferme. Leur ancre avait endommagé des câbles de télécommunication entre la Finlande et l'Estonie le 31 décembre 2025.",
+            "reserve": "Le tribunal a jugé deux marins, pas un État, et sa décision n'était pas encore définitive. Dans la région, la police a conclu à un sabotage pour certaines coupures et à un accident pour d'autres. D'autres enquêtes étaient toujours en cours.",
+            "gestes": [
+                "sauvegardes"
+            ],
+            "sources": [
+                {
+                    "nom": "LKOS, cabinet d'avocats finlandais",
+                    "url": "https://www.lkoslaw.fi/insights/params/post/5354868/fitburg-subsea-cable-damage-ruling",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Yacht",
+                    "url": "https://www.yacht.de/en/finland-following-cable-sabotage-prison-sentence-for-the-captain-of-the-fitburg/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Zonebourse, chronologie",
+                    "url": "https://www.zonebourse.com/actualite-bourse/chronologie-des-sabotages-sous-marins-suspects-en-mer-baltique-ce7e59d9dc88f722",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "id": "coree-du-nord",
+            "titre": "Corée du Nord : des vols de cryptomonnaies records",
+            "maj": "2026-12-29",
+            "situation": "La Corée du Nord est soumise à des sanctions internationales. Les services sud-coréens et américains l'accusent de voler des cryptomonnaies.",
+            "internet": "Selon le renseignement sud-coréen, près de 7 milliards de dollars auraient été volés en 2026, un record. L'essentiel vient d'une seule attaque, en octobre, contre la plateforme Binance. Le FBI l'attribue à un groupe nord-coréen.",
+            "reserve": "La Corée du Nord rejette ces accusations. Le montant est une estimation : des sociétés privées avancent des chiffres plus élevés, avec d'autres méthodes de calcul.",
+            "gestes": [
+                "mots-de-passe",
+                "mails-frauduleux"
+            ],
+            "sources": [
+                {
+                    "nom": "Dawan Africa",
+                    "url": "https://www.dawan.africa/news/north-korea-stole-dollar69-billion-in-crypto-seoul-says",
+                    "langue": "en"
+                },
+                {
+                    "nom": "UPI",
+                    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Crypto.news",
+                    "url": "https://crypto.news/north-korea-crypto-theft-7-billion-2026-south-korea/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "id": "intelligence-artificielle",
+            "titre": "Intelligence artificielle : des attaques plus rapides",
+            "maj": "2026-12-29",
+            "situation": "Le 21 décembre 2026, cinq services français de cyberdéfense et de renseignement, réunis dans le C4, ont publié une note commune sur les outils d'attaque qui utilisent l'intelligence artificielle.",
+            "internet": "Ils disent avoir connaissance de plusieurs incidents en France liés à ces outils. Le temps pour réagir se réduit : pour une faille de Microsoft corrigée le 8 décembre au soir, des tentatives d'attaque ont été vues dès le lendemain matin. La note demande surtout d'installer plus vite les correctifs importants, de fermer les accès inutiles et d'activer la double authentification.",
+            "reserve": "Les articles consultés ne donnent ni le nombre d'incidents, ni les victimes. Ils ne disent pas non plus si l'intelligence artificielle a servi contre la faille de Microsoft.",
+            "gestes": [
+                "site-internet-a-jour",
+                "mots-de-passe"
+            ],
+            "sources": [
+                {
+                    "nom": "Informatique News",
+                    "url": "https://www.informatiquenews.fr/cyberattaques-france-noel-suez-sephora-326775",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Cyberiris",
+                    "url": "https://cyberiris.fr/blog/cyberattaques-france-fin-decembre-2026/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "OrcaRouter, détail de la note",
+                    "url": "https://www.orcarouter.ai/fr/blog/2026-12-21-france-c4-agentic-offensive-environments-note",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "CERT-FR",
+                    "url": "https://cert.cyber.gouv.fr/",
+                    "langue": "fr"
+                }
+            ]
+        }
     ]
 }
