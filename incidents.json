@@ -2945,6 +2945,390 @@
                     "langue": "fr"
                 }
             ]
+        },
+        {
+            "victime": "Google (environnement de test Gemini)",
+            "ville": "Mountain View",
+            "pays": "US",
+            "lat": 37.42,
+            "lon": -122.08,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "Un intrus a copié du code de deux modèles d'intelligence artificielle de Google, Gemini 4 Hydrogen et Gemini 4 Carbon. Il est entré dans un espace de test séparé. Google n'a vu aucun signe d'accès aux données des clients et des utilisateurs.",
+            "detail": "Alphabet, la maison mère de Google, a déclaré l'incident au gendarme de la Bourse américaine le 29 décembre. L'intrusion a eu lieu les 24 et 25 décembre. L'attaquant a profité d'une faille liée à l'identifiant d'un employé.\n\nSelon Google, les deux modèles concernés sont déjà largement disponibles. L'entreprise n'a relevé ni modification des modèles, ni aide venue de l'intérieur, ni accès aux données d'entraînement. Rien n'indique non plus que ses futurs modèles aient été touchés.\n\nL'accès de l'intrus a été bloqué et la police est saisie. Les services de Google fonctionnent normalement.\n\nL'auteur n'est pas identifié et la quantité de code copié n'est pas précisée.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Début de l'intrusion dans l'espace de test."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Alphabet déclare l'incident au gendarme de la Bourse."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Alphabet, déclaration à la SEC",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+                    "langue": "en"
+                },
+                {
+                    "nom": "BleepingComputer",
+                    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Ville d'Omaha et comté de Douglas",
+            "ville": "Omaha",
+            "pays": "US",
+            "lat": 41.26,
+            "lon": -95.94,
+            "date": "2026-12-13",
+            "type": "Rançongiciel",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Un rançongiciel perturbe depuis le 13 décembre les services de cette ville du Nebraska et de son comté. Les autorités confirment que des données ont été volées, sans savoir encore lesquelles.",
+            "detail": "L'attaque a touché le réseau informatique que la ville et le comté partagent. Des bureaux répartis dans plusieurs bâtiments en dépendent presque entièrement.\n\nLe 22 décembre, le maire et le président du conseil du comté ont confirmé un rançongiciel et un vol de données. Une analyse est en cours pour savoir ce qui a été pris. Les personnes concernées seront informées selon la loi.\n\nLes bureaux ont rouvert avec des services limités, et le paiement en ligne de l'impôt foncier est revenu. Le reste reprend par étapes, sans date annoncée. Le FBI participe à l'enquête.\n\nLe montant de la rançon n'a pas été rendu public.",
+            "chronologie": [
+                {
+                    "date": "2026-12-13",
+                    "fait": "L'attaque touche les services de la ville et du comté."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "Les autorités confirment un rançongiciel et un vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "KMTV 3 News Now",
+                    "url": "https://www.3newsnow.com/central-omaha/data-stolen-in-ransomware-cyberattack-on-omaha-and-douglas-county",
+                    "langue": "en"
+                },
+                {
+                    "nom": "WOWT",
+                    "url": "https://www.wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Université de l'Arizona",
+            "ville": "Tucson",
+            "pays": "US",
+            "lat": 32.23,
+            "lon": -110.95,
+            "date": "2026-12-24",
+            "type": "Service coupé",
+            "secteur": "Éducation",
+            "chiffre": "",
+            "texte": "L'université a coupé la messagerie, Zoom et le portail des étudiants après une attaque le 24 décembre. Les cours d'hiver sont reportés. On ne sait pas si des données ont été prises.",
+            "detail": "L'université a annoncé l'incident pendant le week-end qui a suivi. Par précaution, elle a fermé l'accès aux services qui demandent un mot de passe : messagerie, visioconférence, stockage de fichiers et portail des étudiants.\n\nLes cours d'hiver, commencés le 21 décembre, sont suspendus. Des opérations de paie ont aussi été perturbées, selon la presse locale.\n\nDes spécialistes extérieurs aident à remettre les services en marche. L'université évalue encore les effets sur la recherche, la santé, les résidences et les inscriptions.\n\nLa nature de l'attaque, son auteur et la date de retour à la normale ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'attaque a lieu la veille de Noël."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "L'accès aux services avec mot de passe est fermé."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Les cours d'hiver ne reprennent pas comme prévu."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "KJZZ",
+                    "url": "https://kjzz.org/education/2026-12-28/university-of-arizona-shuts-down-email-delays-winter-classes-after-christmas-eve-cyberattack",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Tucson Sentinel",
+                    "url": "https://www.tucsonsentinel.com/local/report/122826_ua_cybersecurity/ua-cancels-classes-over-cybersecurity-incident-payroll-disrupted",
+                    "langue": "en"
+                },
+                {
+                    "nom": "AZPM",
+                    "url": "https://www.azpm.org/tech/2026-12-28/university-of-arizona-puts-winter-session-classes-on-hold-in-response-to-cybersecurity-incident",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "DoorDash",
+            "ville": "San Francisco",
+            "pays": "US",
+            "lat": 37.77,
+            "lon": -122.42,
+            "date": "2026-12-03",
+            "type": "Vol de données",
+            "secteur": "Services",
+            "chiffre": "plus de 273 millions d'adresses e-mail, selon Have I Been Pwned",
+            "texte": "La plateforme de livraison de repas a annoncé le 3 décembre un vol de coordonnées : noms, e-mails, téléphones et adresses de livraison. Selon elle, les pirates ont utilisé des outils d'intelligence artificielle.",
+            "detail": "DoorDash a repéré l'activité en novembre. Les pirates avaient eu accès à ses systèmes entre le 22 octobre et le 25 novembre. Des utilisateurs aux États-Unis, au Canada, en Australie et en Nouvelle-Zélande sont concernés, selon la presse.\n\nPour une partie des livreurs, des informations sur leur activité ont aussi été prises. DoorDash exclut les mots de passe, les cartes de paiement et les coordonnées bancaires complètes.\n\nL'entreprise dit avoir fermé l'accès, corrigé la faille et prévenu la police et les personnes touchées. Elle demande de se méfier des messages qui semblent venir d'elle.\n\nDoorDash n'a pas donné de nombre de victimes. Le service Have I Been Pwned, qui recense les fuites, a compté plus de 273 millions d'adresses e-mail.",
+            "chronologie": [
+                {
+                    "date": "2026-10-22",
+                    "fait": "Début de la période d'accès des pirates, selon DoorDash."
+                },
+                {
+                    "date": "2026-11-25",
+                    "fait": "Fin de cette période."
+                },
+                {
+                    "date": "2026-12-03",
+                    "fait": "DoorDash annonce le vol de données."
+                },
+                {
+                    "date": "2026-12-07",
+                    "fait": "Have I Been Pwned ajoute la fuite à sa base."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "BleepingComputer",
+                    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "SecurityWeek",
+                    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "ABC7 San Francisco",
+                    "url": "https://abc7news.com/story/doordash-says-customer-information-exposed-ai-assisted-data-breach/20117914/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Security Boulevard",
+                    "url": "https://securityboulevard.com/2026/12/doordash-breach-273m-emails-home-addresses-and-an-ai-assisted-hack/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Poste des États-Unis (USPS)",
+            "ville": "Washington",
+            "pays": "US",
+            "lat": 38.884,
+            "lon": -77.026,
+            "date": "2026-12-22",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "La poste américaine confirme une intrusion et dit l'avoir contenue. Le courrier des fêtes n'a pas été interrompu. Un groupe de pirates affirme avoir volé des données, ce que la poste n'a pas confirmé.",
+            "detail": "L'incident a été rendu public après la publication, le 19 décembre, d'une revendication par un groupe de pirates. Il affirme détenir des données de clients et d'employés. Ces affirmations n'ont pas été vérifiées.\n\nLa poste a répondu à la presse les 21 et 22 décembre. Elle dit avoir repéré une activité suspecte, enquêté et contenu l'incident. Ses systèmes sont restés en service.\n\nElle n'a pas dit si des données ont été prises, ni lesquelles.",
+            "chronologie": [
+                {
+                    "date": "2026-12-19",
+                    "fait": "Un groupe de pirates revendique un vol de données."
+                },
+                {
+                    "date": "2026-12-22",
+                    "fait": "La poste américaine confirme un incident contenu."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "BleepingComputer",
+                    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "CyberScoop",
+                    "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Quest Diagnostics",
+            "ville": "Secaucus",
+            "pays": "US",
+            "lat": 40.79,
+            "lon": -74.06,
+            "date": "2026-12-18",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "environ 2,45 millions de personnes prévenues",
+            "texte": "Ce géant américain des analyses médicales prévient environ 2,45 millions de personnes. Leurs résultats d'analyses, leur numéro de Sécurité sociale ou leur assurance ont pu être vus après une intrusion en octobre.",
+            "detail": "L'intrusion a touché une plateforme en ligne que les médecins utilisent pour commander des analyses et lire les résultats. L'accès a duré du 12 au 21 octobre, jour de sa découverte.\n\nSelon les personnes, les données comprennent le nom, les coordonnées, la date de naissance, le numéro de Sécurité sociale, les analyses demandées, les résultats, des codes de diagnostic et l'assurance santé.\n\nQuest a donné l'ampleur de la fuite le 18 décembre dans une déclaration au gendarme de la Bourse. L'entreprise envoie des courriers et offre une surveillance d'identité gratuite. Son activité n'a pas été perturbée de façon importante, selon elle.\n\nLa méthode et l'auteur ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-10-12",
+                    "fait": "Début de l'accès non autorisé, selon Quest."
+                },
+                {
+                    "date": "2026-10-21",
+                    "fait": "L'intrusion est découverte."
+                },
+                {
+                    "date": "2026-12-18",
+                    "fait": "Quest annonce environ 2,45 millions de personnes à prévenir."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "BleepingComputer",
+                    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "SecurityWeek",
+                    "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Malwarebytes",
+                    "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "International Bank of Commerce",
+            "ville": "Laredo",
+            "pays": "US",
+            "lat": 27.51,
+            "lon": -99.51,
+            "date": "2026-12-08",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "Cette banque du Texas a annoncé le 8 décembre un vol de données de clients : noms, adresses, numéros de compte et de Sécurité sociale. Aucun argent n'a été touché, selon elle.",
+            "detail": "Un pirate s'est fait passer pour un membre du personnel auprès d'un employé. Il a ainsi atteint des dossiers gardés dans un espace de stockage en ligne, extérieur à la banque. Les données ont été copiées les 25 et 26 novembre.\n\nIl a ensuite demandé de l'argent pour ne pas les publier. Les dossiers contiennent aussi des numéros de pièces d'identité.\n\nLa banque affirme que ses systèmes centraux et les fonds des clients n'ont pas été touchés. Elle a prévenu la police fédérale et doit informer les personnes concernées.\n\nLe nombre de clients et la somme demandée ne sont pas précisés.",
+            "chronologie": [
+                {
+                    "date": "2026-11-26",
+                    "fait": "La banque apprend le vol par un message du pirate."
+                },
+                {
+                    "date": "2026-12-08",
+                    "fait": "Elle déclare l'incident au gendarme de la Bourse."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "International Bancshares, déclaration à la SEC",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000315709/000110465926135614/iboc-20261202x8k.htm",
+                    "langue": "en"
+                },
+                {
+                    "nom": "The Factum",
+                    "url": "https://thefactum.ai/articles/1115e788-2a75-4e8e-968e-9d408fa9d82b",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "NRG Energy",
+            "ville": "Houston",
+            "pays": "US",
+            "lat": 29.76,
+            "lon": -95.37,
+            "date": "2026-12-04",
+            "type": "Vol de données",
+            "secteur": "Énergie et eau",
+            "chiffre": "",
+            "texte": "Ce grand fournisseur d'électricité américain a déclaré le 4 décembre un vol de données. Des noms, adresses et dates de naissance de clients et de prospects sont concernés. Les centrales et la fourniture ne sont pas touchées.",
+            "detail": "NRG a déclaré l'incident au gendarme de la Bourse américaine. Un tiers a obtenu des données de l'entreprise, dont des informations sur des clients et des personnes démarchées.\n\nLa production d'électricité et le service aux clients n'ont pas été affectés, selon l'entreprise. Elle a prévenu la police et les autorités, et fait appel à des spécialistes. Elle n'attend pas d'effet important sur ses comptes.\n\nLe nombre de personnes, la date de l'accès et la méthode ne sont pas précisés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-04",
+                    "fait": "NRG déclare le vol de données."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "NRG Energy, déclaration à la SEC",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926134787/tm2631255d1_8k.htm",
+                    "langue": "en"
+                },
+                {
+                    "nom": "SecurityWeek",
+                    "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "PlayCISO",
+                    "url": "https://playciso.com/breach-index/nrg-energy",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "CHU de Bordeaux",
+            "ville": "Bordeaux",
+            "pays": "FR",
+            "lat": 44.83,
+            "lon": -0.605,
+            "date": "2026-12-04",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "près de 4 millions de personnes, estimation provisoire du CHU",
+            "texte": "L'hôpital a confirmé le 4 décembre que des données d'identité et de santé de près de 4 millions de patients ont été publiées par des pirates. L'intrusion avait été détectée le 23 novembre.",
+            "detail": "Le CHU avait d'abord annoncé, le 29 novembre, environ 30 Go de fichiers copiés. Ils venaient d'un serveur de documents administratifs et du dossier patient informatisé. Les spécialistes chargés de l'enquête ont ensuite revu l'ampleur à la hausse.\n\nPour les patients, l'hôpital cite l'état civil, le numéro de Sécurité sociale, les coordonnées et des données de santé. Il a mis en ligne une note d'information le 4 décembre.\n\nUn ancien patient peut recevoir des messages très crédibles, avec de vrais détails médicaux. Avant de répondre, de payer ou de donner un document, mieux vaut rappeler l'hôpital ou sa caisse à un numéro déjà connu.\n\nLe nombre exact de personnes reste une estimation.",
+            "chronologie": [
+                {
+                    "date": "2026-11-23",
+                    "fait": "L'intrusion est détectée."
+                },
+                {
+                    "date": "2026-11-29",
+                    "fait": "Le CHU confirme un vol de données."
+                },
+                {
+                    "date": "2026-12-04",
+                    "fait": "Il annonce la publication des données de près de 4 millions de personnes."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "DSIH",
+                    "url": "https://dsih.fr/articles/6495/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-concernees-par-une-fuite-de-donnees",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Caducee.net",
+                    "url": "https://www.caducee.net/actualite-medicale/17022/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-touchees-par-la-fuite-de-donnees.html",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectra",
+                    "url": "https://selectra.info/telecom/actualites/marche/chu-bordeaux-donnees-2026-dark-web-4-millions",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "DPO Partage",
+                    "url": "https://dpo-partage.fr/cyberattaque-etablissement-de-sante-retex-cert-sante-chaumont-chu-bordeaux",
+                    "langue": "fr"
+                }
+            ]
         }
     ],
     "semaines": [
