@@ -1,5 +1,5 @@
 {
-    "genere": "2026-12-29T03:55:30+00:00",
+    "genere": "2026-12-30T03:55:08+00:00",
     "incidents": [
         {
             "victime": "Mistral AI",
@@ -248,8 +248,8 @@
             "type": "Service coupé",
             "secteur": "Secteur public",
             "chiffre": "",
-            "texte": "La justice de cet État américain n'a plus ni messagerie ni dépôt de dossiers en ligne depuis un incident informatique repéré le 27 décembre. La police de l'État enquête.",
-            "detail": "Une porte-parole de la justice du Rhode Island a annoncé le 28 décembre un incident informatique repéré la veille. La messagerie et le dépôt électronique des dossiers sont touchés, comme les systèmes internes et externes. Selon elle, tout est hors service.\n\nLa police de l'État mène l'enquête. Le public est invité à téléphoner au greffe ou à se rendre sur place.\n\nLa messagerie des tribunaux avait déjà connu une panne le 20 novembre, réparée quatre jours plus tard, puis des difficultés répétées. Rien n'indique si ces épisodes sont liés.\n\nLa cause, un éventuel vol de données et la date de rétablissement ne sont pas connus.",
+            "texte": "La justice de cet État américain n'a plus ni site internet, ni messagerie, ni dépôt de dossiers en ligne depuis un incident informatique repéré le 27 décembre. Presque tous les tribunaux suspendront leurs audiences le lundi 4 janvier.",
+            "detail": "Une porte-parole de la justice du Rhode Island a annoncé le 28 décembre un incident informatique repéré la veille. Le site, la messagerie, le dépôt électronique des dossiers et le portail public sont inaccessibles.\n\nLes audiences continuaient le 29 décembre, mais juges, greffiers et avocats n'avaient plus accès aux documents numériques. Des avocats racontent être revenus au fax. Le lundi 4 janvier, tous les tribunaux sauf celui des infractions routières suspendront leur calendrier. Ils restent ouverts le reste de la semaine.\n\nLa justice dit travailler avec les autorités de l'État et fédérales, ses fournisseurs et des experts pour rétablir le réseau. Le public est invité à téléphoner au greffe ou à se rendre sur place.\n\nLa messagerie avait déjà connu une panne le 20 novembre, sans lien établi. La cause, un éventuel vol de données et la date de rétablissement ne sont pas connus.",
             "chronologie": [
                 {
                     "date": "2026-11-20",
@@ -262,6 +262,10 @@
                 {
                     "date": "2026-12-28",
                     "fait": "La justice de l'État l'annonce publiquement."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Les audiences continuent sans accès aux documents numériques."
                 }
             ],
             "reconnu": false,
@@ -270,6 +274,11 @@
                 {
                     "nom": "The Providence Journal, via Yahoo",
                     "url": "https://www.yahoo.com/news/us/articles/cyberattack-cripples-rhode-island-courts-170000375.html",
+                    "langue": "en"
+                },
+                {
+                    "nom": "NBC 10 (WJAR)",
+                    "url": "https://turnto10.com/news/local/cyberattack-disrupts-rhode-island-court-systems-delays-filings-clerks-slowing-court-business-information-network-december-29-2026",
                     "langue": "en"
                 }
             ]
@@ -2090,9 +2099,14 @@
                     "nom": "Business Insider Pologne",
                     "url": "https://businessinsider.com.pl/wiadomosci/orlen-po-cyberataku-przywrocil-bazy-paliwowe-platnosci-karta-znow-dzialaja/1th5lwg",
                     "langue": "pl"
+                },
+                {
+                    "nom": "Energetyka24",
+                    "url": "https://energetyka24.com/gospodarka/spolki/atak-na-orlen-mial-zniszczyc-w-tauronie-chodzilo-o-okup-wiceminister-wskazuje-na-rosje",
+                    "langue": "pl"
                 }
             ],
-            "detail": "Orlen a annoncé le 17 décembre une attaque grave contre son infrastructure, survenue avant midi. Une partie des systèmes a été coupée par précaution et une réunion de crise a été convoquée.\n\nLes paiements par carte ont été perturbés dans une partie des stations-service. La vente de gaz sur la bourse polonaise de l'énergie, certains dépôts de carburant et les commandes de gros de la filiale tchèque ont aussi été touchés. Les raffineries et les centrales ont continué de fonctionner, selon le groupe.\n\nLe lendemain, Orlen a indiqué que ses dépôts avaient repris une activité normale et que les stations acceptaient de nouveau la carte. Le ministre polonais du Numérique a déclaré que les services de l'État aidaient l'entreprise.\n\nSelon le service de presse d'Orlen, l'attaque vient probablement de l'Est. Aucune preuve publique n'a été présentée sur l'identité des auteurs. Les communications consultées ne parlent pas de vol de données personnelles.",
+            "detail": "Orlen a annoncé le 17 décembre une attaque grave contre son infrastructure, survenue avant midi. Une partie des systèmes a été coupée par précaution et une réunion de crise a été convoquée.\n\nLes paiements par carte ont été perturbés dans une partie des stations-service. La vente de gaz sur la bourse polonaise de l'énergie, certains dépôts de carburant et les commandes de gros de la filiale tchèque ont aussi été touchés. Les raffineries et les centrales ont continué de fonctionner, selon le groupe.\n\nLe lendemain, Orlen a indiqué que ses dépôts avaient repris une activité normale et que les stations acceptaient de nouveau la carte. Le ministre polonais du Numérique a déclaré que les services de l'État aidaient l'entreprise.\n\nSelon le service de presse d'Orlen, l'attaque vient probablement de l'Est. Selon le vice-ministre polonais du Numérique, le 19 décembre, sa complexité « peut indiquer » des services russes, mais il précise ne pas pouvoir désigner un responsable avec certitude. Aucune preuve publique n'a été présentée sur l'identité des auteurs. Les communications consultées ne parlent pas de vol de données personnelles.",
             "chronologie": [
                 {
                     "date": "2026-12-17",
@@ -2101,6 +2115,10 @@
                 {
                     "date": "2026-12-18",
                     "fait": "Orlen annonce la reprise des dépôts de carburant et des paiements par carte."
+                },
+                {
+                    "date": "2026-12-19",
+                    "fait": "Le vice-ministre du Numérique évoque une piste russe, sans certitude."
                 }
             ]
         },
@@ -2791,6 +2809,11 @@
             "conteste": false,
             "sources": [
                 {
+                    "nom": "Impel (déclaration)",
+                    "url": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
+                    "langue": "pl"
+                },
+                {
                     "nom": "Alert Medyczny",
                     "url": "https://alertmedyczny.pl/cyberatak-na-firme-obslugujaca-szpitale-grupa-impel-ostrzega-klientow/",
                     "langue": "pl"
@@ -3477,8 +3500,8 @@
             "type": "Intrusion",
             "secteur": "Commerce",
             "chiffre": "",
-            "texte": "Monoprix a prévenu des clients par e-mail d'un accès non autorisé à leurs informations, d'après le site spécialisé qui a obtenu ce message. Coordonnées, dates de naissance et données de fidélité sont concernées. Ni données bancaires ni mots de passe, selon l'enseigne.",
-            "detail": "L'information vient pour l'instant d'une seule publication, le site cyberattaque.org, qui dit avoir une copie du message envoyé aux clients. Nous n'avons pas trouvé de communiqué public de Monoprix.\n\nD'après ce message, un intrus a pu consulter, et peut-être copier, des noms, des adresses postales et e-mail, des numéros de téléphone, des dates de naissance et une partie des données des comptes de fidélité. L'enseigne dit avoir coupé l'accès, sécurisé ses systèmes et prévenu la Cnil.\n\nClients de Monoprix : attention aux messages qui parlent d'un remboursement, d'une promotion, d'une livraison ou de points de fidélité. Mieux vaut ne pas cliquer et passer directement par le site ou l'application de l'enseigne.\n\nLa date de l'intrusion, son origine et le nombre de clients concernés ne sont pas connus.",
+            "texte": "Monoprix a prévenu des clients par e-mail d'un accès non autorisé à leurs informations. Coordonnées, dates de naissance et données de fidélité sont concernées. Ni données bancaires ni mots de passe, selon l'enseigne.",
+            "detail": "Le message envoyé aux clients a été révélé le 29 décembre par le site cyberattaque.org. Deux autres publications spécialisées l'ont aussi consulté : l'une en montre une capture, l'autre l'a reçu d'un lecteur. Nous n'avons pas trouvé de communiqué public de Monoprix.\n\nD'après ce message, un intrus a pu consulter, et peut-être copier, des noms, des adresses postales et e-mail, des numéros de téléphone, des dates de naissance et une partie des données des comptes de fidélité. L'enseigne dit avoir coupé l'accès, sécurisé ses systèmes et prévenu la Cnil.\n\nClients de Monoprix : attention aux messages qui parlent d'un remboursement, d'une promotion, d'une livraison ou de points de fidélité. Mieux vaut ne pas cliquer et passer directement par le site ou l'application de l'enseigne.\n\nLa date de l'intrusion, son origine et le nombre de clients concernés ne sont pas connus.",
             "chronologie": [
                 {
                     "date": "2026-12-29",
@@ -3492,6 +3515,563 @@
                     "nom": "cyberattaque.org",
                     "url": "https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/",
                     "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-29-monoprix",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/en/alertes/monoprix-cyberattack-customer-data-leak-loyalty-my915lpj4gxs0cn07ly",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Crous (vente en ligne de repas)",
+            "ville": "Vanves",
+            "pays": "FR",
+            "lat": 48.82,
+            "lon": 2.29,
+            "date": "2026-12-22",
+            "type": "Vol de données",
+            "secteur": "Éducation",
+            "chiffre": "32 000 usagers, selon le Cnous",
+            "texte": "Le réseau des Crous annonce le vol de données de 32 000 usagers dans son service de vente en ligne de produits de restauration. Noms, e-mails et identifiants nationaux étudiants sont concernés. Aucune donnée bancaire n'est signalée.",
+            "detail": "Le Cnous, qui pilote le réseau des Crous, a publié un communiqué le 23 décembre, au lendemain de la détection. Des données ont été copiées depuis le service de vente en ligne de produits de restauration.\n\nElles comprennent le nom, le prénom, l'adresse e-mail et l'identifiant national étudiant (INE). Le message envoyé aux personnes concernées cite aussi le récapitulatif de commande, d'après Fuites Infos.\n\nLe Cnous dit avoir annulé les identifiants d'accès, bloqué les comptes et les adresses informatiques utilisés, et suspendu la vente en ligne. La Cnil est prévenue et une plainte est en cours. Chaque personne doit être informée individuellement.\n\nUn message parle de bourse, de remboursement de repas ou de coordonnées bancaires ? Mieux vaut se connecter directement à MesServices.etudiant.gouv.fr. La date de l'intrusion et son auteur ne sont pas connus. Aucun lien n'est établi avec le vol de données de mars 2026.",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "L'incident est détecté."
+                },
+                {
+                    "date": "2026-12-23",
+                    "fait": "Le Cnous publie son communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-23-crous",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/alertes/cyberattaque-crous-32000-etudiants-fuite-donnees-restauration-my8x5shor0g92yw86o",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Virtual Regatta",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-27",
+            "type": "Vol de données",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "L'éditeur du jeu de voile en ligne prévient ses joueurs que des données de comptes ont été copiées les 27 et 28 décembre. E-mails et mots de passe protégés sont concernés, avec pour certains des coordonnées et d'anciens messages privés.",
+            "detail": "Dans un e-mail aux joueurs, Virtual Regatta explique qu'une personne extérieure a profité de plusieurs failles de ses services. Des données ont été copiées le 27 décembre et la nuit suivante. Le jeu est connu pour sa version virtuelle du Vendée Globe.\n\nPour tous les comptes : adresse e-mail, pseudo, pays, historique d'achats et mot de passe sous forme protégée, que l'éditeur juge parfois possible à retrouver. Pour certains joueurs s'ajoutent le nom, la date de naissance, le téléphone, l'adresse, une position approximative et des messages privés de l'ancien forum. Aucun numéro complet de carte bancaire n'a été trouvé dans les données copiées.\n\nL'accès a été fermé et les mots de passe des comptes concernés réinitialisés. La Cnil est prévenue, d'après Fuites Infos. L'éditeur conseille de changer ce mot de passe partout où il a servi, en commençant par la messagerie, et d'activer la double authentification.\n\nLe nombre de joueurs concernés n'est pas communiqué.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "Début de la copie des données, qui se poursuit dans la nuit."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "L'attaque et le message aux joueurs sont rendus publics."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-29-virtual-regatta",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/alertes/virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Canal+",
+            "ville": "Issy-les-Moulineaux",
+            "pays": "FR",
+            "lat": 48.82,
+            "lon": 2.26,
+            "date": "2026-12-29",
+            "type": "Intrusion",
+            "secteur": "Médias",
+            "chiffre": "",
+            "texte": "Canal+ prévient des abonnés d'un accès non autorisé chez son prestataire Isoskèle, filiale de La Poste. Noms, adresses, e-mails et téléphones ont pu être consultés. Ni les identifiants, ni les mots de passe, ni les données bancaires ne sont touchés, selon Canal+.",
+            "detail": "Canal+ a écrit à des abonnés après un accès non autorisé chez Isoskèle, une filiale de La Poste chargée notamment de mettre à jour des coordonnées. L'affaire a été rendue publique le 29 décembre.\n\nLes informations concernées sont le nom, le prénom, l'adresse postale, l'e-mail et le numéro de téléphone. Le groupe exclut les identifiants, les mots de passe et les coordonnées bancaires. Le nombre d'abonnés n'est pas donné.\n\nLe même prestataire est en cause pour le Département de la Seine-Saint-Denis et l'exploitant de l'aéroport de Nice. Des pirates revendiquent une attaque contre Isoskèle, mais le volume et l'authenticité de leurs fichiers ne sont pas confirmés.\n\nCanal+ met en garde contre les faux messages qui cherchent à obtenir des codes ou des coordonnées bancaires. Il vaut mieux aller directement dans son espace client et transférer les SMS suspects au 33700. La date de l'intrusion n'est pas connue.",
+            "chronologie": [
+                {
+                    "date": "2026-12-16",
+                    "fait": "Isoskèle prévient un autre client, le Département de la Seine-Saint-Denis."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "L'alerte de Canal+ à ses abonnés est rendue publique."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Génération NT",
+                    "url": "https://www.generation-nt.com/actualites/canal-plus-fuite-donnees-abonne-2086737",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "La Revue du Digital",
+                    "url": "https://www.larevuedudigital.com/canal-victime-dune-fuite-de-donnees-chez-isoskele-filiale-marketing-de-la-poste/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-22-isoskele",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "My Little Box",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.86,
+            "lon": 2.35,
+            "date": "2026-12-23",
+            "type": "Intrusion",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le vendeur de box beauté a fermé son site après un accès non autorisé découvert le 23 décembre. Les adresses e-mail et les mots de passe de clientes sont concernés, d'après le message que le site cyberattaque.org dit avoir obtenu.",
+            "detail": "My Little Box a écrit à ses clientes que leur adresse e-mail et leur mot de passe étaient concernés par un incident de sécurité. Ce message a été révélé par cyberattaque.org, qui dit en avoir une copie. L'autre publication citée s'appuie sur lui et a constaté de son côté la fermeture du site.\n\nSelon l'entreprise, les mots de passe étaient chiffrés, sans précision sur la méthode. Elle ne conserve pas les numéros de carte bancaire, car les paiements passent par un prestataire. Une plainte a été déposée et la Cnil prévenue.\n\nLe site affichait encore une page de maintenance le 27 décembre. Il faudra choisir un nouveau mot de passe à la réouverture. Si le même servait ailleurs, il est conseillé de le changer tout de suite, d'abord pour la messagerie.\n\nLe nombre de comptes concernés, l'origine de l'intrusion et la date de réouverture ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-23",
+                    "fait": "L'accès non autorisé est découvert."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "Le message aux clientes est rendu public."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "Le site est toujours en maintenance."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Toutes les Box",
+                    "url": "https://touteslesbox.fr/my-little-box-cyberattaque-site-hors-ligne-decembre-2026/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Oneytrust",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Services",
+            "chiffre": "10 000 à 46 000 transactions, selon Oneytrust",
+            "texte": "Cette filiale d'Oney, qui vérifie des commandes en ligne pour des commerçants, s'est fait voler des données le 24 décembre. Elle estime que 10 000 à 46 000 transactions ont été extraites. Aucun numéro complet de carte n'a été repéré, selon elle.",
+            "detail": "Les premières intrusions datent du 24 décembre, peu après 6 heures. Oneytrust les a repérées environ trois heures plus tard. D'autres tentatives, la nuit suivante, auraient toutes été bloquées.\n\nD'après la lettre envoyée aux commerçants partenaires, les données portent sur l'identité et les coordonnées d'acheteurs, leurs commandes et l'évaluation du risque de fraude. Des noms et e-mails professionnels de partenaires et d'anciennes clés techniques sont aussi concernés. Ni numéro complet de carte ni mot de passe lisible n'ont été identifiés. Le chiffre compte des transactions, pas des personnes, et peut évoluer.\n\nLe traitement des transactions a été suspendu trois heures. Le portail des partenaires a rouvert le 28 décembre. La Cnil a été prévenue le 25 et l'entreprise dit qu'elle informera elle-même les acheteurs.\n\nAttention aux messages qui citent une vraie commande. Les commerçants concernés, le nombre de personnes et la méthode employée ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Intrusion, détectée environ trois heures plus tard."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "La Cnil est prévenue."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "L'entreprise écrit à ses partenaires et rouvre leur portail."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-28-oneytrust",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/oneytrust-le-specialiste-francais-de-la-lutte-contre-la-fraude-victime-dun-vol-de-donnees/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Agence fiscale espagnole (AEAT)",
+            "ville": "Madrid",
+            "pays": "ES",
+            "lat": 40.42,
+            "lon": -3.7,
+            "date": "2026-12-26",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Le fisc espagnol a détecté le 26 décembre de nouveaux accès non autorisés à des données de contribuables sur son site officiel. Noms, adresses fiscales et dates de naissance étaient visibles. Le nombre de personnes n'est pas communiqué.",
+            "detail": "L'administration fiscale espagnole a annoncé le 29 décembre des accès non autorisés à son service en ligne, repérés trois jours plus tôt. Ils ont été faits avec des certificats électroniques valides.\n\nLes données visibles sont le nom, l'adresse fiscale et la date de naissance. L'agence a bloqué l'accès aux formulaires touchés et renforcé la surveillance.\n\nUn premier incident avait été annoncé le 17 décembre. Entre le 4 et le 9, un formulaire d'aide avait servi à consulter l'identité de contribuables. Rien n'indique si les deux affaires sont liées.\n\nL'agence demande de ne rien payer et de ne donner aucune donnée avant d'avoir vérifié un courrier sur son site officiel, grâce au code de vérification qu'il contient. Le nombre de contribuables concernés et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-04",
+                    "fait": "Début d'une première série d'accès, jusqu'au 9 décembre."
+                },
+                {
+                    "date": "2026-12-17",
+                    "fait": "L'agence annonce ce premier incident."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "De nouveaux accès non autorisés sont détectés."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "L'agence les annonce publiquement."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Ara",
+                    "url": "https://es.ara.cat/economia/tecnologia/agencia-tributaria-avisa-nuevo-ciberataque-datos_1_5956677.html",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Infobae",
+                    "url": "https://www.infobae.com/espana/2026/12/29/la-agencia-tributaria-detecta-nuevos-accesos-no-autorizados-a-datos-personales-de-contribuyentes-en-su-sede-electronica/",
+                    "langue": "es"
+                }
+            ]
+        },
+        {
+            "victime": "Maybank Singapour",
+            "ville": "Singapour",
+            "pays": "SG",
+            "lat": 1.28,
+            "lon": 103.85,
+            "date": "2026-12-24",
+            "type": "Fraude",
+            "secteur": "Finance",
+            "chiffre": "227 000 dollars de Singapour virés sans autorisation",
+            "texte": "La banque a limité son site de banque en ligne à Singapour après un incident informatique. Des virements non autorisés, pour 227 000 dollars de Singapour, sont partis des comptes de 138 clients. Elle promet de les rembourser.",
+            "detail": "Maybank a repéré une activité inhabituelle sur des comptes le 24 décembre et a restreint son site de banque en ligne dès le lendemain. Elle a rendu l'affaire publique le 27.\n\nEnviron 1 160 clients sont concernés. Des virements non autorisés, pour un total de 227 000 dollars de Singapour, ont touché 138 d'entre eux. Les cartes, les distributeurs et l'application mobile fonctionnent, avec des plafonds de virement abaissés.\n\nLa banque dit avoir contacté les clients touchés et va rembourser les pertes. Elle enquête avec l'autorité monétaire, l'agence de cybersécurité et la police de Singapour.\n\nLa cause, la méthode, les auteurs et la date de retour complet du service ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Une activité inhabituelle est repérée sur des comptes."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "L'accès au site de banque en ligne est restreint."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "Les plafonds de virement sont abaissés."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "La banque annonce l'incident."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "The Edge Malaysia",
+                    "url": "https://theedgemalaysia.com/node/831087",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Aktien.news",
+                    "url": "https://www.aktien.news/cyberangriffe-auf-die-finanzbranche-maybank-schrankt-web-banking-ein",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "Phoenix Contact",
+            "ville": "Blomberg",
+            "pays": "DE",
+            "lat": 51.94,
+            "lon": 9.09,
+            "date": "2026-12-26",
+            "type": "Vol de données",
+            "secteur": "Industrie",
+            "chiffre": "",
+            "texte": "Le fabricant allemand de composants électriques confirme un vol de données et a arrêté des systèmes informatiques par précaution. Selon lui, l'attaque ressemble à la préparation d'un rançongiciel. L'activité reste limitée.",
+            "detail": "Phoenix Contact a annoncé le 28 décembre une attaque survenue le 26. L'entreprise a coupé des systèmes par précaution, ce qui limite son activité. Elle s'attend à des restrictions pendant encore une semaine environ.\n\nDes données ont été volées, mais leur nature est encore à l'étude. L'entreprise n'a pas d'indice d'un vol de données critiques pour son activité. Le déroulement de l'attaque fait penser, selon elle, à la préparation d'un rançongiciel.\n\nDes experts internes et externes travaillent sur l'incident. Les clients allemands qui attendent une livraison peuvent appeler le service client avec leur numéro de commande.\n\nLes clients éventuellement concernés, les auteurs et la date de retour à la normale ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-26",
+                    "fait": "L'attaque a lieu."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "L'entreprise publie son communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Phoenix Contact (communiqué)",
+                    "url": "https://assets.phoenixcontact.com/file/809e753a-ecd0-459c-8abd-170776c7cd0d/media/original?IT+Sicherheitsvorfall+bei+Phoenix+Contact.pdf=",
+                    "langue": "de"
+                },
+                {
+                    "nom": "Netz-Trends",
+                    "url": "https://www.netz-trends.de/phoenix-contact-datendiebstahl-dezember-2026/",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "Landi (boutique en ligne)",
+            "ville": "Dotzigen",
+            "pays": "CH",
+            "lat": 47.12,
+            "lon": 7.34,
+            "date": "2026-12-29",
+            "type": "Intrusion",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "L'enseigne suisse prévient les clients de sa boutique en ligne que des inconnus ont eu accès à leurs adresses e-mail. Les mots de passe et les données de paiement ne sont pas touchés, selon elle.",
+            "detail": "Landi, enseigne du groupe Fenaco, a écrit aux clients de sa boutique en ligne. Des personnes non autorisées ont eu accès à leurs adresses e-mail.\n\nL'enseigne exclut les mots de passe et les données de paiement. Elle dit avoir arrêté l'accès et corrigé la faille utilisée. Des spécialistes externes poursuivent l'analyse, et aucun usage frauduleux n'a été observé jusqu'ici.\n\nLandi appelle à se méfier des fausses confirmations de commande, des fausses promotions et des demandes de paiement. Elle rappelle qu'elle ne demande jamais un mot de passe ou des données de paiement par e-mail, téléphone ou SMS.\n\nLe nombre de clients et la durée de l'accès ne sont pas connus. Le groupe Fenaco avait déjà subi une attaque début décembre. Landi ne dit pas si les deux affaires sont liées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-29",
+                    "fait": "Le message de Landi à ses clients est rendu public."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Nau, avec Keystone-ATS",
+                    "url": "https://www.nau.ch/news/wirtschaft/nach-cyberattacke-auf-landi-unbefugte-greifen-auf-daten-zu-67219922",
+                    "langue": "de"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/suisse-lenseigne-landi-confirme-une-fuite-de-donnees-apres-une-cyberattaque/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Shogakukan",
+            "ville": "Tokyo",
+            "pays": "JP",
+            "lat": 35.69,
+            "lon": 139.76,
+            "date": "2026-12-25",
+            "type": "Intrusion",
+            "secteur": "Médias",
+            "chiffre": "environ 2,28 millions de personnes, estimation de l'éditeur",
+            "texte": "Le grand éditeur japonais annonce une intrusion dans son service de comptes en ligne. Les données d'environ 2,28 millions de personnes ont pu fuiter, selon une première estimation. Les cartes bancaires ne sont pas touchées.",
+            "detail": "Shogakukan a constaté un accès suspect le 25 décembre et l'a annoncé le 29. Un tiers a utilisé des identifiants d'administrateur obtenus illégalement pour entrer dans un serveur, puis dans le service de comptes Shogakukan ID et des systèmes liés.\n\nDes noms, des adresses e-mail et, pour certains services, des informations d'achat et de livraison ont pu sortir. L'éditeur exclut les données de cartes bancaires. Le chiffre de 2,28 millions est une estimation provisoire et ne correspond pas à des fuites confirmées.\n\nLes services ont été arrêtés, les identifiants changés et les serveurs reconstruits. Shogakukan ID a depuis repris. L'autorité japonaise de protection des données doit être informée et les clients concernés seront prévenus un par un.\n\nL'éditeur demande de ne pas ouvrir les liens de messages inattendus. Il ne demande jamais de mot de passe ni de numéro de carte par e-mail. Aucune utilisation frauduleuse n'était constatée au 29 décembre.",
+            "chronologie": [
+                {
+                    "date": "2026-12-25",
+                    "fait": "L'accès suspect est constaté, des services sont arrêtés."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "L'éditeur publie son communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Shogakukan (communiqué)",
+                    "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf",
+                    "langue": "ja"
+                },
+                {
+                    "nom": "NHK",
+                    "url": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+                    "langue": "ja"
+                }
+            ]
+        },
+        {
+            "victime": "A2A",
+            "ville": "Brescia",
+            "pays": "IT",
+            "lat": 45.54,
+            "lon": 10.21,
+            "date": "2026-12-24",
+            "type": "Service coupé",
+            "secteur": "Énergie et eau",
+            "chiffre": "",
+            "texte": "Le site et l'application de ce grand fournisseur italien d'énergie sont fermés depuis la nuit du 24 décembre, après une activité non autorisée sur des serveurs. L'entreprise vérifie si des données de clients ont été touchées.",
+            "detail": "A2A a fermé par précaution son site et l'application MyA2A dans la nuit du 24 au 25 décembre. L'entreprise a d'abord parlé d'une tentative d'attaque, puis d'une activité non autorisée sur des serveurs qui font fonctionner ses services numériques.\n\nLe chauffage urbain, l'eau et la recharge de voitures électriques ne sont pas touchés, selon elle. Le site et l'application étaient encore indisponibles le 29 décembre.\n\nA2A a prévenu l'autorité italienne de protection des données et l'agence nationale de cybersécurité. Les clients peuvent joindre le service client par téléphone.\n\nOn ne sait pas encore si des données personnelles ont été consultées, ni quand les services reviendront. L'entreprise dit n'avoir aucun signe qu'elle était visée en particulier.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "A2A ferme son site et son application."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Les services sont toujours coupés et les vérifications continuent."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "A2A (avis aux clients)",
+                    "url": "https://www.gruppoa2a.it/it/media/news/avviso-clienti-24-dicembre-2026",
+                    "langue": "it"
+                },
+                {
+                    "nom": "QuiBrescia",
+                    "url": "https://www.quibrescia.it/cronaca/2026/12/29/a2a-dopo-lattacco-hacker-verifiche-sui-dati-dei-clienti-indagini-ancora-in-corso/857651/",
+                    "langue": "it"
+                }
+            ]
+        },
+        {
+            "victime": "BNG Bank",
+            "ville": "La Haye",
+            "pays": "NL",
+            "lat": 52.08,
+            "lon": 4.31,
+            "date": "2026-12-28",
+            "type": "Service coupé",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "La banque des communes néerlandaises a coupé une partie de ses systèmes par précaution. Ses clients ne peuvent plus saisir ni valider de paiements en ligne. Elle cherche à savoir s'il y a eu un accès non autorisé.",
+            "detail": "Depuis le lundi 28 décembre, les clients de BNG Bank ne peuvent plus se connecter à leur espace en ligne. Ils ne peuvent donc ni préparer, ni valider, ni contrôler leurs paiements. Des communes néerlandaises sont concernées.\n\nLa banque a mis des systèmes hors ligne par précaution. Avec des experts externes, elle vérifie si quelqu'un est entré sans autorisation et avec quelles conséquences. Elle ne prévoyait pas de retour du service le 29 décembre.\n\nDeux autres banques néerlandaises, NIBC et Ayvens Bank, ont aussi fermé des services en ligne le 29 décembre face à des menaces informatiques.\n\nBNG appelle ses clients à surveiller toute activité suspecte et les tentatives d'hameçonnage. Ce qui s'est passé exactement n'est pas encore établi.",
+            "chronologie": [
+                {
+                    "date": "2026-12-28",
+                    "fait": "Les clients n'ont plus accès à la banque en ligne."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "La banque prévient que le service ne reviendra pas dans la journée."
+                }
+            ],
+            "reconnu": false,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Computable",
+                    "url": "https://www.computable.nl/2026/12/29/kort-betaalverkeer-gemeenten-plat-na-cyberaanval-twentse-glasvezelfabriek-in-italiaanse-handen-en-meer/",
+                    "langue": "nl"
+                },
+                {
+                    "nom": "Aktien.news",
+                    "url": "https://www.aktien.news/cyberangriffe-auf-die-finanzbranche-maybank-schrankt-web-banking-ein",
+                    "langue": "de"
+                }
+            ]
+        },
+        {
+            "victime": "Citrix (Endpoint Management)",
+            "ville": "Fort Lauderdale",
+            "pays": "US",
+            "lat": 26.12,
+            "lon": -80.14,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "Citrix annonce une intrusion dans son service en ligne de gestion des téléphones et ordinateurs d'entreprise. Des données de certains clients ont été copiées. L'éditeur leur demande de changer leurs mots de passe, clés et certificats.",
+            "detail": "L'intrusion date du 24 décembre et Citrix l'a annoncée le 28. L'attaquant a utilisé une faille déjà connue du composant Apache Axis 1.4 pour prendre le contrôle d'un serveur du service Endpoint Management.\n\nDes bases de données et des sauvegardes de certains clients ont été atteintes. Selon les cas, il peut s'agir de noms d'utilisateur, d'e-mails, de numéros de mobile, de l'historique de position des appareils et de réglages. Citrix considère comme exposés tous les mots de passe et clés enregistrés, même chiffrés.\n\nL'éditeur dit avoir écarté l'intrus et reconstruit le service. Aucun signe d'accès à ses autres produits n'est rapporté. Les entreprises clientes doivent remplacer leurs identifiants, clés et certificats, et prévenir leurs salariés du risque d'hameçonnage.\n\nLe nombre de clients touchés et l'auteur ne sont pas connus. Les deux publications citées s'appuient sur l'avis de Citrix.",
+            "chronologie": [
+                {
+                    "date": "2026-11-18",
+                    "fait": "L'agence américaine CISA classe la faille parmi celles qui sont exploitées."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'intrusion a lieu."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Citrix publie son avis."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Hacked.com",
+                    "url": "https://hacked.com/news/citrix-endpoint-management-cloud-credentials-to-rotate/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Windows Forum",
+                    "url": "https://windowsforum.com/news/citrix-endpoint-management-breach-rotate-cloud-secrets-and-patch-xenmobile.458960/",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Erie Insurance",
+            "ville": "Erie",
+            "pays": "US",
+            "lat": 42.13,
+            "lon": -80.09,
+            "date": "2026-12-21",
+            "type": "Vol de données",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "Cet assureur américain déclare au gendarme de la Bourse qu'un tiers a volé des informations sur son réseau. Des données confidentielles liées à des contrats et à des sinistres pourraient en faire partie.",
+            "detail": "Erie Indemnity, la société qui gère l'assureur Erie Insurance, a fait sa déclaration le 21 décembre. Elle dit avoir appris récemment une activité non autorisée sur son réseau. La date de l'attaque n'est pas donnée.\n\nSelon elle, des informations ont été consultées puis copiées par un tiers. Certaines peuvent être privées ou confidentielles et concernent des contrats d'assurance et des sinistres. Aucun nombre de personnes n'est avancé.\n\nLes mesures de protection n'ont causé que de légères interruptions. Des experts externes ont été engagés et les forces de l'ordre sont saisies. L'entreprise enverra les notifications prévues par la loi si elles sont nécessaires.\n\nL'étendue et les conséquences de l'incident ne sont pas encore connues. D'autres assureurs américains, dont Allstate et Athene, ont signalé des attaques ces dernières semaines, sans lien établi.",
+            "chronologie": [
+                {
+                    "date": "2026-12-16",
+                    "fait": "Date de l'événement indiquée dans la déclaration boursière."
+                },
+                {
+                    "date": "2026-12-21",
+                    "fait": "L'entreprise dépose sa déclaration."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Erie Indemnity, déclaration à la SEC",
+                    "url": "https://www.sec.gov/Archives/edgar/data/0000922621/000162828026080658/erie-20261216.htm",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Reuters, via Yahoo Finance",
+                    "url": "https://finance.yahoo.com/technology/articles/erie-indemnity-says-unauthorized-party-214949270.html",
+                    "langue": "en"
                 }
             ]
         }
@@ -3502,6 +4082,12 @@
             "titre": "Noël sous tension : le ministère de l'Intérieur, les amendes et Suez débranchent",
             "texte": "Le ministère de l'Intérieur a coupé le système qui gère les téléphones de ses agents après des connexions malveillantes. Le paiement en ligne des amendes et des portails clients de Suez ont aussi été suspendus. À La Ciotat, Lyon et Versailles, des collectivités ou leurs prestataires ont été touchés. Rien ne permet à ce stade de relier ces attaques entre elles.",
             "vedette": "Ministère de l'Intérieur"
+        },
+        {
+            "cle": "2026-53",
+            "titre": "Canal+ et Monoprix écrivent à leurs clients après des accès non autorisés",
+            "texte": "Deux grandes marques françaises ont prévenu des clients que leurs coordonnées avaient pu être consultées. Chez Canal+, l'incident vient d'Isoskèle, un prestataire filiale de La Poste déjà en cause pour la Seine-Saint-Denis et l'aéroport de Nice. Les deux enseignes excluent les données bancaires et les mots de passe. En Suisse, Landi a envoyé une alerte semblable aux clients de sa boutique en ligne.",
+            "vedette": "Canal+"
         }
     ],
     "failles": [
