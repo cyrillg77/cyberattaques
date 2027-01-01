@@ -1,5 +1,5 @@
 {
-    "genere": "2026-12-31T05:22:25+00:00",
+    "genere": "2027-01-01T05:24:14+00:00",
     "incidents": [
         {
             "victime": "Mistral AI",
@@ -1552,7 +1552,7 @@
             "type": "Service coupé",
             "secteur": "Santé",
             "chiffre": "",
-            "texte": "Le réseau hospitalier de Floride a débranché ses systèmes pour contenir une attaque. Le 27 décembre, il pense l'avoir contenue, mais ne donne pas de date de retour complet à la normale.",
+            "texte": "Le réseau hospitalier de Floride a débranché ses systèmes pour contenir une attaque. Le 27 décembre, il pensait l'avoir contenue. Fin décembre, son dossier médical informatique était presque entièrement rétabli, selon lui.",
             "reconnu": true,
             "conteste": false,
             "sources": [
@@ -1570,9 +1570,14 @@
                     "nom": "WEIS Radio",
                     "url": "https://weisradio.com/2026/12/27/orlando-health-cyberattack-anniston-hospital/",
                     "langue": "en"
+                },
+                {
+                    "nom": "WUSF",
+                    "url": "https://www.wusf.org/health-news-florida/2026-12-31/after-ai-cyberattack-orlando-healths-medical-record-system-moves-toward-recovery",
+                    "langue": "en"
                 }
             ],
-            "detail": "Le soir du 20 décembre, Orlando Health a mis ses systèmes informatiques hors ligne pour protéger ses patients et son personnel. La perturbation touche aussi un hôpital d'Anniston, en Alabama, qui a rejoint le réseau en octobre. Les soins continuent, selon l'établissement.\n\nLe 24 décembre, le réseau a relié l'attaque à Artex, présenté comme un outil de piratage qui utilise l'intelligence artificielle. Les patients peuvent de nouveau voir une partie de leurs informations de santé en ligne. Ils ne peuvent pas encore prendre rendez-vous, payer une facture ou demander un renouvellement d'ordonnance par ce moyen.\n\nLe 27 décembre, Orlando Health dit penser avoir contenu l'attaque. Des experts extérieurs doivent vérifier les systèmes avant leur remise en route. Les patients sont invités à garder leurs rendez-vous et à se méfier des faux employés qui réclament de l'argent ou des données.\n\nL'établissement n'a pas confirmé si des données de patients ont été volées.",
+            "detail": "Le soir du 20 décembre, Orlando Health a mis ses systèmes informatiques hors ligne pour protéger ses patients et son personnel. La perturbation touche aussi un hôpital d'Anniston, en Alabama, qui a rejoint le réseau en octobre. Les soins continuent, selon l'établissement.\n\nLe 24 décembre, le réseau a relié l'attaque à Artex, présenté comme un outil de piratage qui utilise l'intelligence artificielle. Les patients peuvent de nouveau voir une partie de leurs informations de santé en ligne. Ils ne peuvent pas encore prendre rendez-vous, payer une facture ou demander un renouvellement d'ordonnance par ce moyen.\n\nLe 27 décembre, Orlando Health dit penser avoir contenu l'attaque. Des experts extérieurs doivent vérifier les systèmes avant leur remise en route. Les patients sont invités à garder leurs rendez-vous et à se méfier des faux employés qui réclament de l'argent ou des données.\n\nFin décembre, le réseau disait son dossier médical informatique proche d'un rétablissement complet, avec un retour prévu le 31 décembre dans toute l'organisation. Des patients ont signalé des rendez-vous et des opérations annulés.\n\nL'établissement n'a pas confirmé si des données de patients ont été volées.",
             "chronologie": [
                 {
                     "date": "2026-12-20",
@@ -1589,6 +1594,10 @@
                 {
                     "date": "2026-12-27",
                     "fait": "L'établissement pense avoir contenu l'attaque."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "Retour prévu du dossier médical informatique dans toute l'organisation."
                 }
             ]
         },
@@ -2419,11 +2428,19 @@
             "secteur": "Santé",
             "chiffre": "",
             "texte": "Le groupe français de logiciels de santé confirme une attaque avec vol de données. Elle a touché l'outil d'assistance utilisé par des clients de sa filiale Cegedim Outsourcing. Ses logiciels médicaux, de paie et d'assurance ne sont pas concernés, selon lui.",
-            "detail": "L'attaque a visé l'application Ivanti ITSM, qui sert à traiter les demandes d'assistance de certains clients de Cegedim Outsourcing. Le groupe l'a annoncée le 12 décembre. Selon lui, elle s'est produite pendant que ses équipes installaient les derniers correctifs de l'éditeur.\n\nCegedim a isolé l'application et juge l'incident limité. Il indique que ses logiciels pour les médecins, la paie et l'assurance ne sont pas touchés.\n\nUn groupe de pirates revendique le vol et affirme détenir des documents de santé et des coordonnées bancaires. Cegedim n'a pas confirmé les volumes avancés.\n\nLe nombre de personnes concernées, la date exacte de l'attaque et la faille utilisée ne sont pas connus. En cas de message inattendu d'un laboratoire, d'une mutuelle ou d'un médecin, mieux vaut contacter directement l'organisme avant de transmettre une information.",
+            "detail": "L'attaque a visé l'application Ivanti ITSM, qui sert à traiter les demandes d'assistance de certains clients de Cegedim Outsourcing. Le groupe l'a annoncée le 12 décembre. Selon lui, elle s'est produite pendant que ses équipes installaient les derniers correctifs de l'éditeur.\n\nCegedim a isolé l'application et juge l'incident limité. Il indique que ses logiciels pour les médecins, la paie et l'assurance ne sont pas touchés.\n\nUn groupe de pirates revendique le vol et affirme détenir des documents de santé et des coordonnées bancaires. Cegedim n'a pas confirmé les volumes avancés.\n\nParmi les clients touchés, les laboratoires Synlab ont prévenu leurs patients le 29 décembre. Selon eux, l'accès non autorisé date du 10 décembre.\n\nLe nombre total de personnes concernées n'est pas connu. En cas de message inattendu d'un laboratoire, d'une mutuelle ou d'un médecin, mieux vaut contacter directement l'organisme avant de transmettre une information.",
             "chronologie": [
+                {
+                    "date": "2026-12-10",
+                    "fait": "Accès non autorisé à l'outil, selon Synlab."
+                },
                 {
                     "date": "2026-12-12",
                     "fait": "Cegedim communique sur l'attaque."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Synlab France, client de l'outil, alerte ses patients."
                 }
             ],
             "reconnu": true,
@@ -2438,6 +2455,11 @@
                     "nom": "SecNews",
                     "url": "https://www.secnews.gr/en/758538/cegedim-ivanti-itsm-paraviasi/",
                     "langue": "en"
+                },
+                {
+                    "nom": "Fuites Infos, avis de Synlab",
+                    "url": "https://fuitesinfos.fr/article/2026-12-29-synlab-france",
+                    "langue": "fr"
                 }
             ]
         },
@@ -2749,92 +2771,6 @@
             ]
         },
         {
-            "victime": "Redsys",
-            "ville": "Madrid",
-            "pays": "ES",
-            "lat": 40.42,
-            "lon": -3.7,
-            "date": "2026-11-30",
-            "type": "Vol de données",
-            "secteur": "Finance",
-            "chiffre": "environ 500 000 cartes, estimation non confirmée officiellement",
-            "texte": "Le système de paiement par carte Redsys, utilisé en Espagne, a été attaqué pendant le Cyber Monday. Des données de cartes ont pu être exposées. La Banque d'Espagne demande aux banques de prévenir les clients concernés.",
-            "detail": "L'attaque date du 30 novembre, mais elle n'a été rendue publique que le 14 décembre. Selon la presse espagnole, Redsys dit l'avoir neutralisée le jour même.\n\nEnviron 500 000 cartes pourraient être concernées, un chiffre avancé notamment par une association de consommateurs. Les données exposées comprendraient le numéro de carte, la date d'expiration et le cryptogramme, mais pas le nom des titulaires. Ces éléments restent des estimations.\n\nLe 16 décembre, la Banque d'Espagne a demandé aux banques de renforcer la surveillance des fraudes, de prévenir individuellement les clients qui pourraient être touchés et de bloquer ou de remplacer les cartes en cas de risque important. Des sources financières indiquent que certaines cartes ont déjà été bloquées, sans mesure massive.\n\nLes banques doivent expliquer à leurs clients comment signaler un paiement non autorisé. L'auteur et la méthode de l'attaque ne sont pas connus.",
-            "chronologie": [
-                {
-                    "date": "2026-11-30",
-                    "fait": "Attaque contre Redsys."
-                },
-                {
-                    "date": "2026-12-14",
-                    "fait": "L'affaire est rendue publique."
-                },
-                {
-                    "date": "2026-12-16",
-                    "fait": "La Banque d'Espagne publie ses consignes aux banques."
-                }
-            ],
-            "reconnu": true,
-            "conteste": false,
-            "sources": [
-                {
-                    "nom": "Infobae, avec EFE",
-                    "url": "https://www.infobae.com/espana/agencias/2026/12/16/el-banco-de-espana-pide-a-la-banca-informar-y-proteger-al-cliente-tras-el-ataque-a-redsys/",
-                    "langue": "es"
-                },
-                {
-                    "nom": "Zamora News",
-                    "url": "https://www.zamoranews.com/internacional/redsys-renfe-hacienda-aena-seur-oleada-ciberataques-que-pone-alerta-millones-espanoles/20261221102038427820.html",
-                    "langue": "es"
-                }
-            ]
-        },
-        {
-            "victime": "Grupa Impel",
-            "ville": "Wrocław",
-            "pays": "PL",
-            "lat": 51.11,
-            "lon": 17.03,
-            "date": "2026-11-30",
-            "type": "Intrusion",
-            "secteur": "Services",
-            "chiffre": "",
-            "texte": "Ce grand prestataire polonais, qui travaille notamment pour des hôpitaux, a subi un accès non autorisé à ses systèmes. Il dit ne pas avoir d'indice d'une fuite de données de ses clients.",
-            "detail": "L'intrusion s'est produite entre le 30 novembre et le 2 décembre, jour où elle a été repérée. Impel fournit du nettoyage, de la restauration, du personnel et de l'entretien, notamment à des hôpitaux et à l'industrie pharmaceutique.\n\nLes serveurs et les postes touchés ont été isolés, et les mots de passe de tous les utilisateurs ont été changés. L'entreprise dit ne pas avoir d'information indiquant une fuite de données de ses clients, mais l'analyse se poursuit avec des experts.\n\nElle a prévenu la police, l'autorité polonaise de protection des données et l'équipe nationale de réponse aux incidents. Les personnes concernées ont été averties. Impel conseille de se méfier des messages qui demandent un paiement, des données ou un changement de numéro de compte, même s'ils semblent venir de l'entreprise.\n\nLes auteurs et la cause de départ ne sont pas connus.",
-            "chronologie": [
-                {
-                    "date": "2026-11-30",
-                    "fait": "Début de la période d'intrusion."
-                },
-                {
-                    "date": "2026-12-02",
-                    "fait": "L'intrusion est détectée."
-                },
-                {
-                    "date": "2026-12-10",
-                    "fait": "Déclaration officielle de l'entreprise."
-                },
-                {
-                    "date": "2026-12-18",
-                    "fait": "La presse polonaise révèle l'affaire."
-                }
-            ],
-            "reconnu": true,
-            "conteste": false,
-            "sources": [
-                {
-                    "nom": "Impel (déclaration)",
-                    "url": "https://impel.pl/aktualnosci/oswiadczenie-dotyczace-incydentu-cyberbezpieczenstwa/",
-                    "langue": "pl"
-                },
-                {
-                    "nom": "Alert Medyczny",
-                    "url": "https://alertmedyczny.pl/cyberatak-na-firme-obslugujaca-szpitale-grupa-impel-ostrzega-klientow/",
-                    "langue": "pl"
-                }
-            ]
-        },
-        {
             "victime": "Cadastre (Direction générale des Finances publiques)",
             "ville": "Paris",
             "pays": "FR",
@@ -2845,7 +2781,7 @@
             "secteur": "Secteur public",
             "chiffre": "",
             "texte": "Le site cadastre.gouv.fr est fermé depuis le 24 décembre après un vol de données. Des comptes d'utilisateurs et des informations sur les parcelles, les locaux et leurs propriétaires sont touchés. Le nombre de personnes n'est pas connu.",
-            "detail": "L'intrusion a été repérée dans la nuit du 23 au 24 décembre. L'administration dit avoir arrêté le vol, puis elle a fermé le site le 24 en début d'après-midi. Le ministère de l'Économie l'a annoncé le 28 décembre.\n\nUn propriétaire peut être concerné même s'il n'a jamais ouvert de compte sur ce site. Selon le ministère, les espaces personnels d'impots.gouv.fr et leur mot de passe ne sont pas touchés.\n\nL'administration travaille avec l'Anssi et annonce une plainte. Elle prévoit d'informer les usagers, sans donner de date. Elle conseille de se méfier des mails et des appels qui parlent d'impôts, de ne donner ni mot de passe ni coordonnées bancaires, et de taper soi-même l'adresse impots.gouv.fr.\n\nEn attendant, un plan peut se consulter en mairie ou au centre des impôts fonciers. L'ampleur du vol et la date de réouverture ne sont pas connues.",
+            "detail": "L'intrusion a été repérée dans la nuit du 23 au 24 décembre. L'administration dit avoir arrêté le vol, puis elle a fermé le site le 24 en début d'après-midi. Le ministère de l'Économie l'a annoncé le 28 décembre.\n\nUn propriétaire peut être concerné même s'il n'a jamais ouvert de compte sur ce site. Selon le ministère, les espaces personnels d'impots.gouv.fr et leur mot de passe ne sont pas touchés.\n\nL'administration travaille avec l'Anssi et annonce une plainte. Elle prévoit d'informer les usagers, sans donner de date. Elle conseille de se méfier des mails et des appels qui parlent d'impôts, de ne donner ni mot de passe ni coordonnées bancaires, et de taper soi-même l'adresse impots.gouv.fr.\n\nLe 30 décembre au soir, l'administration a aussi fermé impots.gouv.fr, jusqu'au matin du 4 janvier. Elle parle de précaution et n'annonce aucune intrusion sur ce site. Le prélèvement à la source continue.\n\nEn attendant, un plan peut se consulter en mairie ou au centre des impôts fonciers. L'ampleur du vol et la date de réouverture ne sont pas connues.",
             "chronologie": [
                 {
                     "date": "2026-12-24",
@@ -2854,6 +2790,10 @@
                 {
                     "date": "2026-12-28",
                     "fait": "Le ministère de l'Économie annonce le vol de données."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "Le site impots.gouv.fr est fermé par précaution jusqu'au 4 janvier, sans intrusion annoncée."
                 }
             ],
             "reconnu": true,
@@ -2872,6 +2812,11 @@
                 {
                     "nom": "MacGeneration",
                     "url": "https://www.macg.co/ailleurs/2026/12/paris-est-magique-sauf-en-defense-informatique-fuite-de-donnees-au-psg-et-encore-bercy-313365",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Selectra, fermeture du site des impôts",
+                    "url": "https://selectra.info/telecom/actualites/marche/site-impots-2026-ferme-4-janvier-cyberattaques",
                     "langue": "fr"
                 }
             ]
@@ -4276,17 +4221,31 @@
             "type": "Intrusion",
             "secteur": "Secteur public",
             "chiffre": "",
-            "texte": "La page d'accueil du site de l'Assemblée nationale et celle d'un site sur les élections législatives ont été remplacées dans la nuit du 29 au 30 décembre. Les deux sites ont ensuite été placés en maintenance. Aucun vol de données n'est confirmé.",
-            "detail": "Dans la nuit du 29 au 30 décembre, les visiteurs des deux sites ont vu une page noire signée d'un pseudonyme à la place du contenu habituel. Vers 7 h 30, les sites affichaient un message de maintenance.\n\nSelon l'AFP, citée par un média polonais, des travaux techniques se poursuivaient dans la journée du 30 décembre et une fuite de données était possible. L'Express indiquait le matin qu'aucun accès à des données personnelles n'était confirmé.\n\nUn pirate affirme détenir des données issues de ces sites. Cette revendication n'est confirmée par aucune autorité. Aucune déclaration officielle de l'Assemblée nationale n'est citée dans les sources consultées. L'auteur et la méthode ne sont pas établis.",
+            "texte": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre. L'institution porte plainte et reconnaît que des données personnelles, par exemple de visiteurs, ont pu être compromises. Aucune donnée sensible de député n'a été volée, selon elle.",
+            "detail": "Dans la nuit du 29 au 30 décembre, une page noire signée d'un pseudonyme a remplacé l'accueil des deux sites. Ils ont ensuite été placés en maintenance.\n\nLe 31 décembre, l'Assemblée a précisé que la plupart des données prises étaient déjà publiques, comme les votes. Des données personnelles ont aussi pu être compromises, par exemple celles de personnes venues visiter le Palais-Bourbon. Leur nombre n'est pas donné. L'informatique interne et les outils du travail parlementaire ne sont pas touchés, selon les premières vérifications.\n\nL'Assemblée a porté plainte et prévenu la Cnil. Le parquet de Paris a ouvert une enquête, confiée à l'office de police chargé de la cybercriminalité. La faille utilisée a été identifiée.\n\nUn pirate affirme détenir 35 millions d'enregistrements, un total que personne n'a confirmé. L'institution promet un retour rapide du site, sans date.",
             "chronologie": [
                 {
                     "date": "2026-12-30",
-                    "fait": "Les pages d'accueil sont remplacées pendant la nuit, puis les sites passent en maintenance."
+                    "fait": "Les pages d'accueil sont remplacées pendant la nuit, puis les sites passent en maintenance. Le parquet de Paris confirme une enquête."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "L'Assemblée annonce sa plainte et reconnaît que des données personnelles ont pu être compromises."
                 }
             ],
-            "reconnu": false,
+            "reconnu": true,
             "conteste": false,
             "sources": [
+                {
+                    "nom": "LCP, communiqué de l'Assemblée",
+                    "url": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Ouest-France",
+                    "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287",
+                    "langue": "fr"
+                },
                 {
                     "nom": "L'Express et 6Médias, sur Orange Actu",
                     "url": "https://actu.orange.fr/france/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-l-express-via-6medias-CNT000002ujQ29.html",
@@ -4587,6 +4546,721 @@
                     "langue": "en"
                 }
             ]
+        },
+        {
+            "victime": "France Titres (ex-ANTS)",
+            "ville": "Charleville-Mézières",
+            "pays": "FR",
+            "lat": 49.77,
+            "lon": 4.72,
+            "date": "2026-12-30",
+            "type": "Intrusion",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Les demandes de permis de conduire en ligne sont suspendues depuis le 30 décembre au soir. Le ministre de l'Intérieur confirme une intrusion dans le système de France Titres, l'ex-ANTS. Selon lui, aucune donnée n'a été volée.",
+            "detail": "France Titres gère les demandes de titres comme le permis de conduire. Son service pour les permis a été coupé le mercredi 30 décembre au soir. Le lendemain, le ministre de l'Intérieur, Laurent Nuñez, a confirmé une intrusion sur BFMTV et parlé d'une suspension préventive.\n\nSelon le ministre, aucune donnée n'a été dérobée. Des vérifications de sécurité sont en cours. L'arrêt risque de gêner les auto-écoles et leurs élèves.\n\nL'agence avait déjà subi en avril 2026 une fuite qui pouvait concerner 11,7 millions de comptes, selon le ministère. Aucun lien n'est établi entre les deux affaires.\n\nAu 31 décembre, la date de retour du service n'était pas connue. La date exacte de l'intrusion, son auteur et sa méthode ne sont pas donnés.",
+            "chronologie": [
+                {
+                    "date": "2026-12-30",
+                    "fait": "Le service des demandes de permis de conduire est suspendu dans la soirée."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "Le ministre de l'Intérieur confirme une intrusion et dit qu'aucune donnée n'a été volée."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "PermisMag",
+                    "url": "https://www.permismag.com/cyberattaque-ants-suspend-demandes-permis-conduire/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/ants-une-nouvelle-cyberattaque-confirmee-les-demandes-de-permis-de-conduire-suspendues/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Parcoursup (site d'information)",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.846,
+            "lon": 2.345,
+            "date": "2026-12-31",
+            "type": "Vol de données",
+            "secteur": "Éducation",
+            "chiffre": "2 055 387 enregistrements techniques, d'après l'analyse du fichier diffusé",
+            "texte": "Le site d'information de Parcoursup a été piraté et mis hors ligne. Le ministère de l'Enseignement supérieur confirme l'attaque et affirme qu'aucune donnée personnelle de candidat n'est concernée. Une copie de la base du site a été diffusée le 31 décembre.",
+            "detail": "L'attaque touche le site public qui présente Parcoursup, pas la plateforme des dossiers, selon le ministère de l'Enseignement supérieur. Un pirate a diffusé une copie de la base le 31 décembre. Le fichier porte la date du 27 décembre, ce qui ne prouve pas le jour de l'intrusion.\n\nD'après la presse spécialisée, il contient environ deux millions d'enregistrements, et non deux millions de candidats. On y trouve surtout les réponses à 32 049 tests d'auto-évaluation pour les études d'infirmier, sans champ de nom repéré. Il y a aussi 66 comptes d'administration du site, avec des adresses mail et des mots de passe chiffrés. Aucun dossier, bulletin ou vœu n'a été trouvé.\n\nUne page de secours donne accès au dossier et à la carte des formations. Le retour du site est prévu au début de la semaine du 4 janvier, avant les inscriptions du 18 janvier.\n\nLes titulaires des comptes concernés ont intérêt à changer leur mot de passe. La méthode et la date de l'intrusion ne sont pas connues.",
+            "chronologie": [
+                {
+                    "date": "2026-12-27",
+                    "fait": "Date portée par le fichier de la base du site."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "La copie est diffusée. Le ministère confirme l'attaque et exclut les données des candidats."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "IT-Connect",
+                    "url": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Café pédagogique",
+                    "url": "https://www.cafepedagogique.net/2026/12/31/parcoursup-piratee-une-cyberattaque-revendiquee-plus-de-2-millions-de-donnees-concernees/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/cyberattaque-de-parcoursup-plus-de-2-millions-denregistrements-en-fuite/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Galeries Lafayette",
+            "ville": "Paris",
+            "pays": "FR",
+            "lat": 48.873,
+            "lon": 2.332,
+            "date": "2026-12-29",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "L'enseigne a prévenu des clients d'un incident survenu le 29 décembre. Nom, coordonnées, numéro de carte de fidélité et liste des achats sont concernés. Les mots de passe et les coordonnées bancaires ne le sont pas, selon elle.",
+            "detail": "Les Galeries Lafayette ont écrit à des clients à propos d'un incident de sécurité daté du mardi 29 décembre. Deux sites spécialisés disent avoir eu ce message en main.\n\nLes données citées sont le nom, le prénom, l'adresse mail, le téléphone, les adresses de livraison et de facturation, le numéro de carte de fidélité et la liste des achats. L'enseigne exclut les coordonnées bancaires et les mots de passe. Elle dit avoir mis fin à l'incident, sans détail technique.\n\nUn escroc pourrait citer une vraie commande pour paraître crédible. Mieux vaut vérifier une livraison depuis son compte client, sans passer par un lien reçu, et ne jamais donner un code reçu par SMS.\n\nLe nombre de clients et l'origine de l'incident ne sont pas connus. On ne sait pas si les données ont été copiées ou seulement exposées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-29",
+                    "fait": "Incident de sécurité, selon le message envoyé aux clients."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "La presse spécialisée révèle le message."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/alertes/galeries-lafayette-incident-securite-donnees-clients-mybhlcbo478erbfd",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/galeries-lafayette-les-historiques-dachats-des-clients-en-fuite/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "iPaidThat, prestataire de la Caisse d'Épargne",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-25",
+            "type": "Intrusion",
+            "secteur": "Finance",
+            "chiffre": "",
+            "texte": "La Caisse d'Épargne prévient des clients professionnels que leur raison sociale et leur IBAN ont pu être exposés. L'incident, daté du 25 décembre, vient de la plateforme de facturation iPaidThat, filiale du groupe BPCE.",
+            "detail": "iPaidThat est un outil de facturation électronique du groupe BPCE. Un incident de sécurité l'a touché le 25 décembre. La Caisse d'Épargne l'a signalé par mail à des clients professionnels. Des clients des Banques Populaires sont aussi concernés, selon cyberattaque.org.\n\nLe nom des entreprises et leur IBAN ont pu être exposés. La banque écarte les identifiants, les mots de passe, les données de carte, les soldes, les factures et les documents comptables. Une copie des données n'est pas confirmée.\n\nLes accès en cause ont été suspendus et la faille corrigée, selon la banque. Les autorités ont été prévenues et une plainte a été déposée. Le service est resté ouvert.\n\nSi un fournisseur annonce un changement de compte bancaire, il faut le vérifier auprès de son contact habituel, par un moyen déjà connu. Le nombre d'entreprises concernées n'est pas donné.",
+            "chronologie": [
+                {
+                    "date": "2026-12-25",
+                    "fait": "Incident de sécurité chez iPaidThat."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "La presse spécialisée révèle le message de la Caisse d'Épargne à ses clients."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/caisse-depargne-les-iban-de-clients-professionnels-menaces-apres-une-cyberattaque/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Gladiacteur",
+                    "url": "https://gladiacteur.com/la-caisse-d-epargne-alerte-ses-clients-sur-une-fuite-possible-de-coordonnees/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Synlab France",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-10",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Les laboratoires d'analyses Synlab alertent leurs patients. Des données, dont certaines de santé, se trouvaient dans un ancien outil d'assistance fourni par Cegedim et attaqué le 10 décembre. Synlab l'a annoncé le 29 décembre.",
+            "detail": "L'outil servait à traiter les demandes d'aide informatique des laboratoires. Il était vendu par Cegedim, qui a annoncé son attaque le 12 décembre. Synlab dit avoir été informé le 15 décembre et ne plus utiliser cet outil. Ses systèmes actuels pour les patients ne sont pas touchés, selon lui.\n\nIl s'agit surtout de noms, de prénoms et d'adresses mail. Des données de santé, des adresses et des téléphones peuvent aussi figurer dans les fichiers. En plus petit nombre, on trouve des numéros de sécurité sociale et des données bancaires, dont la nature n'est pas précisée.\n\nLa Cnil a été prévenue. Au 29 décembre, Synlab n'avait pas repéré d'utilisation frauduleuse.\n\nAttention aux messages au nom d'un laboratoire, de l'Assurance maladie ou d'une mutuelle : ne donnez ni code, ni mot de passe, ni coordonnées bancaires. Le nombre de patients concernés n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-12-10",
+                    "fait": "Accès non autorisé à l'outil d'assistance."
+                },
+                {
+                    "date": "2026-12-12",
+                    "fait": "Cegedim annonce l'attaque."
+                },
+                {
+                    "date": "2026-12-15",
+                    "fait": "Synlab est informé par son prestataire."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Synlab publie un avis sur son site."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Fuites Infos, avis de Synlab",
+                    "url": "https://fuitesinfos.fr/article/2026-12-29-synlab-france",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/les-laboratoires-synlab-alertent-leurs-patients-apres-une-fuite-de-donnees/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Keepcool et Neoness",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-30",
+            "type": "Vol de données",
+            "secteur": "Services",
+            "chiffre": "",
+            "texte": "Les deux réseaux de salles de sport confirment une attaque contre leurs données d'adhérents. Coordonnées, numéro de pièce d'identité et IBAN sont concernés. Le nombre de personnes touchées n'est pas donné.",
+            "detail": "Keepcool et Neoness, qui appartiennent au même groupe, ont écrit à leurs adhérents. L'affaire a été rendue publique le 30 décembre.\n\nChez Keepcool, les données citées sont l'identité, la date de naissance, les coordonnées, le numéro de pièce d'identité, l'IBAN, le mandat de prélèvement et des informations d'abonnement. Pour Neoness, l'IBAN, le numéro de pièce d'identité et le mandat sont aussi cités. Keepcool exclut les mots de passe, les cartes bancaires et les documents médicaux.\n\nNeoness dit avoir sécurisé ses systèmes, prévenir la Cnil et préparer une plainte. Keepcool signale un faux site à son nom et demande de passer par son application ou son site officiel.\n\nLes adhérents peuvent surveiller leur compte et contester auprès de leur banque tout prélèvement inconnu. La date de l'intrusion et ses auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-30",
+                    "fait": "Les messages envoyés aux adhérents sont rendus publics."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Selectronic",
+                    "url": "https://www.selectronic.fr/web/keepcool-neoness-cyberattaque-iban/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/keepcool-les-adherents-exposes-apres-une-cyberattaque/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Fitness Park",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-28",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "« une faible proportion » des adhérents, selon Fitness Park",
+            "texte": "La chaîne de salles de sport prévient des adhérents après des accès frauduleux chez son prestataire Resamania, repérés le 28 décembre. Les coordonnées bancaires ne sont pas concernées, selon elle. L'information vient d'un mail révélé par cyberattaque.org.",
+            "detail": "Resamania gère les inscriptions et l'accès aux salles de Fitness Park. Ce prestataire a détecté des accès frauduleux à son système le lundi 28 décembre. Le mail envoyé aux adhérents a été obtenu par cyberattaque.org. Nous n'avons pas lu d'autre source qui l'ait eu directement en main.\n\nLe nom, la date de naissance, les coordonnées, l'abonnement, les identifiants d'accès aux clubs et des informations sur la fréquentation des salles ont pu être consultés. Fitness Park exclut les données bancaires.\n\nLes accès frauduleux ont été désactivés et la surveillance renforcée. Resamania avait déjà subi une attaque détectée le 1er août 2026. Aucun lien n'est établi entre les deux.\n\nEn cas de message sur un paiement à régulariser ou un abonnement à renouveler, mieux vaut appeler son club. Le nombre exact de personnes concernées n'est pas connu.",
+            "chronologie": [
+                {
+                    "date": "2026-08-01",
+                    "fait": "Resamania détecte une première attaque, sans lien établi avec celle de décembre."
+                },
+                {
+                    "date": "2026-12-28",
+                    "fait": "Resamania repère des accès frauduleux à son système."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "Le message envoyé aux adhérents est rendu public."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/fitness-park-victime-dune-nouvelle-cyberattaque-les-habitudes-des-adherents-exposees/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos, reprise",
+                    "url": "https://fuitesinfos.fr/article/2026-12-31-fitness-park",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Ixina France",
+            "ville": "France",
+            "pays": "FR",
+            "lat": 46.6,
+            "lon": 2.4,
+            "date": "2026-12-09",
+            "type": "Intrusion",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le cuisiniste a prévenu ses clients le 29 décembre qu'un serveur contenant leurs données avait été attaqué le 9 décembre. Coordonnées et détails de commande ont pu être exposés. Aucun IBAN ni numéro de carte n'y figurait, selon l'enseigne.",
+            "detail": "Le serveur, hébergé chez un prestataire, a été attaqué le 9 décembre. L'incident a été détecté le 11. Les clients ont reçu un mail le 29 décembre, que deux sites spécialisés rapportent.\n\nLe serveur contenait l'identité, les coordonnées, le numéro et le montant de la commande, le moyen et les dates de paiement. Ixina dit n'avoir trouvé aucune preuve de copie, sans pouvoir l'exclure.\n\nL'enseigne a remplacé le serveur, restauré une sauvegarde, mis à jour ses logiciels et prévenu la Cnil. Elle met en garde contre de faux appels qui réclament un acompte ou un solde.\n\nAvant de payer ou de changer un RIB, il faut appeler son magasin à un numéro déjà connu. Un interlocuteur qui connaît le montant de la commande n'est pas forcément honnête. Le nombre de clients concernés n'est pas donné.",
+            "chronologie": [
+                {
+                    "date": "2026-12-09",
+                    "fait": "Attaque du serveur."
+                },
+                {
+                    "date": "2026-12-11",
+                    "fait": "L'incident est détecté."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "Les clients sont prévenus par mail."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "FrenchBreaches",
+                    "url": "https://frenchbreaches.com/alertes/ixina-cyberattaque-donnees-clients-commandes-paiements-mybl353tlw4kzvdo26",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Fuites Infos",
+                    "url": "https://fuitesinfos.fr/article/2026-12-29-ixina-france",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Baylor Scott & White Health",
+            "ville": "Dallas",
+            "pays": "US",
+            "lat": 32.78,
+            "lon": -96.8,
+            "date": "2026-12-30",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "7 972 996 habitants du Texas, selon la déclaration à cet État",
+            "texte": "Ce réseau hospitalier du Texas déclare un vol de données qui touche près de 8 millions d'habitants de l'État. L'attaque a eu lieu du 7 au 11 novembre. Des numéros de sécurité sociale sont concernés, mais pas les dossiers médicaux, selon lui.",
+            "detail": "Une personne non autorisée a eu accès à des systèmes de Baylor Scott & White du 7 au 11 novembre 2026, et a copié des données. L'établissement dit l'avoir détectée le 11 novembre. Les courriers sont partis à partir du 26 décembre et la déclaration a été publiée au Texas le 30.\n\nSelon les personnes, il peut s'agir du nom, de la date de naissance, des coordonnées, d'informations comme le genre ou l'origine, et du numéro de sécurité sociale. Les dossiers médicaux et les soins ne sont pas touchés, selon l'établissement.\n\nUn suivi gratuit du crédit et une protection contre l'usurpation d'identité sont proposés aux personnes dont le numéro de sécurité sociale est concerné.\n\nDes sites spécialisés avancent un total d'environ 8,78 millions de personnes dans le pays, un chiffre que l'établissement n'a pas confirmé. L'auteur et la méthode ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-11-07",
+                    "fait": "Début des accès non autorisés."
+                },
+                {
+                    "date": "2026-11-11",
+                    "fait": "L'établissement détecte l'intrusion."
+                },
+                {
+                    "date": "2026-12-26",
+                    "fait": "Début de l'envoi des courriers."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "La déclaration est publiée par l'État du Texas."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "HIPAA Journal",
+                    "url": "https://www.hipaajournal.com/baylor-scott-white-health-data-breach/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Dallas Morning News, sur Yahoo",
+                    "url": "https://www.yahoo.com/news/us/articles/nearly-8m-texans-personal-exposed-232532687.html",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "TriHealth",
+            "ville": "Cincinnati",
+            "pays": "US",
+            "lat": 39.1,
+            "lon": -84.51,
+            "date": "2026-12-28",
+            "type": "Vol de données",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "Ce groupe hospitalier de l'Ohio confirme que des fichiers ont été copiés et retirés de ses systèmes. Il a découvert l'attaque le 28 décembre. Il ne sait pas encore si des données de patients sont concernées. Les soins continuent.",
+            "detail": "TriHealth a découvert l'intrusion le lundi 28 décembre et l'a annoncée le 31, dans un avis publié sur son site et un message aux patients. Des fichiers ont été consultés, copiés et retirés de ses systèmes.\n\nL'analyse doit dire si des informations de patients ou de salariés s'y trouvaient. Le groupe n'a pas vu, à ce stade, d'utilisation frauduleuse. Un groupe extérieur affirme être impliqué, mais TriHealth n'a pas établi qui est responsable.\n\nL'attaque est contenue, selon le groupe, qui travaille avec des experts et a prévenu la police. Les hôpitaux et les cabinets restent ouverts et les rendez-vous sont maintenus.\n\nLes personnes concernées seront contactées si leurs données sont en cause. En attendant, elles peuvent surveiller leurs relevés et ne pas répondre aux demandes de paiement inattendues. La méthode et le volume ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-28",
+                    "fait": "L'intrusion est découverte."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "TriHealth confirme que des fichiers ont été copiés."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "WLWT",
+                    "url": "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Gizmo Times",
+                    "url": "https://www.gizmotimes.com/news/trihealth-cincinnati-cyber-incident-files-stolen/61735",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Funko",
+            "ville": "Everett",
+            "pays": "US",
+            "lat": 47.98,
+            "lon": -122.2,
+            "date": "2026-12-24",
+            "type": "Vol de données",
+            "secteur": "Commerce",
+            "chiffre": "",
+            "texte": "Le fabricant des figurines Pop! prévient des clients d'un vol de données dans son système de commandes. Coordonnées, historique d'achats et quatre derniers chiffres de carte peuvent être concernés, mais pas les numéros complets ni les mots de passe.",
+            "detail": "Funko a reçu une alerte le 22 décembre. Le 24, l'entreprise a confirmé qu'une personne non autorisée avait accédé à son système de gestion des commandes et pris des données de clients. Elle dit avoir contenu l'incident le jour même.\n\nLe mail envoyé aux clients cite le nom, l'adresse mail, le téléphone, les adresses, les commandes et les échanges avec le service client, pièces jointes comprises. Le type de paiement et les quatre derniers chiffres de la carte peuvent aussi y figurer. La date d'expiration n'est concernée que si la carte était enregistrée.\n\nLes systèmes touchés ont été arrêtés puis reconstruits. Les clés d'accès et les mots de passe internes ont été remplacés. Des clients français ont reçu le message, selon cyberattaque.org.\n\nFunko rappelle qu'il ne demande jamais un mot de passe ni un paiement complet par message. Le nombre de clients et l'auteur ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-22",
+                    "fait": "Alerte sur une activité suspecte."
+                },
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'intrusion et le vol de données sont confirmés."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "La presse spécialisée publie le contenu du mail envoyé aux clients."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Graphic Policy",
+                    "url": "https://graphicpolicy.com/2026/12/31/funko-brands-ends-the-year-with-a-data-breach-notification/",
+                    "langue": "en"
+                },
+                {
+                    "nom": "cyberattaque.org",
+                    "url": "https://www.cyberattaque.org/cyberattaque-chez-funko-les-collectionneurs-de-figurines-pop-cibles/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "Zoho",
+            "ville": "Chennai",
+            "pays": "IN",
+            "lat": 13.08,
+            "lon": 80.27,
+            "date": "2026-12-30",
+            "type": "Vol de données",
+            "secteur": "Numérique",
+            "chiffre": "",
+            "texte": "L'éditeur indien de logiciels de gestion confirme que des fiches de clients ont été copiées. Deux comptes d'employés avaient été piratés par manipulation. Les mots de passe et les données stockées dans ses applications ne sont pas touchés, selon lui.",
+            "detail": "Zoho a publié un avis de sécurité le 30 décembre et l'a complété le lendemain. Des personnes ont trompé des employés pour prendre la main sur deux comptes, puis ont copié des fiches de clients.\n\nIl s'agit de coordonnées professionnelles, de détails d'abonnement, de factures, d'historiques de paiement, de contrats et d'échanges avec le support. Zoho écarte les mots de passe, les numéros de compte bancaire et de carte, et les données que les clients gardent dans ses applications.\n\nLes accès ont été coupés et les autorités américaines prévenues. L'éditeur dit contacter directement les clients concernés.\n\nLe principal risque est la fausse facture. Il faut vérifier par un canal officiel toute demande de paiement ou de changement de compte bancaire au nom de Zoho. La date de l'attaque, le nombre de clients et les pays touchés ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-30",
+                    "fait": "Zoho publie un avis de sécurité."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "L'avis est mis à jour."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "The Federal, avec PTI",
+                    "url": "https://thefederal.com/category/business/zoho-reports-security-breach-involving-customer-records-268058",
+                    "langue": "en"
+                },
+                {
+                    "nom": "Gizmo Times",
+                    "url": "https://www.gizmotimes.com/news/zoho-customer-records-data-breach-december-2026/61720",
+                    "langue": "en"
+                }
+            ]
+        },
+        {
+            "victime": "Magic Pass",
+            "ville": "Suisse",
+            "pays": "CH",
+            "lat": 46.8,
+            "lon": 8.2,
+            "date": "2026-12-28",
+            "type": "Vol de données",
+            "secteur": "Tourisme",
+            "chiffre": "",
+            "texte": "L'abonnement de ski suisse Magic Pass confirme une intrusion dans la nuit du 28 au 29 décembre. Noms, mails, téléphones et adresses de clients ont pu être volés. Les forfaits restent valables et les paiements ne sont pas concernés, selon lui.",
+            "detail": "Magic Pass a écrit à ses abonnés le 30 décembre au soir. Les pirates ont eu accès à des données de clients dans la nuit du 28 au 29.\n\nPour les personnes qui ont commandé en ligne, il s'agit du nom, du mail, du téléphone et des adresses de livraison et de facturation. Pour un simple profil sans commande, seuls le nom et le mail sont cités. Les mots de passe, les dates de naissance, les numéros d'abonnement, les codes QR et les moyens de paiement ne sont pas touchés, selon Magic Pass.\n\nLes failles ont été corrigées, une cellule de crise est en place et les autorités ont été saisies. L'application et les forfaits fonctionnent.\n\nAttention aux faux remboursements et aux fausses prolongations : il vaut mieux taper soi-même l'adresse du site officiel. Le nombre de clients concernés et les auteurs ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-28",
+                    "fait": "Intrusion dans la nuit du 28 au 29 décembre."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "Les abonnés sont prévenus dans la soirée."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "L'Informatique",
+                    "url": "https://www.linformatique.org/magic-pass-cyberattaque-donnees-clients-risque-phishing/",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "Gladiacteur",
+                    "url": "https://gladiacteur.com/une-cyberattaque-expose-les-donnees-de-clients-de-l-abonnement-magic-pass/",
+                    "langue": "fr"
+                }
+            ]
+        },
+        {
+            "victime": "État civil d'Équateur (Registro Civil)",
+            "ville": "Quito",
+            "pays": "EC",
+            "lat": -0.18,
+            "lon": -78.47,
+            "date": "2026-12-26",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "Une attaque bloque la délivrance des cartes d'identité et des passeports en Équateur, y compris dans les consulats. Une partie des autres services a repris le 31 décembre. Les autorités disent ne pas avoir constaté d'atteinte aux données d'identité.",
+            "detail": "L'attaque date du 26 décembre et a été confirmée le lendemain par le Registro Civil. Il a suspendu les cartes d'identité et les passeports, dans le pays et à l'étranger. D'autres démarches qui vérifient l'identité ont été perturbées, dont la signature électronique à la Banque centrale.\n\nLe 31 décembre, les mariages, les certificats et d'autres services avaient repris. Les cartes d'identité et les passeports restaient arrêtés, sans date de reprise.\n\nUne plainte a été déposée et l'autorité de protection des données a ouvert une inspection le 30 décembre. Un internaute affirme détenir des millions de données biométriques. Rien ne le prouve, et le gouvernement nie une fuite à ce stade.\n\nLes cartes d'identité expirées restent acceptées jusqu'au 31 janvier 2027. L'auteur et la méthode ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-26",
+                    "fait": "Attaque contre le Registro Civil."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "L'attaque est confirmée, les cartes d'identité et les passeports sont suspendus."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "L'autorité de protection des données ouvre une inspection."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "Une partie des services reprend."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Primicias",
+                    "url": "https://www.primicias.ec/sociedad/ciberataque-registro-civil-cedulas-pasaportes-servicios-31diciembre-140674/",
+                    "langue": "es"
+                },
+                {
+                    "nom": "Antihype",
+                    "url": "https://antihype.com.br/c/seguranca/equador-ataque-hacker-registro-civil-identidade-passaporte/",
+                    "langue": "pt"
+                }
+            ]
+        },
+        {
+            "victime": "Région Toscane",
+            "ville": "Florence",
+            "pays": "IT",
+            "lat": 43.77,
+            "lon": 11.25,
+            "date": "2026-12-31",
+            "type": "Service coupé",
+            "secteur": "Secteur public",
+            "chiffre": "",
+            "texte": "La Région Toscane, en Italie, annonce une attaque contre ses infrastructures numériques le 31 décembre. Des perturbations touchent aussi la santé. L'impact est en cours d'évaluation et aucun vol de données n'est indiqué.",
+            "detail": "La Région a annoncé l'attaque dans une note publiée le 31 décembre. Ses services numériques sont perturbés, y compris dans le domaine de la santé. Elle ne détaille pas les services arrêtés.\n\nSes techniciens et ses fournisseurs travaillent pour contenir l'attaque et rétablir les services. La police des communications et l'agence nationale italienne de cybersécurité ont été prévenues.\n\nLa Région demande aux habitants de se méfier des mails, des SMS et des appels qui parlent de l'incident et réclament des identifiants, des données personnelles ou un paiement.\n\nLa nature de l'attaque, son auteur et la date de retour à la normale ne sont pas connus. La Région n'a pas dit si des données avaient été touchées.",
+            "chronologie": [
+                {
+                    "date": "2026-12-31",
+                    "fait": "La Région annonce l'attaque et prévient les autorités."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Firenze Post",
+                    "url": "https://www.firenzepost.it/2026/12/31/regione-toscana-attacco-hacker-disservizi-informatici-anche-nella-sanita/",
+                    "langue": "it"
+                },
+                {
+                    "nom": "L'Ortica",
+                    "url": "https://www.lortica.it/2026/12/31/attacco-hacker-alla-regione-toscana-disservizi-anche-nella-sanita/",
+                    "langue": "it"
+                }
+            ]
+        },
+        {
+            "victime": "Workmate (plateforme Sucal), prestataire de Codelco",
+            "ville": "Santiago",
+            "pays": "CL",
+            "lat": -33.44,
+            "lon": -70.65,
+            "date": "2026-12-20",
+            "type": "Intrusion",
+            "secteur": "Services",
+            "chiffre": "59,6 Go de documents, revendiqués par les pirates",
+            "texte": "La plateforme qui contrôle les dossiers des sous-traitants du géant chilien du cuivre Codelco a été attaquée. Son exploitant, Workmate, reconnaît un accès non autorisé. Codelco dit que ses propres systèmes ne sont pas touchés.",
+            "detail": "Sucal sert à vérifier les dossiers du personnel des entreprises sous-traitantes de Codelco. Elle est exploitée par la société Workmate, qui gérait en 2025 plus de 80 000 personnes. L'attaque a été détectée le 20 décembre et Codelco l'a confirmée fin décembre.\n\nDes pirates affirment détenir 59,6 Go de documents : pièces d'identité, permis de conduire, contrats, évaluations. Ce volume et le nombre de personnes ne sont pas confirmés. Des salariés d'autres groupes pourraient être concernés.\n\nWorkmate a fait appel à des experts. Codelco exige la remise en service complète et a mis en place une procédure provisoire pour accréditer les travailleurs. L'agence chilienne de cybersécurité a reçu des signalements.\n\nLa presse chilienne évoque un risque d'usurpation d'identité et d'escroquerie. Les données vraiment copiées et la méthode ne sont pas connues.",
+            "chronologie": [
+                {
+                    "date": "2026-12-20",
+                    "fait": "L'attaque est détectée."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "Codelco s'exprime sur l'attaque."
+                },
+                {
+                    "date": "2026-12-31",
+                    "fait": "La presse chilienne détaille la revendication des pirates, non confirmée."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "24 Horas",
+                    "url": "https://www.24horas.cl/actualidad/nacional/codelco-ciberataque-plataforma-sucal",
+                    "langue": "es"
+                },
+                {
+                    "nom": "BioBioChile",
+                    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/31/ciberataque-a-plataforma-externa-de-codelco-pone-en-riesgo-datos-de-mas-de-80-mil-trabajadores.shtml",
+                    "langue": "es"
+                }
+            ]
+        },
+        {
+            "victime": "Mazda",
+            "ville": "Fuchu (Hiroshima)",
+            "pays": "JP",
+            "lat": 34.38,
+            "lon": 132.5,
+            "date": "2026-12-24",
+            "type": "Intrusion",
+            "secteur": "Industrie",
+            "chiffre": "jusqu'à 10 831 comptes, doublons compris, selon Mazda",
+            "texte": "Le constructeur japonais annonce une intrusion dans son système d'authentification les 24 et 25 décembre. Jusqu'à 10 831 comptes d'employés, de concessionnaires et de partenaires ont pu fuiter. Aucune donnée de client n'est concernée, selon lui.",
+            "detail": "Mazda a repéré l'intrusion le 25 décembre et l'a annoncée le 30. Le serveur qui gère les connexions internes a été atteint par une faille. Une nouvelle activité suspecte a été vue le 27.\n\nLes données qui ont pu fuiter sont le nom, le mail, l'identifiant et le mot de passe de comptes professionnels : Mazda, ses filiales, ses concessionnaires et ses partenaires. Le chiffre de 10 831 est un maximum et peut changer. Mazda écarte les données de clients et de cartes bancaires.\n\nL'entreprise a bloqué les accès extérieurs, réinitialisé les mots de passe et arrêté une partie de ses systèmes, ce qui gêne des concessionnaires. L'autorité japonaise de protection des données a été prévenue le 29 décembre.\n\nLes personnes concernées doivent changer ce mot de passe s'il sert ailleurs. La faille n'est pas nommée et la date de retour à la normale n'est pas connue.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "Début de l'intrusion."
+                },
+                {
+                    "date": "2026-12-25",
+                    "fait": "Mazda repère l'attaque."
+                },
+                {
+                    "date": "2026-12-27",
+                    "fait": "Une nouvelle activité suspecte est détectée."
+                },
+                {
+                    "date": "2026-12-29",
+                    "fait": "L'autorité de protection des données est prévenue."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "Mazda publie un communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "HumanHacker, communiqué de Mazda",
+                    "url": "https://humanhacker.ai/media/case-mazda-2026/",
+                    "langue": "ja"
+                },
+                {
+                    "nom": "Creative311",
+                    "url": "https://creative311.com/?p=178006",
+                    "langue": "ja"
+                }
+            ]
+        },
+        {
+            "victime": "Gematik",
+            "ville": "Berlin",
+            "pays": "DE",
+            "lat": 52.52,
+            "lon": 13.39,
+            "date": "2026-12-24",
+            "type": "Intrusion",
+            "secteur": "Santé",
+            "chiffre": "",
+            "texte": "L'agence qui pilote la santé numérique en Allemagne a subi une intrusion le 24 décembre. Des noms et des mails professionnels ont été consultés. Le dossier patient et l'ordonnance électroniques ne sont pas touchés, selon elle.",
+            "detail": "La Gematik gère le réseau informatique qui relie les acteurs de la santé en Allemagne. Le 24 décembre, elle a repéré un accès non autorisé à une partie limitée de ses systèmes internes et dit l'avoir arrêté aussitôt.\n\nDes coordonnées professionnelles de salariés et de partenaires sont concernées : noms, mails et parfois nom d'entreprise. Aucune donnée médicale ni donnée de connexion n'est touchée, selon l'agence. Le réseau de santé, le dossier patient et l'ordonnance électroniques fonctionnent à part.\n\nLes systèmes touchés ont été isolés avec l'aide d'un prestataire spécialisé. Les autorités et les personnes concernées ont été prévenues. Les patients n'ont rien à changer.\n\nLa Gematik appelle à se méfier des messages envoyés en son nom, surtout s'ils demandent un mot de passe ou des données bancaires. L'auteur, la méthode et le nombre de personnes ne sont pas connus.",
+            "chronologie": [
+                {
+                    "date": "2026-12-24",
+                    "fait": "L'accès non autorisé est détecté puis bloqué."
+                },
+                {
+                    "date": "2026-12-30",
+                    "fait": "La Gematik publie un communiqué."
+                }
+            ],
+            "reconnu": true,
+            "conteste": false,
+            "sources": [
+                {
+                    "nom": "Klamm, communiqué de la Gematik",
+                    "url": "https://www.klamm.de/news/gematik-cyberangriff-auf-interne-it-patientendaten-nicht-betroffen-5N119634.html",
+                    "langue": "de"
+                },
+                {
+                    "nom": "Borns IT-Blog",
+                    "url": "https://borncity.eu/security/2026/12/31/cyberangriffe-auf-gematik-und-medatixx-gesundheitswesen/",
+                    "langue": "de"
+                }
+            ]
         }
     ],
     "semaines": [
@@ -4598,9 +5272,9 @@
         },
         {
             "cle": "2026-53",
-            "titre": "Canal+ et Monoprix écrivent à leurs clients après des accès non autorisés",
-            "texte": "Deux grandes marques françaises ont prévenu des clients que leurs coordonnées avaient pu être consultées. Chez Canal+, l'incident vient d'Isoskèle, un prestataire filiale de La Poste déjà en cause pour la Seine-Saint-Denis et l'aéroport de Nice. Les deux enseignes excluent les données bancaires et les mots de passe. Le gouvernement de la Nouvelle-Calédonie annonce aussi un vol de données. En Suisse, Landi a envoyé une alerte semblable aux clients de sa boutique en ligne.",
-            "vedette": "Canal+"
+            "titre": "Assemblée nationale, permis de conduire, Parcoursup : des sites publics coupés au Nouvel An",
+            "texte": "L'Assemblée nationale porte plainte après le piratage de son site et reconnaît que des données de visiteurs ont pu être compromises. Les demandes de permis de conduire sont suspendues après une intrusion chez France Titres. Le site d'information de Parcoursup est hors ligne, sans données de candidats touchées selon le ministère. Le site des impôts est fermé par précaution jusqu'au 4 janvier. Côté commerce, les Galeries Lafayette, Canal+ et Monoprix ont prévenu des clients.",
+            "vedette": "Assemblée nationale (site internet)"
         }
     ],
     "failles": [
@@ -5124,8 +5798,8 @@
         {
             "id": "ukraine",
             "titre": "Guerre en Ukraine : l'Europe aussi visée",
-            "maj": "2026-12-29",
-            "situation": "La Russie mène une guerre à grande échelle contre l'Ukraine depuis février 2022. L'Union européenne soutient l'Ukraine et a adopté le 17 décembre 2026 son vingt-deuxième train de sanctions contre la Russie.",
+            "maj": "2027-01-01",
+            "situation": "La Russie mène une guerre à grande échelle contre l'Ukraine depuis février 2022. L'Union européenne soutient l'Ukraine et a adopté le 17 décembre 2026 son vingt-deuxième train de sanctions contre la Russie. Une trêve de deux jours, la deuxième de trois prévues pour les fêtes, a commencé le 30 décembre au soir. Moscou accuse Kiev de l'avoir violée. Le maire de Kharkiv fait état de frappes de drones russes le 31 décembre.",
             "internet": "Le 16 novembre 2026, l'Union européenne a placé le groupe prorusse NoName057(16) sur sa liste de sanctions contre les cyberattaques. Il revendique des attaques contre des administrations et des entreprises en Ukraine, en Europe et aux États-Unis. En France, l'agence nationale de cybersécurité (ANSSI) dit avoir encore observé en 2025 des activités de groupes que des publications relient aux intérêts de l'État russe.",
             "reserve": "Un groupe qui soutient la Russie n'agit pas forcément sur ordre de l'État russe. Le Kremlin juge infondées les accusations de cyberattaques venant de pays européens. Et ce que ces groupes revendiquent n'est pas toujours vérifié.",
             "gestes": [
@@ -5151,6 +5825,11 @@
                 {
                     "nom": "RTBF, démenti du Kremlin",
                     "url": "https://www.rtbf.be/article/attaques-contre-les-frigos-en-europe-la-russie-affirme-ne-pas-etre-impliquee-dans-les-cyberattaques-11811320",
+                    "langue": "fr"
+                },
+                {
+                    "nom": "La Libre, avec AFP",
+                    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/la-treve-de-nouvel-an-en-vigueur-entre-lukraine-et-la-russie-VWKEQRONM5GM5CDVJ6YGR67MEY/",
                     "langue": "fr"
                 }
             ]
